@@ -114,6 +114,8 @@ midway-codex/
 详细步骤见 [`GITHUB_PAGES.md`](GITHUB_PAGES.md)。最短版本：把 `midway-codex/` 内全部内容（**保留 `.nojekyll`**）上传为仓库根目录，然后在 GitHub 仓库 `Settings → Pages` 选 `Deploy from a branch → main → / (root)`。
 
 
-## 与 omgdota.com 主页集成
+## 与 omgdota.com 主页的关系（独立仓库）
 
-目标地址：`https://www.omgdota.com/cosmicchaos/`。参考 [`GITHUB_PAGES.md`](GITHUB_PAGES.md) 与工作区根目录 `homepage-integration/`：把 `midway-codex` 复制为 `MicaDota2/homepage` 仓库下的 `cosmicchaos/`，并用 `homepage-integration/_includes/header.html`、`footer.html` 给主页导航和页脚加链接。新公开仓库 `cosmicchaos` 可同时作为独立源码/镜像。
+攻略站推荐独立部署到 `MicaDota2/cosmicchaos`，使用独立子域名 `https://cosmicchaos.omgdota.com/` 或 GitHub Pages 默认地址。`MicaDota2/homepage` 只放一个外链，不复制任何攻略文件；这样修改攻略站不会影响主站。
+
+详细部署见 [`GITHUB_PAGES.md`](GITHUB_PAGES.md)，主页外链补丁见工作区 `homepage-integration/`。
