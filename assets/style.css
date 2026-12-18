@@ -116,3 +116,20 @@ summary { cursor: pointer; font-weight: 700; }
 /* Hero guide back-to-list button */
 .hero .back-home { display: inline-block; margin-bottom: 12px; padding: 5px 13px; border-radius: 999px; background: rgba(255,235,194,.14); border: 1px solid rgba(255,235,194,.42); color: #ffe9bd; text-decoration: none; font-size: 13px; font-weight: 700; line-height: 1.5; }
 .hero .back-home:hover { background: #f4e1b9; color: #2b2118; }
+
+/* GitHub page action links (edit / history / source / delete) */
+.gh-page-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 24px 0 0; padding: 10px 14px; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 4px 14px rgba(64,44,22,.04); }
+.gh-actions-label { font-size: 12px; font-weight: 800; letter-spacing: .08em; color: var(--muted); margin-right: 4px; white-space: nowrap; }
+.gh-action { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border: 1px solid transparent; border-radius: 999px; font-size: 13px; font-weight: 700; text-decoration: none; line-height: 1.4; transition: transform .15s ease, box-shadow .15s ease, background .15s ease; }
+.gh-action svg { width: 14px; height: 14px; flex: 0 0 auto; }
+.gh-action:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(64,44,22,.14); }
+.gh-action--edit { color: #7a4e12; background: #f8ead0; border-color: #e6d2a8; }
+.gh-action--edit:hover { background: #f2ddb7; color: #5f3b0b; }
+.gh-action--history { color: #245a8f; background: #e7f0fa; border-color: #bfd3e8; }
+.gh-action--history:hover { background: #d7e7f7; color: #18466f; }
+.gh-action--source { color: #45403a; background: #f0ede7; border-color: #d6cec1; }
+.gh-action--source:hover { background: #e5e0d6; color: #29241d; }
+.gh-action--delete { color: #9b2b21; background: #fbe7e3; border-color: #efc2ba; }
+.gh-action--delete:hover { background: #f7d4ce; color: #7b1d15; }
+@media (max-width: 760px) { .gh-page-actions { padding: 10px; } .gh-actions-label { width: 100%; margin: 0 0 2px; } }
+@media print { .gh-page-actions { display: none !important; } }
