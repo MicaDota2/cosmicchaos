@@ -23,7 +23,12 @@ GitHub 官方文档规定：如果自定义域名是绑定在**用户站或组�
 - `homepage` 因为自己有 `CNAME`（`omgdota.com`），继续占用根域名 `/`；
 - `cosmicchaos` 不配置自己的自定义域名，理论上会自动出现在 `https://omgdota.com/cosmicchaos/`（`www` 会跳转到主域名）。
 
-但当前实测（仓库已部署到 `https://micadota2.github.io/cosmicchaos/`）访问 `https://www.omgdota.com/cosmicchaos/` 仍返回首页站的 404，说明组织级域名继承尚未实际生效。请优先核对组织级 Pages 自定义域名是否确实绑定、组织站是否存在并启用、DNS 的 CNAME 是否指向当前 `<organization>.github.io`（现有 `www` CNAME 指向旧名 `micateamdota2.github.io`）、`cosmicchaos` 是否没有自己的自定义域名覆盖。
+但当前实测（仓库已部署到 `https://micadota2.github.io/cosmicchaos/`）访问 `https://www.omgdota.com/cosmicchaos/` 会 301 到 `https://omgdota.com/cosmicchaos/`，再返回首页站的自定义 404 页面（`页面不存在 | 云母刀刀社`），说明请求目前仍落在 `homepage` 站点，而不是 `cosmicchaos` 项目站。GitHub Pages 是纯静态托管，没有“按路径把另一个仓库代理进来”的 URL 例外/重写规则；`homepage` 的 404 只能人工跳转或改由反向代理处理。
+
+请核对：
+1. 组织级绑定的到底是 `omgdota.com` 还是 `www.omgdota.com`；`homepage` 的 `CNAME` 现在是 apex `omgdota.com`，会自动把 `www` 301 到 apex。两处 canonical 域名要统一，避免和组织级域名冲突。
+2. 官方要求组织站的 CNAME 目标指向当前 `<organization>.github.io`（`micadota2.github.io`），现有 `www` CNAME 指向的是旧名 `micateamdota2.github.io`。
+3. `cosmicchaos` 的 Pages 设置不要填自定义域名，不要放 CNAME；改完设置后重新触发一次 Pages 构建。
 
 如果组织级继承最终不可用，则保持完全独立仓库的备选是：
 

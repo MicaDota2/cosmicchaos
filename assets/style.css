@@ -112,3 +112,7 @@ summary { cursor: pointer; font-weight: 700; }
 .dps-best { background: #fbf1d8 !important; font-weight: 800; color: #684713; }
 .dps-note { font-size: 12.5px; color: var(--muted); margin-top: 8px; }
 @media (max-width: 760px) { .dps-controls { grid-template-columns: 1fr; } .dps-control-label { min-width: 100%; } }
+
+/* Hero guide back-to-list button */
+.hero .back-home { display: inline-block; margin-bottom: 12px; padding: 5px 13px; border-radius: 999px; background: rgba(255,235,194,.14); border: 1px solid rgba(255,235,194,.42); color: #ffe9bd; text-decoration: none; font-size: 13px; font-weight: 700; line-height: 1.5; }
+.hero .back-home:hover { background: #f4e1b9; color: #2b2118; }
