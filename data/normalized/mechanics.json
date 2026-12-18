@@ -1,0 +1,1078 @@
+{
+  "ascensions": [
+    {
+      "level": 0,
+      "name": "小丑",
+      "desc": "欢迎来到迷乱奇境！",
+      "descNote": ""
+    },
+    {
+      "level": 1,
+      "name": "王牌小丑",
+      "desc": "技能冷却时间在关卡结束后不再刷新，圣坛也不会将生命值恢复至满值。",
+      "descNote": ""
+    },
+    {
+      "level": 2,
+      "name": "宫廷小丑",
+      "desc": "开始出现邪异强化和纪念品。",
+      "descNote": ""
+    },
+    {
+      "level": 3,
+      "name": "花衣小丑",
+      "desc": "科里奥克奇更加强大。首领在生命值低于50%时获得邪异词缀。",
+      "descNote": ""
+    },
+    {
+      "level": 4,
+      "name": "木偶王",
+      "desc": "邪异敌人的出现频率翻倍，而且拥有更强的词缀。",
+      "descNote": ""
+    },
+    {
+      "level": 5,
+      "name": "疯魔",
+      "desc": "每次胜利都会无休止地增加下一次的难度。",
+      "descNote": ""
+    }
+  ],
+  "rarities": [
+    {
+      "key": "common",
+      "name": "普通",
+      "minLevel": 0,
+      "maxLevel": 2
+    },
+    {
+      "key": "uncommon",
+      "name": "罕见",
+      "minLevel": 2,
+      "maxLevel": 3
+    },
+    {
+      "key": "rare",
+      "name": "稀有",
+      "minLevel": 3,
+      "maxLevel": 4
+    },
+    {
+      "key": "legendary",
+      "name": "传说",
+      "minLevel": 4,
+      "maxLevel": 5
+    },
+    {
+      "key": "ancient",
+      "name": "远古",
+      "minLevel": 5,
+      "maxLevel": 6
+    },
+    {
+      "key": "divine",
+      "name": "神圣",
+      "minLevel": 6,
+      "maxLevel": 7
+    },
+    {
+      "key": "immortal",
+      "name": "不朽",
+      "minLevel": 7,
+      "maxLevel": 1000
+    },
+    {
+      "key": "eldritch",
+      "name": "邪异",
+      "minLevel": 0,
+      "maxLevel": 0
+    }
+  ],
+  "socketTools": [
+    {
+      "key": "item_dark_carnival_socket_tool_extract",
+      "name": "强化提取工具",
+      "icon": "ui:tool_extract",
+      "sections": [
+        {
+          "heading": "使用：提取",
+          "kind": "active",
+          "body": "<strong>把强化从镶孔中取出并返回你的物品栏。</strong>\n\n把这件物品拖到已镶嵌的强化上即可使用。（点击物品左下角可以查看已镶嵌的强化）"
+        }
+      ]
+    },
+    {
+      "key": "item_dark_carnival_socket_tool_upgrade",
+      "name": "强化升级工具",
+      "icon": "ui:tool_upgrade",
+      "sections": [
+        {
+          "heading": "使用：升级",
+          "kind": "active",
+          "body": "<strong>点击选择一个要升级的强化。</strong>"
+        }
+      ]
+    },
+    {
+      "key": "item_dark_carnival_socket_tool_duplicate",
+      "name": "强化复制工具",
+      "icon": "ui:tool_duplicate",
+      "sections": [
+        {
+          "heading": "使用：复制",
+          "kind": "active",
+          "body": "点击选择一个要复制的强化。"
+        }
+      ]
+    }
+  ],
+  "elites": [
+    {
+      "key": "elite_extra_strong",
+      "name": "致命",
+      "nameEn": "Deadly",
+      "minAscension": 0,
+      "scope": "普通敌人",
+      "summary": "大幅提升敌人输出伤害。",
+      "params": [
+        {
+          "label": "造成伤害",
+          "value": "+25%"
+        }
+      ]
+    },
+    {
+      "key": "elite_extra_fast",
+      "name": "迅捷",
+      "nameEn": "Quick",
+      "minAscension": 0,
+      "scope": "精英敌人",
+      "summary": "移动速度、施法速度大幅提升，免疫减速且无视单位碰撞。",
+      "params": [
+        {
+          "label": "移动速度",
+          "value": "+35%"
+        },
+        {
+          "label": "减速抗性",
+          "value": "+35%"
+        },
+        {
+          "label": "施法速度",
+          "value": "+35%"
+        },
+        {
+          "label": "免疫减速",
+          "value": "生效"
+        },
+        {
+          "label": "无视单位碰撞",
+          "value": "生效"
+        }
+      ]
+    },
+    {
+      "key": "elite_shock",
+      "name": "电击",
+      "nameEn": "Shock",
+      "minAscension": 0,
+      "scope": "普通敌人",
+      "summary": "周期性在周围召引落雷并造成眩晕；濒死时释放带减速的扩散电荷。",
+      "params": [
+        {
+          "label": "作用半径",
+          "value": "550"
+        },
+        {
+          "label": "最小伤害",
+          "value": "17"
+        },
+        {
+          "label": "最大伤害",
+          "value": "34"
+        },
+        {
+          "label": "减速持续",
+          "value": "1秒"
+        },
+        {
+          "label": "落雷间隔",
+          "value": "2秒"
+        },
+        {
+          "label": "落雷伤害",
+          "value": "140"
+        },
+        {
+          "label": "落雷眩晕",
+          "value": "0.35秒"
+        }
+      ]
+    },
+    {
+      "key": "elite_burning",
+      "name": "燃烧的",
+      "nameEn": "Burning",
+      "minAscension": 0,
+      "scope": "普通敌人",
+      "summary": "自带灼烧光环并在脚下留下持续燃烧火池，按最大生命比例灼伤。",
+      "params": [
+        {
+          "label": "作用半径",
+          "value": "110"
+        },
+        {
+          "label": "火池持续",
+          "value": "6秒"
+        },
+        {
+          "label": "每秒最大生命伤害",
+          "value": "6.6%"
+        },
+        {
+          "label": "光环半径",
+          "value": "350"
+        },
+        {
+          "label": "每秒光环伤害",
+          "value": "20"
+        }
+      ]
+    },
+    {
+      "key": "elite_freezing",
+      "name": "冻人",
+      "nameEn": "Freezing",
+      "minAscension": 0,
+      "scope": "普通敌人",
+      "summary": "攻击附带移动/攻速减速与回复削弱；濒死时引爆大范围冰封禁制。",
+      "params": [
+        {
+          "label": "减速持续",
+          "value": "4秒"
+        },
+        {
+          "label": "移动减速",
+          "value": "25%"
+        },
+        {
+          "label": "攻速降低",
+          "value": "50"
+        },
+        {
+          "label": "回复降低",
+          "value": "50%"
+        },
+        {
+          "label": "死亡爆发半径",
+          "value": "500"
+        },
+        {
+          "label": "死亡冻结持续",
+          "value": "10秒"
+        },
+        {
+          "label": "每秒冰冻伤害",
+          "value": "2%"
+        },
+        {
+          "label": "亡语眩晕",
+          "value": "1秒"
+        }
+      ]
+    },
+    {
+      "key": "elite_meteoric",
+      "name": "大步流星",
+      "nameEn": "Meteoric",
+      "minAscension": 0,
+      "scope": "精英敌人",
+      "summary": "每隔数秒锁定远处英雄蓄力陨石砸击，造成百分比生命伤害与眩晕。",
+      "params": [
+        {
+          "label": "冷却时间",
+          "value": "10秒"
+        },
+        {
+          "label": "索敌半径",
+          "value": "1500"
+        },
+        {
+          "label": "陨石砸击半径",
+          "value": "275"
+        },
+        {
+          "label": "蓄力持续",
+          "value": "2.5秒"
+        },
+        {
+          "label": "眩晕时间",
+          "value": "1秒"
+        },
+        {
+          "label": "最大生命砸击伤害",
+          "value": "50%"
+        }
+      ]
+    },
+    {
+      "key": "elite_flicker",
+      "name": "闪亮",
+      "nameEn": "Flickering",
+      "minAscension": 0,
+      "scope": "精英敌人",
+      "summary": "周期性在敌人靠近时瞬移闪烁拉近或调整站位。",
+      "params": [
+        {
+          "label": "冷却时间",
+          "value": "8秒"
+        },
+        {
+          "label": "触发距离",
+          "value": "500"
+        },
+        {
+          "label": "闪烁距离",
+          "value": "450"
+        }
+      ]
+    },
+    {
+      "key": "elite_bulwark",
+      "name": "护身甲盾",
+      "nameEn": "Bulwark",
+      "minAscension": 0,
+      "scope": "精英敌人",
+      "summary": "正面扇形区域获得极高物理减伤，需要绕背或使用法术击破。",
+      "params": [
+        {
+          "label": "正面物理减伤",
+          "value": "75%"
+        },
+        {
+          "label": "正面护盾角度",
+          "value": "120°"
+        }
+      ]
+    },
+    {
+      "key": "elite_shell",
+      "name": "外壳",
+      "nameEn": "Shell",
+      "minAscension": 0,
+      "scope": "精英敌人",
+      "summary": "自带按最大生命比例生成的护盾，并周期性开启法术反制抵挡反弹技能。",
+      "params": [
+        {
+          "label": "最大生命护盾",
+          "value": "50%"
+        },
+        {
+          "label": "法术反制间隔",
+          "value": "10秒"
+        },
+        {
+          "label": "法术反制持续",
+          "value": "1.2秒"
+        }
+      ]
+    },
+    {
+      "key": "elite_swarm",
+      "name": "虫群",
+      "nameEn": "Swarm",
+      "minAscension": 0,
+      "scope": "精英敌人",
+      "summary": "体型缩小并周期性分裂出继承部分属性的复制体，最高同时存在多个。",
+      "params": [
+        {
+          "label": "体型变化",
+          "value": "-40%"
+        },
+        {
+          "label": "分裂间隔",
+          "value": "5秒"
+        },
+        {
+          "label": "分裂半径",
+          "value": "150"
+        },
+        {
+          "label": "最大分裂体数",
+          "value": "6"
+        },
+        {
+          "label": "分裂体属性比例",
+          "value": "25%"
+        }
+      ]
+    },
+    {
+      "key": "elite_disable",
+      "name": "控制拉满",
+      "nameEn": "Disabling",
+      "minAscension": 4,
+      "scope": "精英敌人",
+      "summary": "被控制拉满的邪异敌人的冲击波沉默、锁闭和破坏。",
+      "params": [
+        {
+          "label": "触发间隔",
+          "value": "4秒"
+        },
+        {
+          "label": "索敌半径",
+          "value": "700"
+        },
+        {
+          "label": "冲击波速度",
+          "value": "1100"
+        },
+        {
+          "label": "冲击波距离",
+          "value": "1000"
+        },
+        {
+          "label": "冲击波半径",
+          "value": "175"
+        },
+        {
+          "label": "禁用持续",
+          "value": "3秒"
+        },
+        {
+          "label": "伤害比例",
+          "value": "25%"
+        }
+      ]
+    },
+    {
+      "key": "elite_frenzy",
+      "name": "丧心病狂",
+      "nameEn": "Frenzied",
+      "minAscension": 4,
+      "scope": "精英敌人",
+      "summary": "发狂的邪异敌人提供了额外攻击速度、移动速度和吸血效果。",
+      "params": [
+        {
+          "label": "光环半径",
+          "value": "600"
+        },
+        {
+          "label": "攻击速度加成",
+          "value": "60"
+        },
+        {
+          "label": "移动速度加成",
+          "value": "20%"
+        },
+        {
+          "label": "生命偷取",
+          "value": "30%"
+        }
+      ]
+    },
+    {
+      "key": "elite_revival",
+      "name": "生命力顽强",
+      "nameEn": "Reviving",
+      "minAscension": 4,
+      "scope": "精英敌人",
+      "summary": "下方列出客户端配置参数，具体触发细节待核实。",
+      "params": [
+        {
+          "label": "复生耗时",
+          "value": "3秒"
+        },
+        {
+          "label": "基础骷髅数",
+          "value": "8个"
+        },
+        {
+          "label": "每级难度递增骷髅",
+          "value": "2个"
+        },
+        {
+          "label": "召唤半径",
+          "value": "300"
+        },
+        {
+          "label": "骷髅生命比例",
+          "value": "10%"
+        },
+        {
+          "label": "骷髅伤害比例",
+          "value": "30%"
+        }
+      ]
+    },
+    {
+      "key": "elite_decay",
+      "name": "腐朽",
+      "nameEn": "Decaying",
+      "minAscension": 4,
+      "scope": "精英敌人",
+      "summary": "靠近腐朽的邪异敌人时会流失力量。",
+      "params": [
+        {
+          "label": "光环半径",
+          "value": "600"
+        },
+        {
+          "label": "每秒吸取力量",
+          "value": "3点"
+        },
+        {
+          "label": "最低保留力量",
+          "value": "60%"
+        },
+        {
+          "label": "离开后每秒恢复力量",
+          "value": "20点"
+        }
+      ]
+    },
+    {
+      "key": "elite_glimmer",
+      "name": "一丝微光",
+      "nameEn": "Glimmering",
+      "minAscension": 4,
+      "scope": "精英敌人",
+      "summary": "隐形。",
+      "params": [
+        {
+          "label": "触发间隔",
+          "value": "8秒"
+        },
+        {
+          "label": "隐身持续",
+          "value": "3秒"
+        },
+        {
+          "label": "渐隐时间",
+          "value": "0.5秒"
+        }
+      ]
+    },
+    {
+      "key": "elite_clumsy",
+      "name": "笨手笨脚",
+      "nameEn": "Clumsy",
+      "minAscension": 4,
+      "scope": "精英敌人",
+      "summary": "被笨手笨脚的邪异敌人的网所缠绕。",
+      "params": [
+        {
+          "label": "触发间隔",
+          "value": "4秒"
+        },
+        {
+          "label": "作用半径",
+          "value": "800"
+        },
+        {
+          "label": "束缚持续",
+          "value": "2秒"
+        },
+        {
+          "label": "伤害比例",
+          "value": "50%"
+        }
+      ]
+    },
+    {
+      "key": "elite_explosive",
+      "name": "爆炸性",
+      "nameEn": "Explosive",
+      "minAscension": 4,
+      "scope": "精英敌人",
+      "summary": "下方列出客户端配置参数，具体触发细节待核实。",
+      "params": [
+        {
+          "label": "溅射半径",
+          "value": "250"
+        },
+        {
+          "label": "溅射伤害比例",
+          "value": "50%"
+        },
+        {
+          "label": "亡语引爆延迟",
+          "value": "1.5秒"
+        },
+        {
+          "label": "死亡爆发半径",
+          "value": "400"
+        },
+        {
+          "label": "亡语爆炸伤害比例",
+          "value": "40%"
+        }
+      ]
+    },
+    {
+      "key": "elite_drunk",
+      "name": "醉酒",
+      "nameEn": "Drunk",
+      "minAscension": 4,
+      "scope": "精英敌人",
+      "summary": "大幅提高移动速度并获得高额闪避。（客户端本版未提供官方文字说明，按客户端配置属性整理。）",
+      "params": [
+        {
+          "label": "移动速度",
+          "value": "+50%"
+        },
+        {
+          "label": "闪避加成",
+          "value": "+40%"
+        }
+      ]
+    },
+    {
+      "key": "elite_stone",
+      "name": "石化",
+      "nameEn": "Petrifying",
+      "minAscension": 4,
+      "scope": "精英敌人",
+      "summary": "盯着石化的邪异敌人太久会让自己变成石头。",
+      "params": [
+        {
+          "label": "触发间隔",
+          "value": "10秒"
+        },
+        {
+          "label": "初始冷却",
+          "value": "2秒"
+        },
+        {
+          "label": "触发半径",
+          "value": "400"
+        },
+        {
+          "label": "凝视持续",
+          "value": "4秒"
+        },
+        {
+          "label": "凝视半径",
+          "value": "1200"
+        },
+        {
+          "label": "直视石化阈值",
+          "value": "1.5秒"
+        },
+        {
+          "label": "石化持续",
+          "value": "3秒"
+        },
+        {
+          "label": "石化额外承受物理伤害",
+          "value": "30%"
+        }
+      ]
+    },
+    {
+      "key": "elite_unstable",
+      "name": "不稳定",
+      "nameEn": "Unstable",
+      "minAscension": 4,
+      "scope": "精英敌人",
+      "summary": "下方列出客户端配置参数，具体触发细节待核实。",
+      "params": [
+        {
+          "label": "初始延迟",
+          "value": "3秒"
+        },
+        {
+          "label": "触发间隔",
+          "value": "8秒"
+        },
+        {
+          "label": "触发半径",
+          "value": "400"
+        },
+        {
+          "label": "引信时间",
+          "value": "5.5秒"
+        },
+        {
+          "label": "作用半径",
+          "value": "300"
+        },
+        {
+          "label": "眩晕时间",
+          "value": "2.5秒"
+        },
+        {
+          "label": "伤害比例",
+          "value": "200%"
+        }
+      ]
+    }
+  ],
+  "eldritchAscension": [
+    {
+      "key": "eldritch_move_speed",
+      "label": "移动速度",
+      "unit": "%",
+      "base": "-3",
+      "perAscension": "0",
+      "requiredAscension": 2
+    },
+    {
+      "key": "eldritch_attack_damage",
+      "label": "基础攻击力",
+      "unit": "%",
+      "base": "-6",
+      "perAscension": "0",
+      "requiredAscension": 2
+    },
+    {
+      "key": "eldritch_spell_amplification",
+      "label": "技能增强",
+      "unit": "%",
+      "base": "-4",
+      "perAscension": "0",
+      "requiredAscension": 2
+    },
+    {
+      "key": "eldritch_attack_speed",
+      "label": "攻击速度",
+      "unit": "%",
+      "base": "-5",
+      "perAscension": "0",
+      "requiredAscension": 2
+    },
+    {
+      "key": "eldritch_max_health",
+      "label": "最大生命值",
+      "unit": "%",
+      "base": "-7",
+      "perAscension": "0",
+      "requiredAscension": 2
+    },
+    {
+      "key": "eldritch_max_mana",
+      "label": "最大魔法值",
+      "unit": "%",
+      "base": "-7",
+      "perAscension": "0",
+      "requiredAscension": 2
+    },
+    {
+      "key": "eldritch_item_gold_cost",
+      "label": "商店物品花费",
+      "unit": "%",
+      "base": "3",
+      "perAscension": "0",
+      "requiredAscension": 2
+    },
+    {
+      "key": "eldritch_strength",
+      "label": "力量",
+      "unit": "",
+      "base": "-6",
+      "perAscension": "0",
+      "requiredAscension": 2
+    },
+    {
+      "key": "eldritch_agility",
+      "label": "敏捷",
+      "unit": "",
+      "base": "-6",
+      "perAscension": "0",
+      "requiredAscension": 2
+    },
+    {
+      "key": "eldritch_intellect",
+      "label": "智力",
+      "unit": "",
+      "base": "-6",
+      "perAscension": "0",
+      "requiredAscension": 2
+    },
+    {
+      "key": "eldritch_all_stats",
+      "label": "全属性（力/敏/智各）",
+      "unit": "",
+      "base": "-3",
+      "perAscension": "0",
+      "requiredAscension": 2
+    }
+  ],
+  "eventNpcs": [
+    {
+      "key": "augment_smith",
+      "name": "老滑头",
+      "role": "走私贩",
+      "action": "填满强化镶孔",
+      "desc": "把你的物品留给我。2关后我会回来，并且每个空的强化镶孔都会填满。",
+      "descNote": ""
+    },
+    {
+      "key": "augment_tuner",
+      "name": "老铁",
+      "role": "强化构筑师",
+      "action": "调整强化",
+      "desc": "把一件物品上的所有强化转化为影响一个随机技能或一件纪念品。稀有度保持不变。"
+    }
+  ],
+  "achievements": [
+    {
+      "key": "play_the_mode",
+      "id": 1,
+      "desc": "游玩 迷乱奇境",
+      "group": "milestone",
+      "target": 1
+    },
+    {
+      "key": "beat_ascension_0",
+      "id": 2,
+      "desc": "在小丑难度下击败科里奥克奇",
+      "group": "challenge",
+      "ascension": 0,
+      "configMinAscension": 0
+    },
+    {
+      "key": "beat_ascension_1",
+      "id": 3,
+      "desc": "在王牌小丑难度下击败科里奥克奇",
+      "group": "challenge",
+      "ascension": 1,
+      "configMinAscension": 1
+    },
+    {
+      "key": "beat_ascension_2",
+      "id": 4,
+      "desc": "在宫廷小丑难度下击败科里奥克奇",
+      "group": "challenge",
+      "ascension": 2,
+      "configMinAscension": 2
+    },
+    {
+      "key": "beat_ascension_3",
+      "id": 5,
+      "desc": "在花衣小丑难度下击败科里奥克奇",
+      "group": "challenge",
+      "ascension": 3,
+      "configMinAscension": 3,
+      "chapter2": true
+    },
+    {
+      "key": "beat_ascension_4",
+      "id": 6,
+      "desc": "在木偶王难度下击败科里奥克奇",
+      "group": "challenge",
+      "ascension": 4,
+      "configMinAscension": 4,
+      "chapter2": true
+    },
+    {
+      "key": "beat_ascension_5",
+      "id": 7,
+      "desc": "在癫狂难度下击败科里奥克奇",
+      "group": "challenge",
+      "ascension": 5,
+      "configMinAscension": 5,
+      "chapter2": true
+    },
+    {
+      "key": "beat_ascension_3_all_heroes",
+      "id": 8,
+      "desc": "使用所有英雄在木偶王或更高难度下击败科里奥克奇",
+      "group": "challenge",
+      "ascension": 4,
+      "configMinAscension": 4,
+      "chapter2": true
+    },
+    {
+      "key": "unlock_a_hero",
+      "id": 10,
+      "desc": "解锁一名英雄",
+      "group": "collection",
+      "target": 1
+    },
+    {
+      "key": "unlock_all_heroes",
+      "id": 11,
+      "desc": "解锁所有英雄",
+      "group": "collection",
+      "chapter2": true
+    },
+    {
+      "key": "upgrade_points_1",
+      "id": 12,
+      "desc": "获得一点升级点数",
+      "group": "collection",
+      "target": 1
+    },
+    {
+      "key": "upgrade_points_40",
+      "id": 13,
+      "desc": "获得40点升级点数",
+      "group": "collection",
+      "target": 40
+    },
+    {
+      "key": "upgrade_points_80",
+      "id": 14,
+      "desc": "获得80点升级点数",
+      "group": "collection",
+      "target": 80
+    },
+    {
+      "key": "discover_an_antique",
+      "id": 15,
+      "desc": "打造一件古董",
+      "group": "collection",
+      "target": 1,
+      "reqItems": [
+        "item_dc_apex",
+        "item_dc_arcanists_armor",
+        "item_dc_ballista",
+        "item_dc_devils_will",
+        "item_dc_elven_tunic",
+        "item_dc_force_boots",
+        "item_dc_giants_ring",
+        "item_dc_havoc_hammer",
+        "item_dc_khanda",
+        "item_dc_minotaur_horn",
+        "item_dc_paladin_sword",
+        "item_dc_penta_edged_sword",
+        "item_dc_princes_knife",
+        "item_dc_spell_prism",
+        "item_dc_telescope",
+        "item_dc_timeless_relic",
+        "item_dc_trickster_cloak",
+        "item_dc_trident",
+        "item_dc_vambrace",
+        "item_dc_vermillion_robe",
+        "item_dc_vindicators_axe",
+        "item_necronomicon_4",
+        "item_slippers_of_the_abyss",
+        "item_treads_of_ermacor",
+        "item_wand_of_the_brine",
+        "item_watchers_gaze"
+      ]
+    },
+    {
+      "key": "discover_all_antiques",
+      "id": 16,
+      "desc": "打造22件不同的古董",
+      "group": "collection",
+      "target": 22,
+      "reqItems": [
+        "item_dc_apex",
+        "item_dc_arcanists_armor",
+        "item_dc_ballista",
+        "item_dc_devils_will",
+        "item_dc_elven_tunic",
+        "item_dc_force_boots",
+        "item_dc_giants_ring",
+        "item_dc_havoc_hammer",
+        "item_dc_khanda",
+        "item_dc_minotaur_horn",
+        "item_dc_paladin_sword",
+        "item_dc_penta_edged_sword",
+        "item_dc_princes_knife",
+        "item_dc_spell_prism",
+        "item_dc_telescope",
+        "item_dc_timeless_relic",
+        "item_dc_trickster_cloak",
+        "item_dc_trident",
+        "item_dc_vambrace",
+        "item_dc_vermillion_robe",
+        "item_dc_vindicators_axe",
+        "item_necronomicon_4",
+        "item_slippers_of_the_abyss",
+        "item_treads_of_ermacor",
+        "item_wand_of_the_brine",
+        "item_watchers_gaze"
+      ]
+    },
+    {
+      "key": "win_with_all_souvenirs",
+      "id": 17,
+      "desc": "收集所有纪念品（需击败第一个首领才会计入）",
+      "group": "collection",
+      "chapter2": true
+    },
+    {
+      "key": "beat_ascension_3_no_lives",
+      "id": 18,
+      "desc": "在宫廷小丑或更高难度下击败科里奥克奇且未购买生命",
+      "group": "challenge",
+      "ascension": 2,
+      "configMinAscension": 2
+    },
+    {
+      "key": "million_damage",
+      "id": 19,
+      "desc": "在单次游戏中造成1 000 000点伤害并击败科里奥克奇",
+      "group": "challenge",
+      "target": 1000000
+    },
+    {
+      "key": "three_stars_all_rooms",
+      "id": 20,
+      "desc": "在单次游戏中每个房间都获得3星并击败科里奥克奇",
+      "group": "challenge"
+    },
+    {
+      "key": "kill_10000_enemies",
+      "id": 21,
+      "desc": "击杀10 000个敌人",
+      "group": "milestone",
+      "target": 10000
+    },
+    {
+      "key": "ability_level_8",
+      "id": 22,
+      "desc": "基础技能或终极技能升至8级",
+      "group": "milestone"
+    },
+    {
+      "key": "all_achievements",
+      "id": 23,
+      "desc": "完成所有成就",
+      "group": "milestone"
+    },
+    {
+      "key": "heal_1000000",
+      "id": 24,
+      "desc": "治疗1 000 000点生命",
+      "group": "milestone",
+      "target": 1000000
+    },
+    {
+      "key": "earn_1000000_gold",
+      "id": 25,
+      "desc": "获得1 000 000金钱",
+      "group": "milestone",
+      "target": 1000000
+    },
+    {
+      "key": "egg_keeper_double_or_nothing",
+      "id": 26,
+      "desc": "赢得了蛋叔的翻倍或零蛋",
+      "group": "milestone"
+    },
+    {
+      "key": "big_top_brawl_last_standing",
+      "id": 27,
+      "desc": "大帐篷混战中存活到最后",
+      "group": "milestone"
+    },
+    {
+      "key": "reach_aghanim",
+      "id": 28,
+      "desc": "抵达巅峰法师",
+      "group": "milestone",
+      "chapter2": true
+    },
+    {
+      "key": "beat_aghanim",
+      "id": 29,
+      "desc": "击败巅峰法师",
+      "group": "milestone",
+      "chapter2": true
+    }
+  ]
+}

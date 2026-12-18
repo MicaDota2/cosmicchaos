@@ -1,0 +1,565 @@
+[
+  {
+    "key": "combat_4_pugna_automaton",
+    "name": "拯救你的灵魂",
+    "bossName": "机械弥赛亚",
+    "unitKey": "npc_dota_pugna_automaton",
+    "icon": "boss:combat_4_pugna_automaton",
+    "round": 4,
+    "roundName": "第 1 关：终章",
+    "act": 1,
+    "faction": "宇宙",
+    "duration": 120,
+    "goldPool": 2000,
+    "xpPool": 2100,
+    "bossCount": 1,
+    "eliteBoss": true,
+    "eliteHealthPct": 50,
+    "cogs": 0,
+    "minAscension": 0,
+    "continuesPrev": false,
+    "archived": false,
+    "mapKey": "arena_pugna",
+    "mechanics": [
+      "生命降至 50% 以下触发精英化，获得随机邪异精英词条。",
+      "场上幽冥守卫每次需 4 次普攻摧毁；机械弥赛亚可与守卫换位并触发连锁生命汲取。",
+      "幽冥爆轰连续降下 5 轮预警爆破；生命汲取期间累计承受 2,000 伤害或受控制会提前打断。"
+    ],
+    "minions": [
+      {
+        "unit": "npc_dota_dark_carnival_cosmic_horror",
+        "count": 86
+      }
+    ],
+    "py": "zjndlh jxmsy d g zz yz ymsw ymbhlz slxwb smjq swhw zhengjiunidelinghun jixiemisaiya di guan zhongzhang yuzhou youmingshouwei youmingbaohonglianzhen shuailaoxuwubo shengmingjiqu shouweihuanwei"
+  },
+  {
+    "key": "combat_4_life_stealer_automaton",
+    "name": "恶魔附身",
+    "bossName": "尖牙怪Mk2",
+    "unitKey": "npc_dota_life_stealer_automaton",
+    "icon": "boss:combat_4_life_stealer_automaton",
+    "round": 4,
+    "roundName": "第 1 关：终章",
+    "act": 1,
+    "faction": "小丑",
+    "duration": 120,
+    "goldPool": 2000,
+    "xpPool": 2100,
+    "bossCount": 2,
+    "eliteBoss": true,
+    "eliteHealthPct": 50,
+    "cogs": 0,
+    "minAscension": 0,
+    "continuesPrev": false,
+    "archived": false,
+    "mapKey": "arena_lifestealer",
+    "mechanics": [
+      "双首领同场（2 只尖牙怪Mk2），任意首领生命降至 50% 以下触发精英化。",
+      "单只累计承伤达到最大生命的 30% 时进入 6 秒狂暴：移速 +300、顺劈冷却降至 0.5 秒且伤害提升。",
+      "50% 生命以下可钻入小丑杂兵体内，30% 生命以下可钻入另一只尖牙怪体内，破体时造成 450 半径范围爆炸。"
+    ],
+    "minions": [
+      {
+        "unit": "npc_dota_clown_melee_creep",
+        "count": 184
+      }
+    ],
+    "py": "emfs jyg d g zz xc jxkb lzsp grxb sthjgr sltp emofushen jianyaguai di guan zhongzhang xiaochou jixiekuangbao lizhuashunpi ganranxiaobing shuangtihejiganran silietiaopu"
+  },
+  {
+    "key": "combat_4_tidehunter_automaton",
+    "name": "巨锚管理",
+    "bossName": "麦尔朗恩的造物",
+    "unitKey": "npc_dota_tidehunter_automaton",
+    "icon": "boss:combat_4_tidehunter_automaton",
+    "round": 4,
+    "roundName": "第 1 关：终章",
+    "act": 1,
+    "faction": "青蛙",
+    "duration": 120,
+    "goldPool": 2000,
+    "xpPool": 2100,
+    "bossCount": 1,
+    "eliteBoss": true,
+    "eliteHealthPct": 50,
+    "cogs": 0,
+    "minAscension": 0,
+    "continuesPrev": false,
+    "archived": false,
+    "mapKey": "arena_tidehunter",
+    "mechanics": [
+      "生命降至 50% 以下触发精英化，获得随机邪异精英词条。",
+      "「水中死寂」锁链会将目标移速锁定为 100，普攻 3 次击碎船锚可解除。",
+      "拥有全屏触手「毁灭」与减甲「巨浪」。"
+    ],
+    "minions": [
+      {
+        "unit": "npc_dota_frog_melee_creep",
+        "count": 146
+      }
+    ],
+    "py": "jmgl meledzw d g zz qw jlcj mj szsj hm yycc jumaoguanli maierlangendezaowu di guan zhongzhang qingwa julangchongji maoji shuizhongsiji huimie yangyongchongci"
+  },
+  {
+    "key": "combat_9_lich_automaton",
+    "name": "与死亡共舞",
+    "bossName": "艾斯瑞安构造体",
+    "unitKey": "npc_dota_lich_automaton",
+    "icon": "boss:combat_9_lich_automaton",
+    "round": 9,
+    "roundName": "第 2 关：终章",
+    "act": 2,
+    "faction": "宇宙",
+    "duration": 120,
+    "goldPool": 3000,
+    "xpPool": 3400,
+    "bossCount": 1,
+    "eliteBoss": true,
+    "eliteHealthPct": 50,
+    "cogs": 0,
+    "minAscension": 0,
+    "continuesPrev": false,
+    "archived": false,
+    "mapKey": "arena_lich",
+    "mechanics": [
+      "生命降至 50% 以下触发精英化；本体移速为 0，依赖「亡者漂移」穿梭移动。",
+      "寒冰尖碑最多同时存在 4 座（各需 4 次普攻摧毁），会缓慢追踪英雄并提供减速光环与「连环霜冻」弹射点。",
+      "「失温寒潮」造成全屏 1.5 秒冰封与 10 秒 80% 减速，「阴邪凝视」在 4 秒延迟后触发强牵引。"
+    ],
+    "minions": [
+      {
+        "unit": "npc_dota_dark_carnival_cosmic_horror",
+        "count": 86
+      }
+    ],
+    "py": "yswgw asragzt d g zz yz wzpy xxlhsd hbjb bsmd yxns jhbz swhc blbd yusiwanggongwu aisiruiangouzaoti di guan zhongzhang yuzhou wangzhepiaoyi xianxinglianhuanshuangdong hanbingjianbei bingshuangmodun yinxieningshi jihanbingzhui shiwenhanchao baoliebingdan"
+  },
+  {
+    "key": "combat_9_sven_automaton",
+    "name": "发条砍刀",
+    "bossName": "流浪复制品",
+    "unitKey": "npc_dota_sven_automaton",
+    "icon": "boss:combat_9_sven_automaton",
+    "round": 9,
+    "roundName": "第 2 关：终章",
+    "act": 2,
+    "faction": "小丑",
+    "duration": 120,
+    "goldPool": 3000,
+    "xpPool": 3400,
+    "bossCount": 1,
+    "eliteBoss": true,
+    "eliteHealthPct": 50,
+    "cogs": 0,
+    "minAscension": 0,
+    "continuesPrev": false,
+    "archived": false,
+    "mapKey": "arena_sven",
+    "mechanics": [
+      "生命降至 50% 以下触发精英化，场内同步刷新小丑杂兵。",
+      "开启「神之力量」期间移速 +75%，巨力顺劈冷却缩短至 0.75 秒且伤害翻倍。",
+      "「环绕复仇之盾」由 250 码逐步扩散至 2,000 码，可击破缺口或位移穿过。"
+    ],
+    "minions": [
+      {
+        "unit": "npc_dota_clown_melee_creep",
+        "count": 184
+      }
+    ],
+    "py": "ftkd llfzp d g zz xc fbzq spjqb hrfczd jlsp szll fatiaokandao liulangfuzhipin di guan zhongzhang xiaochou fengbaozhiquan shunpijianqibo huanraofuchouzhidun julishunpi shenzhililiang"
+  },
+  {
+    "key": "combat_9_morphling_automaton",
+    "name": "液态金属",
+    "bossName": "元素模仿机",
+    "unitKey": "npc_dota_morphling_automaton",
+    "icon": "boss:combat_9_morphling_automaton",
+    "round": 9,
+    "roundName": "第 2 关：终章",
+    "act": 2,
+    "faction": "青蛙",
+    "duration": 120,
+    "goldPool": 3000,
+    "xpPool": 3400,
+    "bossCount": 1,
+    "eliteBoss": true,
+    "eliteHealthPct": 50,
+    "cogs": 0,
+    "minAscension": 0,
+    "continuesPrev": false,
+    "archived": false,
+    "mapKey": "arena_morphling",
+    "mechanics": [
+      "生命降至 50% 以下触发精英化，战斗中在敏捷形态（低甲低魔抗高移速）与力量形态（高甲 50% 魔抗低移速）间切换。",
+      "每隔数次「变体打击」复制场上英雄外观并施放对应技能。",
+      "「波浪形态」冲刺路径附带 5 秒 30% 减速。"
+    ],
+    "minions": [
+      {
+        "unit": "npc_dota_frog_melee_creep",
+        "count": 146
+      }
+    ],
+    "morphForms": [
+      "闪光幽魂",
+      "淘汰之刃",
+      "极寒领域",
+      "离子外壳",
+      "剧毒之触",
+      "追踪导弹",
+      "一箭穿心",
+      "混沌陨石",
+      "灵光",
+      "猛禽之舞",
+      "幽灵船",
+      "两栖狂想曲",
+      "强攻",
+      "龙破斩",
+      "过肩摔",
+      "战神迅矛",
+      "群星风暴",
+      "唤魂",
+      "电光石火",
+      "榴霰弹",
+      "幽冥一击",
+      "爆破起飞！",
+      "锯齿飞轮",
+      "热血战魂",
+      "震撼大地",
+      "瘟疫守卫",
+      "残阴"
+    ],
+    "morphDamageTypes": {
+      "闪光幽魂": "魔法伤害",
+      "淘汰之刃": "纯粹伤害",
+      "极寒领域": "魔法伤害",
+      "离子外壳": "魔法伤害",
+      "剧毒之触": "魔法伤害",
+      "追踪导弹": "魔法伤害",
+      "一箭穿心": "魔法伤害",
+      "混沌陨石": "魔法伤害",
+      "灵光": "魔法伤害",
+      "猛禽之舞": "魔法伤害",
+      "幽灵船": "魔法伤害",
+      "两栖狂想曲": "魔法伤害",
+      "强攻": "物理伤害",
+      "龙破斩": "魔法伤害",
+      "过肩摔": "魔法伤害",
+      "战神迅矛": "魔法伤害",
+      "群星风暴": "魔法伤害",
+      "唤魂": "魔法伤害",
+      "电光石火": "魔法伤害",
+      "榴霰弹": "魔法伤害",
+      "幽冥一击": "魔法伤害",
+      "爆破起飞！": "魔法伤害",
+      "锯齿飞轮": "纯粹伤害",
+      "热血战魂": "物理伤害",
+      "震撼大地": "魔法伤害",
+      "瘟疫守卫": "魔法伤害",
+      "残阴": "魔法伤害"
+    },
+    "py": "ytjs ysmfj d g zz qw btdj mj blxt sxbh cxbl yetaijinshu yuansumofangji di guan zhongzhang qingwa biantidaji minjie bolangxingtai shuxingbianhuan chaoxibolang"
+  },
+  {
+    "key": "combat_15_cogliacci",
+    "name": "木偶王",
+    "bossName": "科里奥克奇（木偶王）",
+    "unitKey": "npc_dota_boss_cogliacci",
+    "icon": "boss:combat_15_cogliacci",
+    "round": 14,
+    "roundName": "盛大终场",
+    "act": 3,
+    "faction": "终章",
+    "duration": 0,
+    "goldPool": 0,
+    "xpPool": 0,
+    "bossCount": 1,
+    "eliteBoss": false,
+    "eliteHealthPct": 0,
+    "cogs": 16,
+    "minAscension": 0,
+    "continuesPrev": false,
+    "archived": false,
+    "mapKey": "arena_cogliacci",
+    "mechanics": [
+      "盛大终场最终首领：无倒计时限制，免疫常规控制，状态抗性随难度由 20% 提升至 70%。",
+      "阵亡救援：被击倒的英雄会被装入棺材（基础 30,000 生命，每难度 +2,000），击碎棺材可当场复活。",
+      "「暗影聚光灯」期间光圈半径随难度由 305 缩小至 230；身处黑暗每秒承受 120～170 固定伤害与 31%～41% 最大生命伤害，暗处同时掷出 3 道钩爪。",
+      "击败第一形态基础奖励 16 齿轮（高难度递增）；小丑～宫廷小丑（难度 1～3）至此通关，花衣小丑（难度 4）及以上无缝进入「安可」第二形态。"
+    ],
+    "minions": [
+      {
+        "unit": "npc_dota_cogliacci_box_clown",
+        "count": 0,
+        "note": "魔盒召唤"
+      }
+    ],
+    "skillPhase": {
+      "number": 1,
+      "skills": {
+        "dark_carnival_cogliacci_bounce_attack": {
+          "desc": "火球落地或滚动撞到英雄时，都会造成伤害和眩晕。躲开落点后，还要避开弹跳后的滚动路线。灼烧区域只在安可第二形态出现。",
+          "params": [
+            {
+              "label": "落地伤害",
+              "value": "1500 / 1700 / 1900 / 2100 / 2300 / 2500",
+              "scales": true
+            },
+            {
+              "label": "落地眩晕",
+              "value": "0.5秒"
+            },
+            {
+              "label": "滚动命中伤害",
+              "value": "1500 / 1700 / 1900 / 2100 / 2300 / 2500",
+              "scales": true
+            },
+            {
+              "label": "滚动眩晕",
+              "value": "1.0秒"
+            }
+          ]
+        },
+        "dark_carnival_cogliacci_wheel_of_wonder": {
+          "desc": "基础为 20 个滚轮，分 4 波横扫场地。重复施放会增加滚轮数量，留意每排滚轮间的空隙。",
+          "params": [
+            {
+              "label": "基础滚轮总数",
+              "value": "20个"
+            },
+            {
+              "label": "相对生成速率",
+              "value": "1倍"
+            },
+            {
+              "label": "波数",
+              "value": "4波"
+            },
+            {
+              "label": "重复施放数量增幅",
+              "value": "8%"
+            },
+            {
+              "label": "单轮伤害",
+              "value": "1500 / 1600 / 1700 / 1800 / 1900 / 2000",
+              "scales": true
+            },
+            {
+              "label": "滚动速度",
+              "value": "650 / 680 / 710 / 740 / 770 / 800",
+              "scales": true
+            }
+          ]
+        },
+        "dark_carnival_cogliacci_passive": {
+          "desc": "击败第一形态时，达到安可的难度门槛才会在原场地变身；较低难度在盛大终场通关。",
+          "params": [
+            {
+              "label": "本形态额外生命修正",
+              "value": "-40%"
+            },
+            {
+              "label": "状态抗性配置",
+              "value": "20 / 30 / 40 / 50 / 60 / 70%",
+              "scales": true
+            },
+            {
+              "label": "安可触发最低难度",
+              "value": "4（花衣小丑及以上）"
+            },
+            {
+              "label": "变身延迟",
+              "value": "3.0秒"
+            },
+            {
+              "label": "恢复阶段",
+              "value": "5.0秒"
+            }
+          ]
+        }
+      }
+    },
+    "py": "mow klakq sdzc zz xszb dlckb qjzl ayjgd mhygcjy mowwy ccfdw dthqy muouwang keliaokeqi shengdazhongchang zhongzhang xunshouzhangbian dulunchekuangbiao qijizhilun anyingjuguangdeng moheyuguancaijiuyuan muouwangweiya chuancifeidaowu dantiaohuoqiuyu"
+  },
+  {
+    "key": "combat_16_cogliacci_transformed",
+    "name": "返场环节",
+    "bossName": "科里奥克奇（安可第二形态）",
+    "unitKey": "npc_dota_boss_cogliacci",
+    "icon": "boss:combat_16_cogliacci_transformed",
+    "round": 15,
+    "roundName": "安可",
+    "act": 3,
+    "faction": "终章",
+    "duration": 0,
+    "goldPool": 0,
+    "xpPool": 0,
+    "bossCount": 1,
+    "eliteBoss": false,
+    "eliteHealthPct": 0,
+    "cogs": 16,
+    "minAscension": 3,
+    "continuesPrev": true,
+    "archived": false,
+    "mapKey": "arena_cogliacci",
+    "mechanics": [
+      "触发条件：花衣小丑（难度 4）及以上击败第一形态。嚎叫之团入场，科里奥克奇在原场地变身并恢复生命，随后进入安可。",
+      "保留棺材救援机制；击败第二形态额外奖励 16 齿轮。"
+    ],
+    "minions": [
+      {
+        "unit": "npc_dota_cogliacci_box_clown",
+        "count": 0,
+        "note": "魔盒召唤"
+      }
+    ],
+    "skillPhase": {
+      "number": 2,
+      "skills": {
+        "dark_carnival_cogliacci_bounce_attack": {
+          "desc": "安可阶段火球附带灼烧区域，持续掉血，半径与火球命中范围相同。落地和滚动命中的伤害、眩晕与第一形态一致。",
+          "params": [
+            {
+              "label": "落地伤害",
+              "value": "1500 / 1700 / 1900 / 2100 / 2300 / 2500",
+              "scales": true
+            },
+            {
+              "label": "落地眩晕",
+              "value": "0.5秒"
+            },
+            {
+              "label": "滚动命中伤害",
+              "value": "1500 / 1700 / 1900 / 2100 / 2300 / 2500",
+              "scales": true
+            },
+            {
+              "label": "滚动眩晕",
+              "value": "1.0秒"
+            },
+            {
+              "label": "灼烧每秒伤害",
+              "value": "700 / 750 / 800 / 850 / 900 / 950",
+              "scales": true
+            },
+            {
+              "label": "灼烧持续",
+              "value": "3.5秒"
+            },
+            {
+              "label": "灼烧伤害间隔",
+              "value": "0.5秒"
+            },
+            {
+              "label": "灼烧半径",
+              "value": "175 / 180 / 185 / 190 / 195 / 200",
+              "scales": true
+            }
+          ]
+        },
+        "dark_carnival_cogliacci_wheel_of_wonder": {
+          "desc": "基础滚轮由 20 个增至 40 个，生成速率为第一形态的 2 倍。单轮伤害和滚动速度仍用同一档配置。",
+          "params": [
+            {
+              "label": "基础滚轮总数",
+              "value": "40个"
+            },
+            {
+              "label": "相对生成速率",
+              "value": "2倍"
+            },
+            {
+              "label": "波数",
+              "value": "4波"
+            },
+            {
+              "label": "重复施放数量增幅",
+              "value": "8%"
+            },
+            {
+              "label": "单轮伤害",
+              "value": "1500 / 1600 / 1700 / 1800 / 1900 / 2000",
+              "scales": true
+            },
+            {
+              "label": "滚动速度",
+              "value": "650 / 680 / 710 / 740 / 770 / 800",
+              "scales": true
+            }
+          ]
+        },
+        "dark_carnival_cogliacci_passive": {
+          "desc": "安可使用变身后的生命修正，状态抗性沿用对应难度的配置。",
+          "params": [
+            {
+              "label": "本形态额外生命修正",
+              "value": "-60%"
+            },
+            {
+              "label": "状态抗性配置",
+              "value": "20 / 30 / 40 / 50 / 60 / 70%",
+              "scales": true
+            }
+          ]
+        }
+      }
+    },
+    "py": "fchj klakq akdext ak zz xszb dlckb qjzl ayjgd mhygcjy mowwy ccfdw dthqy fanchanghuanjie keliaokeqi ankedierxingtai anke zhongzhang xunshouzhangbian dulunchekuangbiao qijizhilun anyingjuguangdeng moheyuguancaijiuyuan muouwangweiya chuancifeidaowu dantiaohuoqiuyu"
+  },
+  {
+    "key": "combat_15_aghanim",
+    "name": "法师之巅",
+    "bossName": "巅峰法师阿哈利姆",
+    "unitKey": "npc_dota_boss_aghanim",
+    "icon": "boss:combat_15_aghanim",
+    "round": 16,
+    "roundName": "第 16 关",
+    "act": 3,
+    "faction": "终章",
+    "duration": 0,
+    "goldPool": 0,
+    "xpPool": 0,
+    "bossCount": 1,
+    "eliteBoss": false,
+    "eliteHealthPct": 0,
+    "cogs": 0,
+    "minAscension": 0,
+    "continuesPrev": false,
+    "archived": false,
+    "mapKey": "arena_aghanim",
+    "mechanics": [
+      "核心技能包含「技能窃取」（封印技能需击碎魔晶 12～24 次返还）、传送门召唤魔仆及附带 55%～75% 治疗抑制的水晶普攻。"
+    ],
+    "minions": [
+      {
+        "unit": "npc_dota_creature_aghanim_minion",
+        "count": 0,
+        "note": "传送门召唤"
+      }
+    ],
+    "entryRoute": {
+      "badge": "难度 6+ · 隐藏路线",
+      "steps": [
+        {
+          "title": "先找拉比克",
+          "text": "选择疯魔（难度 6 起），本局有 25% 概率生成隐藏房间；生成隐藏房间时，拉比克在第 1 关后的休息室按 100% 概率出现。"
+        },
+        {
+          "title": "买书，留着别用",
+          "text": "队内一人花 500 金购买阿哈利姆之书，留到第 13 关结束。250 金的阿哈利姆卷轴只能临时提供魔晶效果，不能开门。"
+        },
+        {
+          "title": "回访时交出信物",
+          "text": "首次见过拉比克后，他排定在第 13 关后的休息室回访。交出未使用的书即可；没有书也可交普通阿哈利姆神杖。神杖会变成破碎神杖：不再升级技能，基础属性为全属性 +10、生命 +175、魔法 +175。"
+        },
+        {
+          "title": "分开踩板，进入法师之巅",
+          "text": "交物后会出现 2×2 共四块压力板。队员同时各站一块；所需亮板数按队伍人数判定，最低一块。触发后的传送过程持续 6.1 秒，无需提前站满这么久。"
+        }
+      ],
+      "note": "玩家实战报告从第 13 关后的后台直接转入隐藏战。图鉴沿用回合表的第 16 回合；把开局房也算进去，就是攻略所称的第 17 房。抵达和击败阿哈利姆是两项不同的成就。"
+    },
+    "py": "fszd dffsahlm d g zz sjzb fzsx asss zhcsmyzd jnqq mjlxdm dfwy ascm fashizhidian dianfengfashiahalimu di guan zhongzhang shuijingzhenbao fazhangshexian aoshushanshuo zhaohuanchuansongmenyuzadi jinengqiequ mojingluoxuandanmu dianfengweiya aoshuchangmao"
+  }
+]

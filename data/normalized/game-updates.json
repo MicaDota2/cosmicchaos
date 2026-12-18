@@ -1,0 +1,5312 @@
+[
+  {
+    "date": "2026-12-18",
+    "build": "27487976",
+    "title": "大规模纪念品与技能强化加强、净化工具降价、机械人首领血量下调",
+    "intro": "涵盖 Steam Build 27456671 与 27487976 相对 Build 27428287 的全部实装变动：31 件纪念品与 18 名英雄技能强化普遍加强约 25%，强化净化工具降至 625 金，六大机械人首领高难血量成长大幅下调约 40%，并显式化阿哈利姆隐藏房间 25% 触发与拉比克 100% 现身规则。",
+    "heroes": [],
+    "totals": [
+      [
+        "活动英雄",
+        31,
+        31
+      ],
+      [
+        "纪念品",
+        184,
+        184
+      ],
+      [
+        "装备",
+        209,
+        209
+      ],
+      [
+        "强化",
+        830,
+        830
+      ]
+    ],
+    "sections": [
+      {
+        "id": "heroes",
+        "title": "英雄与技能",
+        "unit": "组技能",
+        "intro": {
+          "added": "凯新增 1 条终极技能强化「猛禽之舞 · 基础伤害」（60 / 80 / 100 / 120）。",
+          "changed": "4 名英雄调整基础技能（水晶室女、熊战士、玛尔斯、剧毒术士），21 名英雄共 99 条技能强化大幅加强（常规冷却缩减升至 10/15/20/25%，魔耗降低升至 7/10/13/16%）。",
+          "removed": "熊战士「怒意狂击 · 重置时间」独立强化已合并入「最大叠加层数」强化并移出单条池。"
+        },
+        "objects": [
+          {
+            "name": "淘汰之刃",
+            "owner": "斧王",
+            "icon": "skill:axe_culling_blade",
+            "changes": [
+              {
+                "label": "强化 · ",
+                "before": "100 / 175 / 250 / 325",
+                "after": "125 / 220 / 315 / 410",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 跳跃距离",
+                "before": "100 / 175 / 250 / 325",
+                "after": "125 / 220 / 315 / 410",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 伤害",
+                "before": "100 / 150 / 200 / 250",
+                "after": "125 / 190 / 255 / 320",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 速度提升（%）",
+                "before": "9 / 12 / 15 / 18",
+                "after": "12 / 16 / 20 / 24",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 加速持续时间",
+                "before": "1 / 2 / 3 / 4",
+                "after": "2 / 3 / 4 / 5",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "狂战士之吼",
+            "owner": "斧王",
+            "icon": "skill:axe_berserkers_call",
+            "changes": [
+              {
+                "label": "强化 · 护甲提升",
+                "before": "6 / 9 / 12 / 15",
+                "after": "8 / 12 / 16 / 20",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 额外攻击速度",
+                "before": "15 / 30 / 45 / 60",
+                "after": "20 / 40 / 60 / 80",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 持续时间",
+                "before": "0.5 / 0.75 / 1.0 / 1.25",
+                "after": "0.7 / 1 / 1.3 / 1.6",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 范围",
+                "before": "50 / 75 / 100 / 125",
+                "after": "65 / 100 / 135 / 170",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "冰封禁制",
+            "owner": "水晶室女",
+            "icon": "skill:crystal_maiden_frostbite",
+            "changes": [
+              {
+                "label": "基础技能 · 每秒伤害",
+                "before": "100",
+                "after": "100 / 120 / 140 / 160",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "一箭穿心",
+            "owner": "森海飞霞",
+            "icon": "skill:hoodwink_sharpshooter",
+            "changes": [
+              {
+                "label": "强化 · 最高伤害",
+                "before": "350 / 525 / 700 / 875",
+                "after": "440 / 660 / 880 / 1100",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "诱敌奇术",
+            "owner": "森海飞霞",
+            "icon": "skill:hoodwink_decoy",
+            "changes": [
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 野地奇袭作用范围",
+                "before": "50 / 75 / 100 / 125",
+                "after": "65 / 100 / 135 / 170",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 一箭穿心伤害（%）",
+                "before": "20 / 25 / 30 / 35",
+                "after": "26 / 32 / 38 / 44",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "野地奇袭",
+            "owner": "森海飞霞",
+            "icon": "skill:hoodwink_bushwhack",
+            "changes": [
+              {
+                "label": "强化 · 作用范围",
+                "before": "50 / 75 / 100 / 125",
+                "after": "65 / 100 / 135 / 170",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 总伤害",
+                "before": "100 / 150 / 200 / 250",
+                "after": "125 / 190 / 255 / 320",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "X标记",
+            "owner": "昆卡",
+            "icon": "skill:kunkka_x_marks_the_spot",
+            "changes": [
+              {
+                "label": "强化 · 返回伤害",
+                "before": "100 / 150 / 200 / 250",
+                "after": "125 / 190 / 255 / 320",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 护甲加成",
+                "before": "3 / 4 / 5 / 6",
+                "after": "5 / 6 / 7 / 8",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 移动速度加成（%）",
+                "before": "6 / 9 / 12 / 15",
+                "after": "8 / 12 / 16 / 20",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "龙破斩",
+            "owner": "莉娜",
+            "icon": "skill:lina_dragon_slave",
+            "changes": [
+              {
+                "label": "强化 · 伤害",
+                "before": "100 / 150 / 200 / 250",
+                "after": "125 / 190 / 255 / 320",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · ",
+                "before": "30 / 60 / 90 / 120",
+                "after": "40 / 80 / 120 / 160",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 宽度",
+                "before": "30 / 60 / 90 / 120",
+                "after": "40 / 80 / 120 / 160",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "伐木锯链",
+            "owner": "伐木机",
+            "icon": "skill:shredder_timber_chain",
+            "changes": [
+              {
+                "label": "强化 · ",
+                "before": "150 / 225 / 300 / 375",
+                "after": "190 / 285 / 380 / 475",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 速度",
+                "before": "300 / 450 / 600 / 750",
+                "after": "375 / 565 / 755 / 945",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 伤害",
+                "before": "80 / 120 / 160 / 200",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 范围",
+                "before": "40 / 60 / 80 / 100",
+                "after": "50 / 75 / 100 / 125",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "死亡旋风",
+            "owner": "伐木机",
+            "icon": "skill:shredder_whirling_death",
+            "changes": [
+              {
+                "label": "强化 · 每个击中单位提供属性",
+                "before": "0.25 / 0.5 / 0.75 / 1",
+                "after": "0.35 / 0.65 / 0.95 / 1.25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 范围",
+                "before": "50 / 75 / 100 / 125",
+                "after": "65 / 100 / 135 / 170",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 树倒额外伤害",
+                "before": "6 / 8 / 10 / 12",
+                "after": "8 / 11 / 14 / 17",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 伤害",
+                "before": "80 / 120 / 160 / 200",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "活性护甲",
+            "owner": "伐木机",
+            "icon": "skill:shredder_reactive_armor",
+            "changes": [
+              {
+                "label": "强化 · 额外护甲",
+                "before": "0.1 / 0.15 / 0.2 / 0.25",
+                "after": "0.15 / 0.25 / 0.35 / 0.45",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 额外生命恢复",
+                "before": "0.1 / 0.15 / 0.2 / 0.25",
+                "after": "0.15 / 0.25 / 0.35 / 0.45",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 最大叠加层数",
+                "before": "4 / 6 / 8 / 10",
+                "after": "5 / 8 / 11 / 14",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 叠加效果持续时间",
+                "before": "1.25 / 1.5 / 1.75 / 2",
+                "after": "1.75 / 2 / 2.25 / 2.5",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "榴霰弹",
+            "owner": "狙击手",
+            "icon": "skill:sniper_shrapnel",
+            "changes": [
+              {
+                "label": "强化 · 伤害",
+                "before": "20 / 35 / 50 / 65",
+                "after": "25 / 45 / 65 / 85",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 作用范围",
+                "before": "50 / 75 / 100 / 125",
+                "after": "65 / 100 / 135 / 170",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · ",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "瘟疫守卫",
+            "owner": "剧毒术士",
+            "icon": "skill:venomancer_plague_ward",
+            "changes": [
+              {
+                "label": "基础技能 · 守卫基础攻击力",
+                "before": "16 / 26 / 36 / 46",
+                "after": "20 / 40 / 60 / 80",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 守卫攻击力",
+                "before": "20 / 30 / 40 / 50",
+                "after": "25 / 40 / 55 / 70",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 守卫生命值",
+                "before": "50 / 100 / 150 / 200",
+                "after": "65 / 130 / 195 / 260",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "瘴气",
+            "owner": "剧毒术士",
+            "icon": "skill:venomancer_venomous_gale",
+            "changes": [
+              {
+                "label": "基础技能 · 冷却时间（秒）",
+                "before": "21 / 20 / 19 / 18",
+                "after": "17 / 15 / 13 / 11",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · ",
+                "before": "250 / 300 / 350 / 400",
+                "after": "315 / 380 / 445 / 510",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 弹道速度",
+                "before": "325 / 450 / 525 / 600",
+                "after": "410 / 565 / 660 / 750",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 初始伤害",
+                "before": "75 / 100 / 125 / 150",
+                "after": "100 / 130 / 160 / 190",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 每次伤害",
+                "before": "30 / 45 / 60 / 75",
+                "after": "40 / 60 / 80 / 100",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "异化",
+            "owner": "虚无之灵",
+            "icon": "skill:void_spirit_dissimilate",
+            "changes": [
+              {
+                "label": "强化 · ",
+                "before": "100 / 150 / 200 / 250",
+                "after": "125 / 190 / 255 / 320",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "猛禽之舞",
+            "owner": "凯",
+            "icon": "skill:kez_raptor_dance_png.vtex",
+            "changes": [
+              {
+                "label": "新增强化",
+                "terms": [
+                  "基础伤害：60 / 80 / 100 / 120"
+                ],
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "动人之舐",
+            "owner": "朗戈",
+            "icon": "skill:largo_catchy_lick",
+            "changes": [
+              {
+                "label": "强化 · 伤害",
+                "before": "100 / 150 / 200 / 250",
+                "after": "125 / 190 / 255 / 320",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 额外生命恢复",
+                "before": "3 / 4 / 5 / 6",
+                "after": "5 / 6 / 7 / 8",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · ",
+                "before": "100 / 150 / 200 / 250",
+                "after": "125 / 190 / 255 / 320",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 敌人拉回距离",
+                "before": "50 / 75 / 100 / 125",
+                "after": "65 / 100 / 135 / 170",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 友军拉回距离",
+                "before": "50 / 75 / 100 / 125",
+                "after": "65 / 100 / 135 / 170",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "回身踢",
+            "owner": "玛西",
+            "icon": "skill:marci_companion_run",
+            "changes": [
+              {
+                "label": "强化 · 眩晕时间",
+                "before": "0.5 / 0.75 / 1.0 / 1.25",
+                "after": "0.7 / 1 / 1.3 / 1.6",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 撞击伤害",
+                "before": "100 / 150 / 200 / 250",
+                "after": "125 / 190 / 255 / 320",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · ",
+                "before": "100 / 150 / 200 / 250",
+                "after": "125 / 190 / 255 / 320",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 施法 / 跳跃距离",
+                "before": "100 / 150 / 200 / 250",
+                "after": "125 / 190 / 255 / 320",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "过肩摔",
+            "owner": "玛西",
+            "icon": "skill:marci_grapple",
+            "changes": [
+              {
+                "label": "强化 · 冲击伤害",
+                "before": "100 / 150 / 200 / 250",
+                "after": "125 / 190 / 255 / 320",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 减速持续时间",
+                "before": "0.5 / 0.75 / 1.0 / 1.25",
+                "after": "0.7 / 1 / 1.3 / 1.6",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 范围",
+                "before": "50 / 75 / 100 / 125",
+                "after": "65 / 100 / 135 / 170",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 移动速度降低（%）",
+                "before": "15 / 20 / 25 / 30",
+                "after": "20 / 26 / 32 / 38",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "月神之箭",
+            "owner": "米拉娜",
+            "icon": "skill:mirana_arrow",
+            "changes": [
+              {
+                "label": "强化 · 最大额外伤害",
+                "before": "100 / 150 / 200 / 250",
+                "after": "125 / 190 / 255 / 320",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "群星风暴",
+            "owner": "米拉娜",
+            "icon": "skill:mirana_starfall",
+            "changes": [
+              {
+                "label": "强化 · 伤害",
+                "before": "100 / 150 / 200 / 250",
+                "after": "125 / 190 / 255 / 320",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 范围",
+                "before": "75 / 100 / 125 / 150",
+                "after": "100 / 130 / 160 / 190",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · ",
+                "before": "75 / 100 / 125 / 150",
+                "after": "100 / 130 / 160 / 190",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "电光石火",
+            "owner": "电炎绝手",
+            "icon": "skill:snapfire_scatterblast",
+            "changes": [
+              {
+                "label": "强化 · 伤害",
+                "before": "100 / 150 / 200 / 250",
+                "after": "125 / 190 / 255 / 320",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · ",
+                "before": "100 / 125 / 150 / 175",
+                "after": "130 / 160 / 190 / 220",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · ",
+                "before": "50 / 75 / 100 / 125",
+                "after": "65 / 100 / 135 / 170",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 平射距离",
+                "before": "50 / 75 / 100 / 125",
+                "after": "65 / 100 / 135 / 170",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "蜥蜴绝吻",
+            "owner": "电炎绝手",
+            "icon": "skill:snapfire_mortimer_kisses",
+            "changes": [
+              {
+                "label": "强化 · 每秒烧灼",
+                "before": "35 / 50 / 65 / 80",
+                "after": "45 / 65 / 85 / 105",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 火团伤害",
+                "before": "80 / 120 / 160 / 200",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 炎洼持续时间",
+                "before": "1.25 / 1.5 / 1.75 / 2.0",
+                "after": "1.75 / 2 / 2.25 / 2.5",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冲击范围",
+                "before": "30 / 60 / 90 / 120",
+                "after": "40 / 80 / 120 / 160",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 火团数量",
+                "before": "1 / 2 / 3 / 4",
+                "after": "2 / 3 / 4 / 5",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "龙炎饼干",
+            "owner": "电炎绝手",
+            "icon": "skill:snapfire_firesnap_cookie",
+            "changes": [
+              {
+                "label": "强化 · 撞击伤害",
+                "before": "100 / 150 / 200 / 250",
+                "after": "125 / 190 / 255 / 320",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 撞击范围",
+                "before": "50 / 75 / 100 / 125",
+                "after": "65 / 100 / 135 / 170",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "爆破起飞！",
+            "owner": "工程师",
+            "icon": "skill:techies_suicide",
+            "changes": [
+              {
+                "label": "强化 · 爆炸范围",
+                "before": "50 / 75 / 100 / 125",
+                "after": "65 / 100 / 135 / 170",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 全额伤害",
+                "before": "175 / 250 / 325 / 400",
+                "after": "220 / 315 / 410 / 505",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "邪异之握",
+            "owner": "贝格至友",
+            "icon": "skill:bex_eldritch_grasp_png.vtex",
+            "changes": [
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 每秒伤害",
+                "before": "10 / 15 / 20 / 25",
+                "after": "13 / 20 / 27 / 34",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 拉拽伤害",
+                "before": "80 / 120 / 160 / 200",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 作用范围",
+                "before": "50 / 75 / 100 / 125",
+                "after": "65 / 100 / 135 / 170",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 抓取范围",
+                "before": "50 / 75 / 100 / 125",
+                "after": "65 / 100 / 135 / 170",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 移动速度减缓（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 拉拽断开距离",
+                "before": "50 / 175 / 100 / 125",
+                "after": "65 / 220 / 125 / 160",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "寒冰之墙",
+            "owner": "祈求者",
+            "icon": "skill:invoker_ice_wall",
+            "changes": [
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 每秒伤害（火）",
+                "before": "16 / 24 / 32 / 40",
+                "after": "20 / 30 / 40 / 50",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 持续时间（冰）",
+                "before": "2.5 / 3.0 / 3.5 / 4",
+                "after": "3.5 / 4 / 4.5 / 5",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "幽灵漫步",
+            "owner": "祈求者",
+            "icon": "skill:invoker_ghost_walk",
+            "changes": [
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 生命恢复（冰）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "5 / 8 / 11 / 14",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 自身速度变化（雷）（%）",
+                "before": "4 / 8 / 12 / 16",
+                "after": "5 / 10 / 15 / 20",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "急速冷却",
+            "owner": "祈求者",
+            "icon": "skill:invoker_cold_snap",
+            "changes": [
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 急速冷却持续时间（冰）",
+                "before": "0.35 / 0.7 / 1.05 / 1.4",
+                "after": "0.5 / 1 / 1.5 / 2",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却伤害（冰）",
+                "before": "8 / 16 / 24 / 32",
+                "after": "10 / 20 / 30 / 40",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "飓风",
+            "owner": "祈求者",
+            "icon": "skill:invoker_tornado",
+            "changes": [
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 基础伤害",
+                "before": "100 / 150 / 200 / 250",
+                "after": "125 / 190 / 255 / 320",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 行进距离（雷）",
+                "before": "135 / 255 / 375 / 495",
+                "after": "170 / 320 / 470 / 620",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "护身甲盾",
+            "owner": "玛尔斯",
+            "icon": "skill:mars_bulwark",
+            "changes": [
+              {
+                "label": "基础技能 · 开启护甲加成",
+                "before": "0",
+                "after": "1 / 2 / 3 / 4",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 护甲加成",
+                "before": "2 / 3 / 4 / 5",
+                "after": "3 / 5 / 7 / 9",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 开启后移速损失（%）",
+                "before": "-3 / -6 / -9 / -12",
+                "after": "-4 / -8 / -12 / -16",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "神之谴戒",
+            "owner": "玛尔斯",
+            "icon": "skill:mars_gods_rebuke",
+            "changes": [
+              {
+                "label": "强化 · 致命一击伤害（%）",
+                "before": "40 / 60 / 80 / 100",
+                "after": "50 / 75 / 100 / 125",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 对队长和首领的额外伤害",
+                "before": "25 / 50 / 75 / 100",
+                "after": "35 / 65 / 95 / 125",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "气运之末",
+            "owner": "神谕者",
+            "icon": "skill:oracle_fortunes_end",
+            "changes": [
+              {
+                "label": "强化 · 伤害",
+                "before": "50 / 100 / 150 / 200",
+                "after": "65 / 130 / 195 / 260",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 最长缠绕时间",
+                "before": "0.25 / 0.5 / 0.75 / 1.0",
+                "after": "0.35 / 0.65 / 0.95 / 1.25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 最短缠绕时间",
+                "before": "0.25 / 0.5 / 0.75 / 1.0",
+                "after": "0.35 / 0.65 / 0.95 / 1.25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 范围",
+                "before": "50 / 75 / 100 / 125",
+                "after": "65 / 100 / 135 / 170",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "涤罪之焰",
+            "owner": "神谕者",
+            "icon": "skill:oracle_purifying_flames",
+            "changes": [
+              {
+                "label": "强化 · 伤害",
+                "before": "100 / 150 / 200 / 250",
+                "after": "125 / 190 / 255 / 320",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 每秒治疗量",
+                "before": "12 / 16 / 20 / 24",
+                "after": "15 / 20 / 25 / 30",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 治疗生命值总量",
+                "before": "120 / 160 / 200 / 240",
+                "after": "150 / 200 / 250 / 300",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "怒意狂击",
+            "owner": "熊战士",
+            "icon": "skill:ursa_fury_swipes",
+            "changes": [
+              {
+                "label": "基础技能 · 最大叠加层数",
+                "before": "5 / 6 / 7 / 8",
+                "after": "6 / 7 / 8 / 9",
+                "kind": "changed"
+              },
+              {
+                "label": "合并移出独立强化",
+                "text": "原独立的「重置时间 / 重置时间（首领）」强化已合并至「最大叠加层数」强化，不再作为单独条目刷新。",
+                "kind": "removed"
+              },
+              {
+                "label": "最大叠加层数强化新增字段",
+                "text": "合并吸收「重置时间（1 / 1.5 / 2 / 2.5）」与「重置时间（首领）（1 / 1.5 / 2 / 2.5）」。",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "超强力量",
+            "owner": "熊战士",
+            "icon": "skill:ursa_overpower",
+            "changes": [
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 攻击速度提升",
+                "before": "30 / 45 / 60 / 75",
+                "after": "40 / 60 / 80 / 100",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "震撼大地",
+            "owner": "熊战士",
+            "icon": "skill:ursa_earthshock",
+            "changes": [
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 跳跃距离",
+                "before": "50 / 75 / 100 / 125",
+                "after": "65 / 100 / 135 / 170",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 移动速度减缓（%）",
+                "before": "-4 / -6 / -8 / -10",
+                "after": "-5 / -8 / -11 / -14",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 作用范围",
+                "before": "50 / 75 / 100 / 125",
+                "after": "65 / 100 / 135 / 170",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · ",
+                "before": "100 / 150 / 200 / 250",
+                "after": "125 / 190 / 255 / 320",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "强力击",
+            "owner": "风行者",
+            "icon": "skill:windrunner_powershot",
+            "changes": [
+              {
+                "label": "强化 · 额外伤害",
+                "before": "100 / 150 / 200 / 250",
+                "after": "125 / 190 / 255 / 320",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 弩箭宽度",
+                "before": "10 / 20 / 30 / 40",
+                "after": "13 / 26 / 39 / 52",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 移动速度减缓（%）",
+                "before": "10 / 15 / 20 / 25",
+                "after": "13 / 20 / 27 / 34",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 减速持续时间",
+                "before": "1 / 1.5 / 2 / 2.5",
+                "after": "1.25 / 2 / 2.75 / 3.5",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "束缚击",
+            "owner": "风行者",
+            "icon": "skill:windrunner_shackleshot",
+            "changes": [
+              {
+                "label": "强化 · 束缚时间",
+                "before": "0.8 / 1.2 / 1.6 / 2.0",
+                "after": "1 / 1.5 / 2 / 2.5",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 伤害",
+                "before": "80 / 120 / 160 / 200",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "上界重锤",
+            "owner": "破晓辰星",
+            "icon": "skill:dawnbreaker_celestial_hammer_png.vtex",
+            "changes": [
+              {
+                "label": "强化 · 冷却缩减（%）",
+                "before": "8 / 12 / 16 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "7 / 10 / 13 / 16",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 战锤伤害",
+                "before": "50 / 75 / 100 / 125",
+                "after": "65 / 100 / 135 / 170",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 炽烈之径每秒烧灼",
+                "before": "16 / 24 / 32 / 40",
+                "after": "20 / 30 / 40 / 50",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 炽烈之径持续时间",
+                "before": "0.5 / 0.75 / 1 / 1.25",
+                "after": "0.7 / 1 / 1.3 / 1.6",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 施法距离",
+                "before": "150 / 225 / 300 / 375",
+                "after": "190 / 285 / 380 / 475",
+                "kind": "changed"
+              },
+              {
+                "label": "强化 · 炽烈之径作用范围",
+                "before": "40 / 60 / 80 / 100",
+                "after": "50 / 75 / 100 / 125",
+                "kind": "changed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "souvenirs",
+        "title": "纪念品",
+        "unit": "件纪念品",
+        "intro": {
+          "changed": "32 件纪念品本体数值或机制调整（30 件加强、仅虚妄先知的手稿每层增伤由 20% 回调至 15%），另有 16 条纪念品强化同步调整。"
+        },
+        "objects": [
+          {
+            "name": "史德利古尔之牙",
+            "owner": "通用纪念品",
+            "icon": "souvenir:dark_carnival_relic_strygwyrs_tooth",
+            "changes": [
+              {
+                "label": "纪念品强化 · 击杀时最大生命值治疗（%）",
+                "before": "0 / 0 / 0.75 / 1.0",
+                "after": "0 / 0 / 1 / 1.25",
+                "kind": "changed"
+              },
+              {
+                "label": "纪念品强化 · 冷却缩减（%）",
+                "before": "0 / 0 / 14 / 20",
+                "after": "0 / 0 / 18 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "纪念品强化 · 血祭伤害",
+                "before": "0 / 0 / 70 / 100",
+                "after": "0 / 0 / 90 / 125",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "斯洛姆哨声",
+            "owner": "通用纪念品",
+            "icon": "souvenir:dark_carnival_relic_wild_raptors",
+            "changes": [
+              {
+                "label": "本体 · 猛禽俯冲间隔（秒）",
+                "before": "4",
+                "after": "3",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "爱由莎的吊坠",
+            "owner": "通用纪念品",
+            "icon": "souvenir:dark_carnival_relic_holy_persuasion",
+            "changes": [
+              {
+                "label": "纪念品强化 · 额外生命值（%）",
+                "before": "0 / 0 / 20 / 25",
+                "after": "0 / 0 / 25 / 35",
+                "kind": "changed"
+              },
+              {
+                "label": "纪念品强化 · 移动速度加成",
+                "before": "0 / 0 / 20 / 25",
+                "after": "0 / 0 / 25 / 35",
+                "kind": "changed"
+              },
+              {
+                "label": "纪念品强化 · 对友军持续时间",
+                "before": "0 / 0 / 3 / 4",
+                "after": "0 / 0 / 4 / 5",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "织机卫士的护腿",
+            "owner": "通用纪念品",
+            "icon": "souvenir:dark_carnival_relic_shukuchi",
+            "changes": [
+              {
+                "label": "纪念品强化 · 伤害",
+                "before": "0 / 0 / 100 / 150",
+                "after": "0 / 0 / 150 / 300",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "刽子手的磨刀石",
+            "owner": "斧王",
+            "icon": "souvenir:dark_carnival_relic_executioners_whetstone",
+            "changes": [
+              {
+                "label": "本体 · 每个小兵增加纯粹伤害",
+                "before": "20",
+                "after": "25",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "微型冰屋",
+            "owner": "水晶室女",
+            "icon": "souvenir:dark_carnival_relic_miniature_igloo",
+            "changes": [
+              {
+                "label": "本体 · 治疗比例（%）",
+                "before": "50",
+                "after": "100",
+                "kind": "changed"
+              },
+              {
+                "label": "本体机制新增",
+                "text": "对敌人施放冰封禁制时，现在也会沿路径治疗友方英雄。",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "霜冻吊坠",
+            "owner": "水晶室女",
+            "icon": "souvenir:dark_carnival_relic_frosty_locket",
+            "changes": [
+              {
+                "label": "本体 · 冰霜新星伤害转护盾（%）",
+                "before": "50",
+                "after": "65",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "量子指套",
+            "owner": "黑暗贤者",
+            "icon": "souvenir:dark_carnival_relic_quantum_knuckles",
+            "changes": [
+              {
+                "label": "本体 · 持续时间（秒）",
+                "before": "12",
+                "after": "15",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 分裂伤害（%）",
+                "before": "30",
+                "after": "40",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 分裂范围（真空范围的%）",
+                "before": "100",
+                "after": "125",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 每名敌人智力",
+                "before": "3",
+                "after": "4",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "火箭装置",
+            "owner": "矮人直升机",
+            "icon": "souvenir:dark_carnival_relic_rocket_rig",
+            "changes": [
+              {
+                "label": "本体 · 额外持续时间（秒）",
+                "before": "1",
+                "after": "1.5",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 施法距离",
+                "before": "650",
+                "after": "815",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "飞行员电台",
+            "owner": "矮人直升机",
+            "icon": "souvenir:dark_carnival_relic_aviators_radio",
+            "changes": [
+              {
+                "label": "本体 · 召唤飞弹威力（%）",
+                "before": "60",
+                "after": "75",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "松鼠瞄准镜",
+            "owner": "森海飞霞",
+            "icon": "souvenir:dark_carnival_relic_squirrel_scope",
+            "changes": [
+              {
+                "label": "本体新增 · 一箭穿心魔耗降低（%）",
+                "text": "新增基础数值：50",
+                "kind": "changed"
+              },
+              {
+                "label": "本体新增 · 每关最多计入队长数",
+                "text": "新增基础数值：5",
+                "kind": "changed"
+              },
+              {
+                "label": "本体上限机制调整",
+                "text": "每关上限由固定 5% 技能增强改为最多计入 5 名队长（可随强化提高上限）。",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 每名队长技能增强（%）",
+                "before": "1",
+                "after": "2",
+                "kind": "changed"
+              },
+              {
+                "label": "纪念品强化移除 · 每关最高技能增强（%）",
+                "text": "移出原字段（原值 0 / 0 / 1 / 2），配合本体改为按队长人数封顶。",
+                "kind": "changed"
+              },
+              {
+                "label": "纪念品强化 · 每个队长技能增强（%）",
+                "before": "0 / 0 / 0.5 / 1",
+                "after": "0 / 0 / 1 / 2",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "深海之足",
+            "owner": "昆卡",
+            "icon": "souvenir:dark_carnival_relic_sea_legs",
+            "changes": [
+              {
+                "label": "本体 · 洪流伤害（%）",
+                "before": "60",
+                "after": "75",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "最亮核心",
+            "owner": "莉娜",
+            "icon": "souvenir:dark_carnival_relic_brightest_core",
+            "changes": [
+              {
+                "label": "本体 · 火球数量",
+                "before": "5",
+                "after": "7",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "旋风装置",
+            "owner": "伐木机",
+            "icon": "souvenir:dark_carnival_relic_sappers_blade",
+            "changes": [
+              {
+                "label": "本体 · 死亡旋风威力（%）",
+                "before": "40",
+                "after": "65",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "生命锯链",
+            "owner": "伐木机",
+            "icon": "souvenir:dark_carnival_relic_lifeline_chain",
+            "changes": [
+              {
+                "label": "本体 · 护盾持续时间（秒）",
+                "before": "10",
+                "after": "13",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 护盾比例（%）",
+                "before": "100",
+                "after": "125",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "短管枪筒",
+            "owner": "狙击手",
+            "icon": "souvenir:dark_carnival_relic_sawed_off_barrel",
+            "changes": [
+              {
+                "label": "本体 · 冷却时间（秒）",
+                "before": "8",
+                "after": "6",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 射程",
+                "before": "600",
+                "after": "750",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 爆头伤害倍数",
+                "before": "2",
+                "after": "2.5",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 爆头减速倍数",
+                "before": "10",
+                "after": "13",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 击退比例（%）",
+                "before": "50",
+                "after": "65",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 魔法消耗",
+                "before": "40",
+                "after": "30",
+                "kind": "changed"
+              },
+              {
+                "label": "纪念品强化 · 距离",
+                "before": "0 / 0 / 150 / 225",
+                "after": "0 / 0 / 190 / 285",
+                "kind": "changed"
+              },
+              {
+                "label": "纪念品强化 · 爆头伤害倍数",
+                "before": "0 / 0 / 0.25 / 0.5",
+                "after": "0 / 0 / 0.35 / 0.65",
+                "kind": "changed"
+              },
+              {
+                "label": "纪念品强化 · 减速倍数",
+                "before": "0 / 0 / 4 / 6",
+                "after": "0 / 0 / 5 / 8",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "高射炮弹",
+            "owner": "狙击手",
+            "icon": "souvenir:dark_carnival_relic_flak_bombs",
+            "changes": [
+              {
+                "label": "纪念品强化 · 所受榴霰弹伤害（%）",
+                "before": "0 / 0 / 35 / 50",
+                "after": "0 / 0 / 45 / 65",
+                "kind": "changed"
+              },
+              {
+                "label": "纪念品强化 · 眩晕时间",
+                "before": "0 / 0 / 0.75 / 1",
+                "after": "0 / 0 / 1 / 1.25",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "巢居之瓮",
+            "owner": "剧毒术士",
+            "icon": "souvenir:dark_carnival_relic_nesting_urn",
+            "changes": [
+              {
+                "label": "本体 · 继承总攻击力（%）",
+                "before": "85",
+                "after": "110",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 继承总生命值（%）",
+                "before": "85",
+                "after": "110",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "裂隙急救包",
+            "owner": "虚无之灵",
+            "icon": "souvenir:dark_carnival_relic_rift_aid_kit",
+            "changes": [
+              {
+                "label": "本体 · 治疗比例（%）",
+                "before": "50",
+                "after": "65",
+                "kind": "changed"
+              },
+              {
+                "label": "纪念品强化 · 异化伤害治疗（%）",
+                "before": "0 / 0 / 30 / 45",
+                "after": "0 / 0 / 40 / 60",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "隼影护符",
+            "owner": "凯",
+            "icon": "souvenir:dark_carnival_relic_shadowhawks_charm",
+            "changes": [
+              {
+                "label": "本体 · 触发减冷却（秒）",
+                "before": "3",
+                "after": "4",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 隐身持续时间（秒）",
+                "before": "3",
+                "after": "4",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "无底食道",
+            "owner": "朗戈",
+            "icon": "souvenir:dark_carnival_relic_bottomless_gullet",
+            "changes": [
+              {
+                "label": "本体 · 队长力量倍数",
+                "before": "3",
+                "after": "4",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 每次击杀力量",
+                "before": "0.5",
+                "after": "0.7",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "月光箭羽",
+            "owner": "米拉娜",
+            "icon": "souvenir:dark_carnival_relic_moonlit_fletching",
+            "changes": [
+              {
+                "label": "本体 · 每次击杀增伤（%）",
+                "before": "3",
+                "after": "4",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "亡魂护符",
+            "owner": "琼英碧灵",
+            "icon": "souvenir:dark_carnival_relic_revenant_charm",
+            "changes": [
+              {
+                "label": "本体 · 亡魂攻击间隔（秒）",
+                "before": "2.25",
+                "after": "1.75",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "无休之弹",
+            "owner": "琼英碧灵",
+            "icon": "souvenir:dark_carnival_relic_restless_round",
+            "changes": [
+              {
+                "label": "本体 · 击中队长产生亡魂数",
+                "before": "2",
+                "after": "3",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 亡魂持续时间（秒）",
+                "before": "4",
+                "after": "5",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 亡魂可命中次数",
+                "before": "1",
+                "after": "2",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "翻糖饼干",
+            "owner": "电炎绝手",
+            "icon": "souvenir:dark_carnival_relic_sugarsnaps",
+            "changes": [
+              {
+                "label": "本体新增 · 力量转为撞击伤害（%）",
+                "text": "新增基础数值：50",
+                "kind": "changed"
+              },
+              {
+                "label": "纪念品强化新增 · 力量转为伤害（%）",
+                "text": "新增字段数值：0 / 0 / 25 / 50",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "自动火炮",
+            "owner": "电炎绝手",
+            "icon": "souvenir:dark_carnival_relic_autocannon",
+            "changes": [
+              {
+                "label": "本体 · 冷却时间（秒）",
+                "before": "1.0",
+                "after": "0.75",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 索敌范围",
+                "before": "450",
+                "after": "565",
+                "kind": "changed"
+              },
+              {
+                "label": "纪念品强化 · 冷却缩减（%）",
+                "before": "0 / 0 / 20 / 30",
+                "after": "0 / 0 / 25 / 40",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "龙炎炮弹",
+            "owner": "电炎绝手",
+            "icon": "souvenir:dark_carnival_relic_dragon_shells",
+            "changes": [
+              {
+                "label": "纪念品强化 · 电光石火额外充能次数",
+                "before": "0 / 0 / 1 / 2",
+                "after": "0 / 0 / 2 / 3",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "凤凰余烬",
+            "owner": "工程师",
+            "icon": "souvenir:dark_carnival_relic_supernova",
+            "changes": [
+              {
+                "label": "本体 · 太阳生命格数",
+                "before": "8",
+                "after": "10",
+                "kind": "changed"
+              },
+              {
+                "label": "纪念品强化 · 每秒烧灼伤害",
+                "before": "0 / 0 / 20 / 40",
+                "after": "0 / 0 / 25 / 50",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "狂战士器具",
+            "owner": "巨魔战将",
+            "icon": "souvenir:dark_carnival_relic_berserkers_kit",
+            "changes": [
+              {
+                "label": "本体机制新增",
+                "text": "旋风飞斧命中每个敌人时现在额外触发一次 50% 攻击力的即时攻击（与残废/诱捕共享倍率）。",
+                "kind": "changed"
+              },
+              {
+                "label": "纪念品强化 · 攻击与残废/诱捕效果（%）",
+                "before": "0 / 0 / 30 / 45",
+                "after": "0 / 0 / 25 / 50",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "飞斧戏法",
+            "owner": "巨魔战将",
+            "icon": "souvenir:dark_carnival_relic_trick_hatchets",
+            "changes": [
+              {
+                "label": "本体 · 冷却时间（秒）",
+                "before": "3",
+                "after": "2.25",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 远程飞斧数量",
+                "before": "1",
+                "after": "2",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 搜索范围",
+                "before": "700",
+                "after": "875",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "丰饶外衣",
+            "owner": "贝格至友",
+            "icon": "souvenir:dark_carnival_relic_fertile_wraps",
+            "changes": [
+              {
+                "label": "本体 · 生成寰宇魔物概率（%）",
+                "before": "50",
+                "after": "65",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "塞卓昂的四重碎片",
+            "owner": "祈求者",
+            "icon": "souvenir:dark_carnival_relic_frostbound_compass",
+            "changes": [
+              {
+                "label": "本体 · 急速冷却弹跳范围",
+                "before": "500",
+                "after": "625",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 寒冰之墙伤害（%）",
+                "before": "50",
+                "after": "65",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 寒冰之墙减速（%）",
+                "before": "50",
+                "after": "65",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 冰锥冻结伤害（%）",
+                "before": "100",
+                "after": "125",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "全面谴戒",
+            "owner": "玛尔斯",
+            "icon": "souvenir:dark_carnival_relic_total_rebuke",
+            "changes": [
+              {
+                "label": "纪念品强化 · 额外距离",
+                "before": "0 / 0 / 75 / 100",
+                "after": "0 / 0 / 95 / 125",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "虚妄先知的手稿",
+            "owner": "神谕者",
+            "icon": "souvenir:dark_carnival_relic_false_prophets_manuscripts",
+            "changes": [
+              {
+                "label": "本体 · 每层伤害增强（%）",
+                "before": "20",
+                "after": "15",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "位面转移护手",
+            "owner": "裂魂人",
+            "icon": "souvenir:dark_carnival_relic_planeshifting_gauntlets",
+            "changes": [
+              {
+                "label": "本体 · 额外攻击速度",
+                "before": "75",
+                "after": "95",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 额外移动速度",
+                "before": "75",
+                "after": "95",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 随机效果触发几率加成（%）",
+                "before": "25",
+                "after": "35",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "沉重骰子",
+            "owner": "裂魂人",
+            "icon": "souvenir:dark_carnival_relic_heavy_dice",
+            "changes": [
+              {
+                "label": "本体 · 巨力重击吸血（%）",
+                "before": "50",
+                "after": "65",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 再次重击几率（%）",
+                "before": "60",
+                "after": "75",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "统帅华服",
+            "owner": "裂魂人",
+            "icon": "souvenir:dark_carnival_relic_imperators_regalia",
+            "changes": [
+              {
+                "label": "本体 · 重击威力（%）",
+                "before": "50",
+                "after": "65",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 重击范围",
+                "before": "400",
+                "after": "500",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 克隆体持续时间（秒）",
+                "before": "30",
+                "after": "40",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 生成克隆体所需距离",
+                "before": "600",
+                "after": "480",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 克隆体触发范围",
+                "before": "150",
+                "after": "190",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "脏脏利爪",
+            "owner": "熊战士",
+            "icon": "souvenir:dark_carnival_relic_dirty_claws",
+            "changes": [
+              {
+                "label": "本体 · 技能吸血（%）",
+                "before": "30",
+                "after": "50",
+                "kind": "changed"
+              },
+              {
+                "label": "本体 · 施加怒意狂击层数",
+                "before": "1",
+                "after": "2",
+                "kind": "changed"
+              },
+              {
+                "label": "纪念品强化 · 震撼大地技能吸血（%）",
+                "before": "0 / 0 / 6 / 12",
+                "after": "0 / 0 / 20 / 30",
+                "kind": "changed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "equipment",
+        "title": "装备与商店",
+        "unit": "项",
+        "intro": {
+          "changed": "强化净化工具价格由 1,000 金大幅下调至 625 金（8 折特惠 500 金），并修复秘术师铠甲护盾失效问题。"
+        },
+        "objects": [
+          {
+            "name": "强化净化工具",
+            "owner": "商店 / 镶孔工具",
+            "icon": "",
+            "changes": [
+              {
+                "label": "商店原价（金）",
+                "before": "1000",
+                "after": "625",
+                "kind": "changed"
+              },
+              {
+                "label": "限时特惠 8 折实付（金）",
+                "before": "800",
+                "after": "500",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "秘术师铠甲",
+            "owner": "古董装备",
+            "icon": "equip:force_field",
+            "changes": [
+              {
+                "label": "逻辑修复",
+                "text": "修复了秘术师铠甲护盾未正常生效的问题。",
+                "kind": "changed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "events",
+        "title": "关卡、首领与奇遇",
+        "unit": "项",
+        "intro": {
+          "changed": "六大机械人首领难度血量成长下调约 40%，狱卒攻击力与重击范围削弱，阿哈利姆隐藏房间与拉比克出现概率规则调整，并上线紫色邪异刷新箱与多项交互修复。"
+        },
+        "objects": [
+          {
+            "name": "法师之巅",
+            "owner": "隐藏首领 / 路线规则",
+            "icon": "boss:combat_15_aghanim",
+            "bossDetails": true,
+            "changes": [
+              {
+                "label": "隐藏房间生成规则",
+                "text": "在模式配置中显式写入：难度 6（疯魔）起每局按 25% 概率生成隐藏房间。",
+                "kind": "changed"
+              },
+              {
+                "label": "拉比克第 1 关休息室出现概率",
+                "before": "25%",
+                "after": "100%",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "卷轴商人（波戈）",
+            "owner": "奇遇事件",
+            "icon": "",
+            "changes": [
+              {
+                "label": "强化净化工具奖励数量",
+                "before": "1 个",
+                "after": "2 个",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "六大机械人首领",
+            "owner": "第 1、2 幕终章首领",
+            "icon": "boss:combat_9_lich_automaton",
+            "changes": [
+              {
+                "label": "巫妖机械人 · 难度血量成长",
+                "before": "3500",
+                "after": "2000",
+                "kind": "changed"
+              },
+              {
+                "label": "斯温机械人 · 难度血量成长",
+                "before": "3300",
+                "after": "2000",
+                "kind": "changed"
+              },
+              {
+                "label": "变体精灵机械人 · 难度血量成长",
+                "before": "3000",
+                "after": "1800",
+                "kind": "changed"
+              },
+              {
+                "label": "潮汐猎人机械人 · 难度血量成长",
+                "before": "1500",
+                "after": "900",
+                "kind": "changed"
+              },
+              {
+                "label": "帕格纳机械人 · 难度血量成长",
+                "before": "1250",
+                "after": "750",
+                "kind": "changed"
+              },
+              {
+                "label": "噬魂鬼机械人 · 难度血量成长",
+                "before": "850",
+                "after": "500",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "狱卒",
+            "owner": "敌方单位",
+            "icon": "",
+            "changes": [
+              {
+                "label": "基础攻击力",
+                "before": "2750–3000",
+                "after": "2625–2875",
+                "kind": "changed"
+              },
+              {
+                "label": "重击施法距离",
+                "before": "450",
+                "after": "310",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "邪异怪物刷新箱与局内体验",
+            "owner": "关卡与交互修复",
+            "icon": "",
+            "changes": [
+              {
+                "label": "邪异刷新箱视觉区分",
+                "text": "包含邪异精英敌人的刷新箱现在显示为紫色，便于提前走位识别。",
+                "kind": "changed"
+              },
+              {
+                "label": "客户端与服务端逻辑修复",
+                "text": "修复龙炎脆饼治疗未受技能增强加成、第 3 名玩家踩按钮提前播报催促语音、科里奥克奇钩子偶发隐身、右键攻击/反补友军设置下无法交互找回失物水晶与交付 NPC 等问题。",
+                "kind": "changed"
+              },
+              {
+                "label": "官方简中译名调整",
+                "text": "最终首领二阶段关卡名由「安可」调整为「返场环节」，可选目标「夺回」调整为「找回失物」。",
+                "kind": "changed"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "comparison": "本期严格对照上一版已同步客户端 Build 27428287（Client 7035）与本机最新客户端 Build 27487976（Client 7038）的解包配置。游戏内 12 月 17 日英文汇总日志中已提前在 Build 27428287 实装的旧变动不重复计入。",
+    "source": "https://github.com/SteamDatabase/GameTracking-Dota2/commit/15d26bba",
+    "affixSummary": "强化总数维持 830 条（新增 1 条、合并移出 1 条），共 99 条英雄技能强化与 16 条纪念品强化调整了数值或字段。"
+  },
+  {
+    "date": "2026-12-10",
+    "build": "27273056",
+    "title": "贝格至友、破晓辰星加入迷乱奇境",
+    "intro": "花衣小丑和木偶王难度现已开放。解锁疯魔后，每次击败科里奥克奇，下一次挑战的难度都会提高。",
+    "heroes": [
+      {
+        "name": "贝格至友",
+        "icon": "hero:bex",
+        "info": "免费解锁 · 20 条技能强化"
+      },
+      {
+        "name": "破晓辰星",
+        "icon": "hero:dawnbreaker",
+        "info": "第二幕第二章 · 100 齿轮解锁 · 17 条技能强化"
+      }
+    ],
+    "totals": [
+      [
+        "活动英雄",
+        29,
+        31
+      ],
+      [
+        "纪念品",
+        176,
+        184
+      ],
+      [
+        "装备",
+        203,
+        209
+      ],
+      [
+        "强化",
+        783,
+        830
+      ]
+    ],
+    "sections": [
+      {
+        "id": "heroes",
+        "title": "英雄与技能",
+        "unit": "组技能",
+        "intro": {
+          "added": "新增 40 条英雄技能强化，其中贝格至友和破晓辰星共有 37 条。",
+          "changed": "至少 127 条原有英雄技能强化调整了数值。",
+          "removed": "3 条英雄技能强化已移出当前强化池。"
+        },
+        "objects": [
+          {
+            "name": "寰宇魔物",
+            "owner": "贝格至友",
+            "icon": "skill:bex_cosmic_horrors",
+            "changes": [
+              {
+                "label": "新增强化",
+                "terms": [
+                  "缩短冷却时间并降低魔法消耗",
+                  "魔物的生命、攻击力（最低及最高）和移动速度",
+                  "冲击伤害、作用范围与缠绕时间",
+                  "额外技能等级"
+                ],
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "邪异之握",
+            "owner": "贝格至友",
+            "icon": "skill:bex_eldritch_grasp",
+            "changes": [
+              {
+                "label": "新增强化",
+                "terms": [
+                  "缩短冷却时间并降低魔法消耗",
+                  "每秒伤害、拉拽伤害",
+                  "额外技能等级",
+                  "作用范围、抓取范围、移动速度减缓（%）、拉拽断开距离"
+                ],
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "神嚎之沌",
+            "owner": "贝格至友",
+            "icon": "skill:bex_howling_mass",
+            "changes": [
+              {
+                "label": "新增强化",
+                "terms": [
+                  "持续时间、护盾",
+                  "魔晶专属：释放魔物的护盾阈值",
+                  "额外技能等级",
+                  "缩短冷却时间并降低魔法消耗（同时作用于鲸吞）",
+                  "每秒伤害、伤害范围、伤害（同时作用于鲸吞）"
+                ],
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "疯狂之渊",
+            "owner": "贝格至友",
+            "icon": "skill:bex_madness",
+            "changes": [
+              {
+                "label": "新增强化",
+                "terms": [
+                  "额外魔法伤害、爆发伤害"
+                ],
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "舒格斯尖啸",
+            "owner": "贝格至友",
+            "icon": "skill:bex_shriek",
+            "changes": [
+              {
+                "label": "新增强化",
+                "terms": [
+                  "缩短冷却时间并降低魔法消耗",
+                  "每次伤害、伤害次数",
+                  "额外技能等级",
+                  "作用范围、神嚎之沌作用范围"
+                ],
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "彼端触须",
+            "owner": "贝格至友",
+            "icon": "",
+            "changes": [
+              {
+                "label": "新增强化",
+                "terms": [
+                  "神杖专属：攻击距离、减速持续时间",
+                  "神杖专属：伤害、攻击频率"
+                ],
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "辰星破晓",
+            "owner": "破晓辰星",
+            "icon": "skill:dawnbreaker_break_of_dawn",
+            "changes": [
+              {
+                "label": "新增强化",
+                "terms": [
+                  "每层伤害（%）"
+                ],
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "上界重锤",
+            "owner": "破晓辰星",
+            "icon": "skill:dawnbreaker_celestial_hammer",
+            "changes": [
+              {
+                "label": "新增强化",
+                "terms": [
+                  "缩短冷却时间并降低魔法消耗",
+                  "战锤伤害、炽烈之径每秒烧灼、炽烈之径持续时间",
+                  "额外技能等级",
+                  "施法距离、炽烈之径作用范围"
+                ],
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "星破天惊",
+            "owner": "破晓辰星",
+            "icon": "skill:dawnbreaker_fire_wreath",
+            "changes": [
+              {
+                "label": "新增强化",
+                "terms": [
+                  "缩短冷却时间并降低魔法消耗",
+                  "挥击与撞击的额外伤害",
+                  "额外技能等级",
+                  "挥击范围、撞击范围、撞击眩晕时间"
+                ],
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "熠熠生辉",
+            "owner": "破晓辰星",
+            "icon": "skill:dawnbreaker_luminosity",
+            "changes": [
+              {
+                "label": "新增强化",
+                "terms": [
+                  "额外伤害",
+                  "来自队长的治疗（%）、来自单位的治疗（%）、治疗作用范围",
+                  "额外技能等级"
+                ],
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "天光现世",
+            "owner": "破晓辰星",
+            "icon": "skill:dawnbreaker_solar_guardian",
+            "changes": [
+              {
+                "label": "新增强化",
+                "terms": [
+                  "缩短冷却时间并降低魔法消耗",
+                  "额外技能等级",
+                  "每次脉冲治疗、每次脉冲伤害",
+                  "落地作用范围、落地眩晕时间、落地伤害",
+                  "神杖专属：神杖升级光环持续时间"
+                ],
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "反击螺旋",
+            "owner": "斧王",
+            "icon": "skill:axe_counter_helix",
+            "changes": [
+              {
+                "label": "伤害",
+                "before": "40 / 60 / 80 / 100",
+                "after": "40 / 70 / 100 / 130",
+                "kind": "changed"
+              },
+              {
+                "label": "范围",
+                "before": "50 / 75 / 125 / 150",
+                "after": "50 / 75 / 100 / 125",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "冰霜新星",
+            "owner": "水晶室女",
+            "icon": "skill:crystal_maiden_crystal_nova",
+            "changes": [
+              {
+                "label": "伤害",
+                "before": "90 / 135 / 185 / 225",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "奥术光环",
+            "owner": "水晶室女",
+            "icon": "skill:crystal_maiden_brilliance_aura",
+            "changes": [
+              {
+                "label": "魔法恢复",
+                "before": "0.5 / 0.75 / 1 / 1.25",
+                "after": "1 / 1.25 / 1.5 / 1.75",
+                "kind": "changed"
+              },
+              {
+                "label": "魔法回复",
+                "before": "50 / 75 / 100 / 125",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "真空",
+            "owner": "黑暗贤者",
+            "icon": "skill:dark_seer_vacuum",
+            "changes": [
+              {
+                "label": "范围",
+                "before": "50 / 75 / 100 / 150",
+                "after": "75 / 100 / 125 / 150",
+                "kind": "changed"
+              },
+              {
+                "label": "伤害",
+                "before": "100 / 150 / 200 / 250",
+                "after": "125 / 175 / 225 / 275",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "离子外壳",
+            "owner": "黑暗贤者",
+            "icon": "skill:dark_seer_ion_shell",
+            "changes": [
+              {
+                "label": "每秒伤害",
+                "before": "20 / 30 / 40 / 50",
+                "after": "24 / 36 / 48 / 60",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "普通一拳",
+            "owner": "黑暗贤者",
+            "icon": "skill:dark_seer_normal_punch",
+            "changes": [
+              {
+                "label": "伤害上限",
+                "before": "100 / 150 / 200 / 250",
+                "after": "100 / 175 / 250 / 325",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "火箭弹幕",
+            "owner": "矮人直升机",
+            "icon": "skill:gyrocopter_rocket_barrage",
+            "changes": [
+              {
+                "label": "范围",
+                "before": "45 / 85 / 125 / 165",
+                "after": "75 / 100 / 125 / 150",
+                "kind": "changed"
+              },
+              {
+                "label": "每秒发射导弹数",
+                "before": "3 / 4 / 5 / 6",
+                "after": "4 / 5 / 6 / 7",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "追踪导弹",
+            "owner": "矮人直升机",
+            "icon": "skill:gyrocopter_homing_missile",
+            "changes": [
+              {
+                "label": "伤害加深持续时间",
+                "before": "1 / 2 / 3 / 4",
+                "after": "1.5 / 2 / 2.5 / 3",
+                "kind": "changed"
+              },
+              {
+                "label": "伤害",
+                "before": "110 / 205 / 300 / 395",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "召唤飞弹",
+            "owner": "矮人直升机",
+            "icon": "skill:gyrocopter_call_down",
+            "changes": [
+              {
+                "label": "导弹伤害",
+                "before": "150 / 200 / 250 / 300",
+                "after": "200 / 275 / 350 / 425",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "爆栗出击",
+            "owner": "森海飞霞",
+            "icon": "skill:hoodwink_acorn_shot",
+            "changes": [
+              {
+                "label": "额外伤害",
+                "before": "45 / 75 / 105 / 145",
+                "after": "60 / 90 / 120 / 150",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "野地奇袭",
+            "owner": "森海飞霞",
+            "icon": "skill:hoodwink_bushwhack",
+            "changes": [
+              {
+                "label": "总伤害",
+                "before": "90 / 135 / 180 / 225",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "密林奔走",
+            "owner": "森海飞霞",
+            "icon": "skill:hoodwink_scurry",
+            "changes": [
+              {
+                "label": "加成持续时间",
+                "before": "2 / 2.5 / 3 / 3.5",
+                "after": "1.5 / 2 / 2.5 / 3",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "诱敌奇术",
+            "owner": "森海飞霞",
+            "icon": "skill:hoodwink_decoy",
+            "changes": [
+              {
+                "label": "一箭穿心伤害（%）",
+                "before": "15 / 25 / 30 / 35",
+                "after": "20 / 25 / 30 / 35",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "洪流",
+            "owner": "昆卡",
+            "icon": "skill:kunkka_torrent",
+            "changes": [
+              {
+                "label": "伤害",
+                "before": "90 / 135 / 180 / 225",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "潮汐使者",
+            "owner": "昆卡",
+            "icon": "skill:kunkka_tidebringer",
+            "changes": [
+              {
+                "label": "攻击力加成",
+                "before": "35 / 55 / 75 / 95",
+                "after": "40 / 70 / 100 / 130",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "X标记",
+            "owner": "昆卡",
+            "icon": "skill:kunkka_x_marks_the_spot",
+            "changes": [
+              {
+                "label": "返回伤害",
+                "before": "75 / 125 / 175 / 225",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "幽灵船",
+            "owner": "昆卡",
+            "icon": "skill:kunkka_ghostship",
+            "changes": [
+              {
+                "label": "额外舰船数量",
+                "before": "0 / 0 / 1 / 2",
+                "after": "0 / 0 / 0 / 1",
+                "kind": "changed"
+              },
+              {
+                "label": "炮弹伤害（%）",
+                "before": "20 / 25 / 30 / 35",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "强攻",
+            "owner": "军团指挥官",
+            "icon": "skill:legion_commander_press_the_attack",
+            "changes": [
+              {
+                "label": "持续时间",
+                "before": "1 / 1.5 / 1.5 / 2",
+                "after": "0 / 1 / 1.5 / 2",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "压倒性优势",
+            "owner": "军团指挥官",
+            "icon": "skill:legion_commander_overwhelming_odds",
+            "changes": [
+              {
+                "label": "每个队长提供护盾",
+                "before": "40 / 60 / 80 / 100",
+                "after": "30 / 50 / 70 / 90",
+                "kind": "changed"
+              },
+              {
+                "label": "每个单位提供护盾",
+                "before": "9 / 12 / 15 / 18",
+                "after": "6 / 9 / 12 / 15",
+                "kind": "changed"
+              },
+              {
+                "label": "护盾持续时间",
+                "before": "1 / 2 / 3 / 4",
+                "after": "0 / 1 / 2 / 3",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "龙破斩",
+            "owner": "莉娜",
+            "icon": "skill:lina_dragon_slave",
+            "changes": [
+              {
+                "label": "伤害",
+                "before": "60 / 90 / 120 / 150",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "光击阵",
+            "owner": "莉娜",
+            "icon": "skill:lina_light_strike_array",
+            "changes": [
+              {
+                "label": "伤害",
+                "before": "50 / 75 / 100 / 125",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "腾焰斗篷",
+            "owner": "莉娜",
+            "icon": "skill:lina_flame_cloak",
+            "changes": [
+              {
+                "label": "持续时间",
+                "before": "1 / 2 / 3 / 4",
+                "after": "0 / 1 / 2 / 3",
+                "kind": "changed"
+              },
+              {
+                "label": "技能增强（%）",
+                "before": "6 / 8 / 10 / 12",
+                "after": "3 / 5 / 7 / 9",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "伐木锯链",
+            "owner": "伐木机",
+            "icon": "skill:shredder_timber_chain",
+            "changes": [
+              {
+                "label": "伤害",
+                "before": "60 / 90 / 120 / 150",
+                "after": "80 / 120 / 160 / 200",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "锯齿飞轮",
+            "owner": "伐木机",
+            "icon": "skill:shredder_chakram",
+            "changes": [
+              {
+                "label": "每秒造成伤害",
+                "before": "50 / 60 / 70 / 80",
+                "after": "40 / 60 / 80 / 100",
+                "kind": "changed"
+              },
+              {
+                "label": "飞行伤害",
+                "before": "80 / 100 / 120 / 140",
+                "after": "80 / 120 / 160 / 200",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "喷火装置",
+            "owner": "伐木机",
+            "icon": "skill:shredder_flamethrower",
+            "changes": [
+              {
+                "label": "每秒伤害",
+                "before": "40 / 50 / 60 / 70",
+                "after": "24 / 36 / 48 / 60",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "榴霰弹",
+            "owner": "狙击手",
+            "icon": "skill:sniper_shrapnel",
+            "changes": [
+              {
+                "label": "伤害",
+                "before": "16 / 24 / 32 / 40",
+                "after": "20 / 35 / 50 / 65",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "暗杀",
+            "owner": "狙击手",
+            "icon": "skill:sniper_assassinate",
+            "changes": [
+              {
+                "label": "伤害",
+                "before": "150 / 225 / 300 / 375",
+                "after": "175 / 250 / 325 / 400",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "震荡手雷",
+            "owner": "狙击手",
+            "icon": "skill:sniper_concussive_grenade",
+            "changes": [
+              {
+                "label": "伤害",
+                "before": "50 / 100 / 150 / 200",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              },
+              {
+                "label": "击退距离",
+                "before": "50 / 100 / 150 / 200",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              },
+              {
+                "label": "减速持续时间",
+                "before": "0.5 / 1 / 1.5 / 2",
+                "after": "1.25 / 1.5 / 1.75 / 2",
+                "kind": "changed"
+              },
+              {
+                "label": "作用范围",
+                "before": "25 / 50 / 75 / 100",
+                "after": "50 / 75 / 100 / 125",
+                "kind": "changed"
+              },
+              {
+                "label": "移动速度减缓（%）",
+                "before": "5 / 10 / 15 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "共鸣脉冲",
+            "owner": "虚无之灵",
+            "icon": "skill:void_spirit_resonant_pulse",
+            "changes": [
+              {
+                "label": "伤害",
+                "before": "90 / 135 / 180 / 225",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "利爪飞掷",
+            "owner": "凯",
+            "icon": "skill:kez_talon_toss",
+            "changes": [
+              {
+                "label": "伤害",
+                "before": "90 / 135 / 180 / 225",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "安可",
+            "owner": "朗戈",
+            "icon": "skill:largo_encore",
+            "changes": [
+              {
+                "label": "额外持续时间（%）",
+                "before": "6 / 9 / 12 / 15",
+                "after": "4 / 7 / 10 / 13",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "动人之舐",
+            "owner": "朗戈",
+            "icon": "",
+            "changes": [
+              {
+                "label": "伤害",
+                "before": "90 / 135 / 180 / 225",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "蛙力千钧",
+            "owner": "朗戈",
+            "icon": "skill:largo_frogstomp",
+            "changes": [
+              {
+                "label": "作用范围",
+                "before": "50 / 75 / 100 / 125",
+                "after": "25 / 50 / 75 / 100",
+                "kind": "changed"
+              },
+              {
+                "label": "践踏次数",
+                "before": "1 / 2 / 3 / 4",
+                "after": "0 / 1 / 2 / 3",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "灵呱一闪",
+            "owner": "朗戈",
+            "icon": "skill:largo_croak_of_genius",
+            "changes": [
+              {
+                "label": "魔法消耗降低（%）",
+                "before": "5 / 6 / 7 / 8",
+                "after": "4 / 5 / 6 / 7",
+                "kind": "changed"
+              },
+              {
+                "label": "伤害回响（%）",
+                "before": "5 / 6 / 7 / 8",
+                "after": "4 / 5 / 6 / 7",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "巨腹闪电战",
+            "owner": "朗戈",
+            "icon": "skill:largo_song_fight_song",
+            "changes": [
+              {
+                "label": "伤害",
+                "before": "12 / 18 / 24 / 30",
+                "after": "12 / 20 / 28 / 36",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "大屿灵药",
+            "owner": "朗戈",
+            "icon": "skill:largo_song_good_vibrations",
+            "changes": [
+              {
+                "label": "治疗",
+                "before": "15 / 20 / 25 / 30",
+                "after": "12 / 20 / 28 / 36",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "疾步生风",
+            "owner": "朗戈",
+            "icon": "skill:largo_song_double_time",
+            "changes": [
+              {
+                "label": "移动速度（%）",
+                "before": "6 / 8 / 10 / 12",
+                "after": "5 / 7 / 9 / 11",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "回身踢",
+            "owner": "玛西",
+            "icon": "skill:marci_companion_run",
+            "changes": [
+              {
+                "label": "撞击伤害",
+                "before": "90 / 135 / 180 / 225",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "特快专递",
+            "owner": "玛西",
+            "icon": "skill:marci_special_delivery",
+            "changes": [
+              {
+                "label": "伤害",
+                "before": "100 / 200 / 300 / 400",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              },
+              {
+                "label": "范围",
+                "before": "50 / 75 / 100 / 125",
+                "after": "20 / 40 / 60 / 80",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "群星风暴",
+            "owner": "米拉娜",
+            "icon": "skill:mirana_starfall",
+            "changes": [
+              {
+                "label": "伤害",
+                "before": "90 / 135 / 180 / 225",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "月神之箭",
+            "owner": "米拉娜",
+            "icon": "skill:mirana_arrow",
+            "changes": [
+              {
+                "label": "最大额外伤害",
+                "before": "90 / 135 / 180 / 225",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "弹无虚发",
+            "owner": "琼英碧灵",
+            "icon": "skill:muerta_dead_shot",
+            "changes": [
+              {
+                "label": "伤害",
+                "before": "90 / 135 / 180 / 225",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "幽魂爆弹",
+            "owner": "琼英碧灵",
+            "icon": "",
+            "changes": [
+              {
+                "label": "伤害",
+                "before": "90 / 135 / 180 / 225",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "电光石火",
+            "owner": "电炎绝手",
+            "icon": "skill:snapfire_scatterblast",
+            "changes": [
+              {
+                "label": "伤害",
+                "before": "90 / 135 / 180 / 225",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "龙炎饼干",
+            "owner": "电炎绝手",
+            "icon": "skill:snapfire_firesnap_cookie",
+            "changes": [
+              {
+                "label": "撞击伤害",
+                "before": "90 / 135 / 180 / 225",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "霹雳铁手",
+            "owner": "电炎绝手",
+            "icon": "skill:snapfire_lil_shredder",
+            "changes": [
+              {
+                "label": "每次射击基础伤害",
+                "before": "16 / 24 / 32 / 40",
+                "after": "20 / 30 / 40 / 50",
+                "kind": "changed"
+              },
+              {
+                "label": "每次护甲降低",
+                "before": "0 / 0 / 0.5 / 1",
+                "after": "0.4 / 0.6 / 0.8 / 1",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "蜥蜴绝吻",
+            "owner": "电炎绝手",
+            "icon": "skill:snapfire_mortimer_kisses",
+            "changes": [
+              {
+                "label": "每秒烧灼",
+                "before": "20 / 30 / 40 / 50",
+                "after": "35 / 50 / 65 / 80",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "粘性炸弹",
+            "owner": "工程师",
+            "icon": "skill:techies_sticky_bomb",
+            "changes": [
+              {
+                "label": "伤害",
+                "before": "90 / 135 / 180 / 225",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "活性电击",
+            "owner": "工程师",
+            "icon": "skill:techies_reactive_tazer",
+            "changes": [
+              {
+                "label": "伤害",
+                "before": "90 / 135 / 180 / 225",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "爆破起飞！",
+            "owner": "工程师",
+            "icon": "skill:techies_suicide",
+            "changes": [
+              {
+                "label": "全额伤害",
+                "before": "120 / 180 / 240 / 300",
+                "after": "175 / 250 / 325 / 400",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "旋风飞斧（远程） / 旋风飞斧（近战）",
+            "owner": "巨魔战将",
+            "icon": "skill:troll_warlord_whirling_axes_ranged",
+            "changes": [
+              {
+                "label": "飞斧伤害",
+                "before": "90 / 135 / 180 / 225",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              },
+              {
+                "label": "伤害",
+                "before": "90 / 135 / 180 / 225",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "神符灌注",
+            "owner": "天穹守望者",
+            "icon": "",
+            "changes": [
+              {
+                "label": "神符数量",
+                "before": "0 / 1 / 2 / 3",
+                "after": "0 / 0 / 1 / 2",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "乱流",
+            "owner": "天穹守望者",
+            "icon": "skill:arc_warden_flux",
+            "changes": [
+              {
+                "label": "持续时间",
+                "before": "1 / 2 / 3 / 4",
+                "after": "1.5 / 3 / 4.5 / 6",
+                "kind": "changed"
+              },
+              {
+                "label": "每秒伤害/治疗",
+                "before": "10 / 20 / 30 / 40",
+                "after": "20 / 30 / 40 / 50",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "磁场",
+            "owner": "天穹守望者",
+            "icon": "skill:arc_warden_magnetic_field",
+            "changes": [
+              {
+                "label": "攻击速度加成",
+                "before": "15 / 30 / 45 / 60",
+                "after": "20 / 40 / 60 / 80",
+                "kind": "changed"
+              },
+              {
+                "label": "范围",
+                "before": "40 / 80 / 120 / 160",
+                "after": "50 / 75 / 100 / 125",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "闪光幽魂",
+            "owner": "天穹守望者",
+            "icon": "skill:arc_warden_spark_wraith",
+            "changes": [
+              {
+                "label": "额外伤害",
+                "before": "40 / 80 / 120 / 160",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              },
+              {
+                "label": "幽魂攻击作用范围",
+                "before": "40 / 80 / 120 / 160",
+                "after": "60 / 90 / 120 / 150",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "风暴双雄",
+            "owner": "天穹守望者",
+            "icon": "skill:arc_warden_tempest_double",
+            "changes": [
+              {
+                "label": "持续时间",
+                "before": "2 / 4 / 6 / 8",
+                "after": "0 / 3 / 5 / 7",
+                "kind": "changed"
+              },
+              {
+                "label": "冷却缩减（%）",
+                "before": "5 / 10 / 15 / 20",
+                "after": "8 / 12 / 16 / 20",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "剧毒之触",
+            "owner": "戴泽",
+            "icon": "skill:dazzle_poison_touch",
+            "changes": [
+              {
+                "label": "每秒伤害",
+                "before": "6 / 9 / 12 / 15",
+                "after": "16 / 24 / 32 / 40",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "暗影波",
+            "owner": "戴泽",
+            "icon": "skill:dazzle_shadow_wave",
+            "changes": [
+              {
+                "label": "伤害",
+                "before": "30 / 45 / 60 / 75",
+                "after": "60 / 90 / 120 / 150",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "编织",
+            "owner": "戴泽",
+            "icon": "skill:dazzle_innate_weave",
+            "changes": [
+              {
+                "label": "每次叠加改变护甲",
+                "before": "0.4 / 0.6 / 0.8 / 1",
+                "after": "0.2 / 0.3 / 0.4 / 0.5",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "熔炉精灵",
+            "owner": "祈求者",
+            "icon": "skill:invoker_forge_spirit",
+            "changes": [
+              {
+                "label": "新增强化",
+                "terms": [
+                  "冰元素与火元素提供的精灵数量"
+                ],
+                "kind": "added"
+              },
+              {
+                "label": "魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "8 / 12 / 16 / 20",
+                "kind": "changed"
+              },
+              {
+                "label": "攻击力（火）",
+                "before": "9 / 17 / 25 / 33",
+                "after": "16 / 24 / 32 / 40",
+                "kind": "changed"
+              },
+              {
+                "label": "生命值（冰）",
+                "before": "90 / 170 / 250 / 330",
+                "after": "200 / 300 / 400 / 500",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "急速冷却",
+            "owner": "祈求者",
+            "icon": "skill:invoker_cold_snap",
+            "changes": [
+              {
+                "label": "魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "8 / 12 / 16 / 20",
+                "kind": "changed"
+              },
+              {
+                "label": "冷却伤害（冰）",
+                "before": "7 / 14 / 21 / 28",
+                "after": "8 / 16 / 24 / 32",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "幽灵漫步",
+            "owner": "祈求者",
+            "icon": "skill:invoker_ghost_walk",
+            "changes": [
+              {
+                "label": "魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "8 / 12 / 16 / 20",
+                "kind": "changed"
+              },
+              {
+                "label": "生命恢复（冰）",
+                "before": "2 / 4 / 6 / 8",
+                "after": "4 / 6 / 8 / 10",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "飓风",
+            "owner": "祈求者",
+            "icon": "skill:invoker_tornado",
+            "changes": [
+              {
+                "label": "魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "8 / 12 / 16 / 20",
+                "kind": "changed"
+              },
+              {
+                "label": "基础伤害",
+                "before": "20 / 40 / 60 / 80",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "电磁脉冲",
+            "owner": "祈求者",
+            "icon": "skill:invoker_emp",
+            "changes": [
+              {
+                "label": "魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "8 / 12 / 16 / 20",
+                "kind": "changed"
+              },
+              {
+                "label": "伤害（雷）",
+                "before": "25 / 50 / 75 / 100",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              },
+              {
+                "label": "每个击中队长恢复魔法",
+                "before": "15 / 25 / 35 / 45",
+                "after": "20 / 30 / 40 / 50",
+                "kind": "changed"
+              },
+              {
+                "label": "每个击中单位恢复魔法",
+                "before": "2 / 4 / 6 / 8",
+                "after": "2 / 3 / 4 / 5",
+                "kind": "changed"
+              },
+              {
+                "label": "范围",
+                "before": "45 / 85 / 125 / 165",
+                "after": "100 / 125 / 150 / 175",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "灵动迅捷",
+            "owner": "祈求者",
+            "icon": "skill:invoker_alacrity",
+            "changes": [
+              {
+                "label": "魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "8 / 12 / 16 / 20",
+                "kind": "changed"
+              },
+              {
+                "label": "攻击速度提升（雷）",
+                "before": "15 / 25 / 35 / 45",
+                "after": "16 / 24 / 32 / 40",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "混沌陨石",
+            "owner": "祈求者",
+            "icon": "skill:invoker_chaos_meteor",
+            "changes": [
+              {
+                "label": "魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "8 / 12 / 16 / 20",
+                "kind": "changed"
+              },
+              {
+                "label": "每秒烧灼伤害（火）",
+                "before": "7 / 14 / 21 / 28",
+                "after": "8 / 16 / 32 / 40",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "阳炎冲击",
+            "owner": "祈求者",
+            "icon": "skill:invoker_sun_strike",
+            "changes": [
+              {
+                "label": "魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "8 / 12 / 16 / 20",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "寒冰之墙",
+            "owner": "祈求者",
+            "icon": "skill:invoker_ice_wall",
+            "changes": [
+              {
+                "label": "魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "8 / 12 / 16 / 20",
+                "kind": "changed"
+              },
+              {
+                "label": "每秒伤害（火）",
+                "before": "9 / 17 / 25 / 33",
+                "after": "16 / 24 / 32 / 40",
+                "kind": "changed"
+              },
+              {
+                "label": "持续时间（冰）",
+                "before": "0.45 / 0.85 / 1.25 / 1.65",
+                "after": "2.5 / 3 / 3.5 / 4",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "超震声波",
+            "owner": "祈求者",
+            "icon": "skill:invoker_deafening_blast",
+            "changes": [
+              {
+                "label": "魔耗降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "8 / 12 / 16 / 20",
+                "kind": "changed"
+              },
+              {
+                "label": "伤害（火）",
+                "before": "35 / 70 / 105 / 140",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              },
+              {
+                "label": "击退持续时间（冰）",
+                "before": "0.2 / 0.35 / 0.5 / 0.65",
+                "after": "0.4 / 0.6 / 0.8 / 1",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "致盲之光",
+            "owner": "光之守卫",
+            "icon": "skill:keeper_of_the_light_blinding_light",
+            "changes": [
+              {
+                "label": "新增强化",
+                "terms": [
+                  "伤害"
+                ],
+                "kind": "added"
+              },
+              {
+                "label": "移出强化",
+                "terms": [
+                  "落空概率"
+                ],
+                "kind": "removed"
+              }
+            ]
+          },
+          {
+            "name": "冲击波",
+            "owner": "光之守卫",
+            "icon": "skill:keeper_of_the_light_illuminate",
+            "changes": [
+              {
+                "label": "最高伤害",
+                "before": "80 / 120 / 160 / 200",
+                "after": "160 / 240 / 320 / 400",
+                "kind": "changed"
+              },
+              {
+                "label": "距离",
+                "before": "150 / 225 / 300 / 375",
+                "after": "200 / 300 / 400 / 500",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "查克拉魔法",
+            "owner": "光之守卫",
+            "icon": "skill:keeper_of_the_light_chakra_magic",
+            "changes": [
+              {
+                "label": "魔法回复",
+                "before": "40 / 60 / 80 / 100",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "灵魂形态",
+            "owner": "光之守卫",
+            "icon": "skill:keeper_of_the_light_spirit_form",
+            "changes": [
+              {
+                "label": "持续时间",
+                "before": "8 / 12 / 16 / 20",
+                "after": "4 / 6 / 8 / 10",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "灵光",
+            "owner": "光之守卫",
+            "icon": "skill:keeper_of_the_light_will_o_wisp",
+            "changes": [
+              {
+                "label": "伤害",
+                "before": "80 / 120 / 160 / 200",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "热血竞技场",
+            "owner": "玛尔斯",
+            "icon": "skill:mars_arena_of_blood",
+            "changes": [
+              {
+                "label": "移出强化",
+                "terms": [
+                  "持续时间"
+                ],
+                "kind": "removed"
+              },
+              {
+                "label": "战矛伤害",
+                "before": "40 / 60 / 80 / 100",
+                "after": "80 / 120 / 160 / 200",
+                "kind": "changed"
+              },
+              {
+                "label": "友军生命恢复",
+                "before": "20 / 30 / 40 / 50",
+                "after": "40 / 60 / 80 / 100",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "战神迅矛",
+            "owner": "玛尔斯",
+            "icon": "skill:mars_spear",
+            "changes": [
+              {
+                "label": "移出强化",
+                "terms": [
+                  "魔晶专属：最多刺中队长数量"
+                ],
+                "kind": "removed"
+              },
+              {
+                "label": "伤害",
+                "before": "50 / 75 / 100 / 125",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              },
+              {
+                "label": "眩晕时间",
+                "before": "0.2 / 0.3 / 0.4 / 0.5",
+                "after": "0.4 / 0.6 / 0.8 / 1",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "神之谴戒",
+            "owner": "玛尔斯",
+            "icon": "skill:mars_gods_rebuke",
+            "changes": [
+              {
+                "label": "致命一击伤害（%）",
+                "before": "20 / 30 / 40 / 50",
+                "after": "40 / 60 / 80 / 100",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "护身甲盾",
+            "owner": "玛尔斯",
+            "icon": "skill:mars_bulwark",
+            "changes": [
+              {
+                "label": "正面伤害降低（%）",
+                "before": "4 / 6 / 8 / 10",
+                "after": "2 / 3 / 4 / 5",
+                "kind": "changed"
+              },
+              {
+                "label": "侧面伤害降低（%）",
+                "before": "2 / 3 / 4 / 5",
+                "after": "1 / 2 / 3 / 4",
+                "kind": "changed"
+              },
+              {
+                "label": "开启后移速损失（%）",
+                "before": "-4 / -8 / -12 / -16",
+                "after": "-3 / -6 / -9 / -12",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "无畏",
+            "owner": "玛尔斯",
+            "icon": "skill:mars_dauntless",
+            "changes": [
+              {
+                "label": "每个首领提供生命恢复（%）",
+                "before": "10 / 20 / 30 / 40",
+                "after": "5 / 10 / 15 / 20",
+                "kind": "changed"
+              },
+              {
+                "label": "每个队长提供生命恢复（%）",
+                "before": "5 / 10 / 15 / 20",
+                "after": "2.5 / 5 / 7.5 / 10",
+                "kind": "changed"
+              },
+              {
+                "label": "每个单位提供生命恢复（%）",
+                "before": "1 / 2 / 3 / 4",
+                "after": "0.5 / 1 / 1.5 / 2",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "命运敕令",
+            "owner": "神谕者",
+            "icon": "skill:oracle_fates_edict",
+            "changes": [
+              {
+                "label": "攻击力/技能伤害降低（%）",
+                "before": "6 / 9 / 12 / 15",
+                "after": "1 / 2 / 3 / 4",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "涤罪之焰",
+            "owner": "神谕者",
+            "icon": "skill:oracle_purifying_flames",
+            "changes": [
+              {
+                "label": "攻击力",
+                "before": "90 / 135 / 180 / 225",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              },
+              {
+                "label": "每秒治疗量",
+                "before": "5 / 10 / 15 / 20",
+                "after": "12 / 16 / 20 / 24",
+                "kind": "changed"
+              },
+              {
+                "label": "治疗生命值总量",
+                "before": "50 / 100 / 150 / 200",
+                "after": "120 / 160 / 200 / 240",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "虚妄之诺",
+            "owner": "神谕者",
+            "icon": "skill:oracle_false_promise",
+            "changes": [
+              {
+                "label": "持续时间",
+                "before": "1 / 2 / 3 / 4",
+                "after": "1 / 1.5 / 2 / 2.5",
+                "kind": "changed"
+              },
+              {
+                "label": "结算治疗增强（%）",
+                "before": "15 / 30 / 45 / 60",
+                "after": "20 / 30 / 40 / 50",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "天命之雨",
+            "owner": "神谕者",
+            "icon": "skill:oracle_rain_of_destiny",
+            "changes": [
+              {
+                "label": "持续时间",
+                "before": "1 / 2 / 3 / 4",
+                "after": "0.5 / 1 / 1.5 / 2",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "巨力重击",
+            "owner": "裂魂人",
+            "icon": "skill:spirit_breaker_greater_bash",
+            "changes": [
+              {
+                "label": "新增强化",
+                "terms": [
+                  "对减益免疫的额外伤害（%）"
+                ],
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "暗影冲刺",
+            "owner": "裂魂人",
+            "icon": "skill:spirit_breaker_charge_of_darkness",
+            "changes": [
+              {
+                "label": "冲刺移速加成",
+                "before": "50 / 75 / 100 / 125",
+                "after": "100 / 150 / 200 / 250",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "威吓",
+            "owner": "裂魂人",
+            "icon": "skill:spirit_breaker_bulldoze",
+            "changes": [
+              {
+                "label": "移动速度提升（%）",
+                "before": "3 / 4 / 5 / 6",
+                "after": "6 / 8 / 10 / 12",
+                "kind": "changed"
+              },
+              {
+                "label": "持续时间",
+                "before": "1 / 1.5 / 2 / 2.5",
+                "after": "2 / 2.5 / 3 / 3.5",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "幽冥一击",
+            "owner": "裂魂人",
+            "icon": "skill:spirit_breaker_nether_strike",
+            "changes": [
+              {
+                "label": "额外伤害",
+                "before": "50 / 75 / 100 / 125",
+                "after": "150 / 200 / 250 / 300",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "震撼大地",
+            "owner": "熊战士",
+            "icon": "skill:ursa_earthshock",
+            "changes": [
+              {
+                "label": "跳跃距离",
+                "before": "40 / 60 / 80 / 100",
+                "after": "50 / 75 / 100 / 125",
+                "kind": "changed"
+              },
+              {
+                "label": "作用范围",
+                "before": "40 / 60 / 80 / 100",
+                "after": "50 / 75 / 100 / 125",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "怒意狂击",
+            "owner": "熊战士",
+            "icon": "skill:ursa_fury_swipes",
+            "changes": [
+              {
+                "label": "每次攻击伤害",
+                "before": "3 / 4 / 5 / 6",
+                "after": "8 / 10 / 12 / 14",
+                "kind": "changed"
+              },
+              {
+                "label": "最大叠加层数",
+                "before": "0 / 1 / 1 / 2",
+                "after": "1 / 2 / 3 / 4",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "激怒",
+            "owner": "熊战士",
+            "icon": "skill:ursa_enrage",
+            "changes": [
+              {
+                "label": "持续时间",
+                "before": "0.25 / 0.5 / 0.75 / 1",
+                "after": "0.6 / 0.9 / 1.2 / 1.5",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "一路顺风",
+            "owner": "风行者",
+            "icon": "skill:windrunner_tailwind",
+            "changes": [
+              {
+                "label": "持续时间",
+                "before": "0.25 / 0.5 / 0.75 / 1",
+                "after": "0.5 / 0.75 / 1 / 1.25",
+                "kind": "changed"
+              },
+              {
+                "label": "最大移动速度",
+                "before": "25 / 50 / 75 / 100",
+                "after": "40 / 60 / 80 / 100",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "束缚击",
+            "owner": "风行者",
+            "icon": "skill:windrunner_shackleshot",
+            "changes": [
+              {
+                "label": "束缚时间",
+                "before": "0.5 / 0.75 / 1 / 1.25",
+                "after": "0.8 / 1.2 / 1.6 / 2",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "强力击",
+            "owner": "风行者",
+            "icon": "skill:windrunner_powershot",
+            "changes": [
+              {
+                "label": "弩箭宽度",
+                "before": "10 / 15 / 20 / 25",
+                "after": "10 / 20 / 30 / 40",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "风行",
+            "owner": "风行者",
+            "icon": "skill:windrunner_windrun",
+            "changes": [
+              {
+                "label": "移动速度加成（%）",
+                "before": "5 / 10 / 15 / 20",
+                "after": "10 / 15 / 20 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "持续时间",
+                "before": "0.4 / 0.6 / 0.8 / 1",
+                "after": "0.75 / 1 / 1.25 / 1.5",
+                "kind": "changed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "souvenirs",
+        "title": "纪念品",
+        "unit": "件纪念品",
+        "intro": {
+          "added": "新增 8 件纪念品和 11 条纪念品强化，原有 176 件纪念品仍在池中。",
+          "changed": "至少 25 条原有纪念品强化调整了数值。",
+          "removed": "巫师法杖仍在纪念品池中，移出的是它的生命回复强化。"
+        },
+        "objects": [
+          {
+            "name": "胆囊肿胀",
+            "owner": "贝格至友",
+            "icon": "souvenir:dark_carnival_relic_bloated_bilesac",
+            "changes": [
+              {
+                "label": "新增纪念品",
+                "text": "魔物阵亡时在冲击范围内爆炸，施加 100% 的冲击伤害和疯狂值，并使敌人减速 100%，持续 0.2 秒。低阶魔物的伤害、疯狂值和减速时间减半。",
+                "kind": "added"
+              },
+              {
+                "label": "新增强化",
+                "terms": [
+                  "冲击伤害和疯狂值（%）、减速持续时间"
+                ],
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "诅咒口哨",
+            "owner": "贝格至友",
+            "icon": "souvenir:dark_carnival_relic_curse_whistle",
+            "changes": [
+              {
+                "label": "新增纪念品",
+                "text": "尖啸对友军造成等同于其伤害的治疗，并赋予 40% 物理和魔法吸血，持续 3 秒。贝格至友在尖啸期间也享有吸血。",
+                "kind": "added"
+              },
+              {
+                "label": "新增强化",
+                "terms": [
+                  "物理和魔法吸血（%）"
+                ],
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "鲸吞宝珠",
+            "owner": "贝格至友",
+            "icon": "souvenir:dark_carnival_relic_engorgers_orb",
+            "changes": [
+              {
+                "label": "新增纪念品",
+                "text": "神嚎之沌可在 1 级学习，最大等级 +1。生效期间，在 600 距离内每击杀一个敌人，作用范围 +1；击杀队长延长 1 秒，其他单位延长 0.1 秒，最多延长基础持续时间的 200%。",
+                "kind": "added"
+              },
+              {
+                "label": "新增强化",
+                "terms": [
+                  "每次击杀提供作用范围"
+                ],
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "滋生裹布",
+            "owner": "贝格至友",
+            "icon": "souvenir:dark_carnival_relic_fertile_wraps",
+            "changes": [
+              {
+                "label": "新增纪念品",
+                "text": "敌人在邪异之握作用期间阵亡时，有 50% 概率生成一只寰宇魔物。须已学习寰宇魔物。",
+                "kind": "added"
+              },
+              {
+                "label": "新增强化",
+                "terms": [
+                  "生成魔物概率（%）"
+                ],
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "闪光重锤",
+            "owner": "破晓辰星",
+            "icon": "souvenir:dark_carnival_relic_gleaming_hammer",
+            "changes": [
+              {
+                "label": "新增纪念品",
+                "text": "天光现世可在 1 级学习。上界重锤落地后停留 10 秒，可提前召回。期间光环范围为天光现世的 50%，脉冲伤害与治疗为原技能的 40%。",
+                "kind": "added"
+              },
+              {
+                "label": "新增强化",
+                "terms": [
+                  "天光现世伤害和治疗（%）"
+                ],
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "脉冲星爆",
+            "owner": "破晓辰星",
+            "icon": "souvenir:dark_carnival_relic_pulsar_explosion",
+            "changes": [
+              {
+                "label": "新增纪念品",
+                "text": "天光现世可在 1 级学习，最大等级 +1。落地时向四周掷出 8 把上界重锤，停留 1 秒后返回并留下燃烧路径；辰星破晓立即叠满，维持 8 秒。",
+                "kind": "added"
+              },
+              {
+                "label": "新增强化",
+                "terms": [
+                  "辰星破晓满层持续时间"
+                ],
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "太阳能电池",
+            "owner": "破晓辰星",
+            "icon": "souvenir:dark_carnival_relic_solar_battery",
+            "changes": [
+              {
+                "label": "新增纪念品",
+                "text": "熠熠生辉可主动施放，消耗 75 魔法，冷却 15 秒。接下来 5 秒内，攻击速度 +100，每次攻击都触发熠熠生辉。",
+                "kind": "added"
+              },
+              {
+                "label": "新增强化",
+                "terms": [
+                  "持续时间、攻击速度加成"
+                ],
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "向阳护甲",
+            "owner": "破晓辰星",
+            "icon": "souvenir:dark_carnival_relic_sunward_armor",
+            "changes": [
+              {
+                "label": "新增纪念品",
+                "text": "受到攻击或超过 100 点技能伤害时，有 17% 概率以星破天惊的挥击反击。熠熠生辉的蓄力攻击改为星破天惊的撞击。",
+                "kind": "added"
+              },
+              {
+                "label": "新增强化",
+                "terms": [
+                  "反击概率（%）"
+                ],
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "布鲁冯特之金辉光环",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_resounding_gong",
+            "changes": [
+              {
+                "label": "新增强化",
+                "terms": [
+                  "混乱持续时间（%）、混乱期间攻击速度、混乱期间伤害（%）"
+                ],
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "巫师法杖",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_wizards_staff",
+            "changes": [
+              {
+                "label": "新增强化",
+                "terms": [
+                  "增强持续时间",
+                  "每次施法伤害和范围（%）"
+                ],
+                "kind": "added"
+              },
+              {
+                "label": "移出强化",
+                "terms": [
+                  "生命回复"
+                ],
+                "kind": "removed"
+              }
+            ]
+          },
+          {
+            "name": "斯莱瑞克之心",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_eldwurms_heart",
+            "changes": [
+              {
+                "label": "持续时间",
+                "before": "0 / 0 / 4 / 5",
+                "after": "0 / 0 / 2 / 3",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "超维视界披风",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_clasureme_cloak",
+            "changes": [
+              {
+                "label": "触发几率（%）",
+                "before": "0 / 0 / 10 / 15",
+                "after": "0 / 0 / 5 / 10",
+                "kind": "changed"
+              },
+              {
+                "label": "持续时间",
+                "before": "0 / 0 / 0.5 / 0.75",
+                "after": "0 / 0 / 0.25 / 0.5",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "斯洛姆哨声",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_wild_raptors",
+            "changes": [
+              {
+                "label": "来自力量的俯冲伤害（%）",
+                "before": "0 / 0 / 15 / 20",
+                "after": "0 / 0 / 30 / 60",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "钴蓝雪球",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_tag_team",
+            "changes": [
+              {
+                "label": "移动速度减缓（%）",
+                "before": "0 / 0 / 0 / 10",
+                "after": "0 / 0 / 10 / 20",
+                "kind": "changed"
+              },
+              {
+                "label": "攻击速度减少",
+                "before": "0 / 0 / 15 / 20",
+                "after": "0 / 0 / 30 / 60",
+                "kind": "changed"
+              },
+              {
+                "label": "承受物理伤害（%）",
+                "before": "0 / 0 / 8 / 10",
+                "after": "0 / 0 / 10 / 20",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "针叶铁蒺藜",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_conifer_caltrops",
+            "changes": [
+              {
+                "label": "爆栗出击弹跳次数（%）",
+                "before": "0 / 0 / 15 / 20",
+                "after": "0 / 0 / 13 / 25",
+                "kind": "changed"
+              },
+              {
+                "label": "种树所需移动距离减少（%）",
+                "before": "0 / 0 / 16 / 20",
+                "after": "0 / 0 / 10 / 20",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "霜冻吊坠",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_frosty_locket",
+            "changes": [
+              {
+                "label": "伤害转为护盾（%）",
+                "before": "0 / 0 / 20 / 30",
+                "after": "0 / 0 / 25 / 50",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "微型冰屋",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_miniature_igloo",
+            "changes": [
+              {
+                "label": "治疗（%）",
+                "before": "0 / 0 / 15 / 30",
+                "after": "0 / 0 / 25 / 50",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "瑞格沃的背甲",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_bristleback",
+            "changes": [
+              {
+                "label": "背后伤害减少（%）",
+                "before": "0 / 0 / 15 / 20",
+                "after": "0 / 0 / 5 / 10",
+                "kind": "changed"
+              },
+              {
+                "label": "侧面伤害减少（%）",
+                "before": "0 / 0 / 7 / 10",
+                "after": "0 / 0 / 3 / 5",
+                "kind": "changed"
+              },
+              {
+                "label": "刺针叠加伤害",
+                "before": "0 / 0 / 8 / 10",
+                "after": "0 / 0 / 12 / 15",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "燃油阵列",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_napalm_array",
+            "changes": [
+              {
+                "label": "燃烧伤害（%）",
+                "before": "0 / 0 / 25 / 50",
+                "after": "0 / 0 / 20 / 40",
+                "kind": "changed"
+              },
+              {
+                "label": "燃油攻击次数",
+                "before": "0 / 0 / 1 / 2",
+                "after": "0 / 0 / 0 / 1",
+                "kind": "changed"
+              },
+              {
+                "label": "路径持续时间",
+                "before": "0 / 0 / 1.5 / 3",
+                "after": "0 / 0 / 1 / 2",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "僚机徽章",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_wingmans_badge",
+            "changes": [
+              {
+                "label": "僚机数量",
+                "before": "0 / 0 / 2 / 3",
+                "after": "0 / 0 / 1 / 2",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "龙翼",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_dancing_dragon",
+            "changes": [
+              {
+                "label": "施法距离加成",
+                "before": "0 / 0 / 50 / 100",
+                "after": "0 / 0 / 250 / 500",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "医疗弹簧",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_medic_spring",
+            "changes": [
+              {
+                "label": "治疗（%）",
+                "before": "0 / 0 / 20 / 30",
+                "after": "0 / 0 / 25 / 50",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "月光箭羽",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_moonlit_fletching",
+            "changes": [
+              {
+                "label": "每次击杀提升伤害（%）",
+                "before": "0 / 0 / 1 / 2",
+                "after": "0 / 0 / 2 / 3",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "调谐核心",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_attunement_core",
+            "changes": [
+              {
+                "label": "风暴双雄 · 冷却缩减（%）",
+                "before": "0 / 0 / 8 / 12",
+                "after": "0 / 0 / 6 / 9",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "命运之轮",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_wheel_of_fortune",
+            "changes": [
+              {
+                "label": "致命一击伤害（%）",
+                "before": "0 / 0 / 100 / 150",
+                "after": "0 / 75 / 125 / 175",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "命运纺织者的丝线",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_fatespinners_threads",
+            "changes": [
+              {
+                "label": "反弹伤害（%）",
+                "before": "0 / 0 / 35 / 50",
+                "after": "0 / 50 / 75 / 100",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "织焰者的火花",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_pyromancers_flint",
+            "changes": [
+              {
+                "label": "涤罪之焰威力（%）",
+                "before": "0 / 0 / 40 / 60",
+                "after": "0 / 15 / 25 / 35",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "晴风细绳",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_sunbreeze_twine",
+            "changes": [
+              {
+                "label": "效果持续时间",
+                "before": "0 / 0 / 3 / 4",
+                "after": "0 / 0 / 2 / 3",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "巨兽之筋",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_behemoths_sinew",
+            "changes": [
+              {
+                "label": "每次击杀提升伤害",
+                "before": "0 / 0 / 4 / 5",
+                "after": "2 / 4 / 6 / 8",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "带刃箭羽",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_bladed_fletchettes",
+            "changes": [
+              {
+                "label": "攻击伤害（%）",
+                "before": "0 / 0 / 30 / 40",
+                "after": "15 / 25 / 35 / 45",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "猎枪",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_boomstick",
+            "changes": [
+              {
+                "label": "基于迅矛伤害的爆炸伤害（%）",
+                "before": "25 / 50 / 75 / 100",
+                "after": "0 / 0 / 75 / 100",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "军团战旗",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_legion_standard",
+            "changes": [
+              {
+                "label": "士兵额外伤害",
+                "before": "25 / 50 / 75 / 100",
+                "after": "0 / 0 / 75 / 100",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "大角斗场",
+            "owner": "",
+            "icon": "souvenir:dark_carnival_relic_colosseum",
+            "changes": [
+              {
+                "label": "盾墙数量",
+                "before": "1 / 1 / 2 / 2",
+                "after": "0 / 0 / 0 / 1",
+                "kind": "changed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "equipment",
+        "title": "装备与商店",
+        "unit": "项",
+        "intro": {
+          "added": "新增 4 件古董、2 件其他装备。已有装备新增的商店来源也列在表中。",
+          "changed": "臂甲的获取分类和古董收集成就的条件发生变化。",
+          "removed": "以下装备移出了对应英雄的商店，仍可能从其他途径获得。"
+        },
+        "objects": [
+          {
+            "name": "极",
+            "owner": "",
+            "icon": "equip:apex",
+            "changes": [
+              {
+                "label": "新增古董",
+                "text": "加入英雄古董池，价格 7,800 金。",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "秘术师铠甲",
+            "owner": "",
+            "icon": "equip:force_field",
+            "changes": [
+              {
+                "label": "新增古董",
+                "text": "加入英雄古董池，价格 8,250 金。",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "朱红长袍",
+            "owner": "",
+            "icon": "equip:vermillion_robe",
+            "changes": [
+              {
+                "label": "新增古董",
+                "text": "加入英雄古董池，价格 9,425 金。",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "正义之斧",
+            "owner": "",
+            "icon": "equip:vindicators_axe",
+            "changes": [
+              {
+                "label": "新增古董",
+                "text": "加入英雄古董池，价格 6,250 金。",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "陨星锤",
+            "owner": "",
+            "icon": "equip:meteor_hammer",
+            "changes": [
+              {
+                "label": "新增装备",
+                "text": "价格 2,750 金。",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "锻星炉",
+            "owner": "",
+            "icon": "equip:starforge",
+            "changes": [
+              {
+                "label": "新增装备",
+                "text": "价格 6,000 金。",
+                "kind": "added"
+              },
+              {
+                "label": "加入商店",
+                "text": "祈求者、黑暗贤者、森海飞霞、琼英碧灵、矮人直升机、神谕者、电炎绝手、伐木机、风行者、工程师、莉娜、戴泽、天穹守望者、光之守卫、剧毒术士、朗戈、水晶室女、虚无之灵、裂魂人、米拉娜、贝格至友",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "臂甲",
+            "owner": "",
+            "icon": "antique:vambrace",
+            "changes": [
+              {
+                "label": "归类调整",
+                "text": "从英雄古董池移至其他古董，原有卷轴和三条合成路线不变。",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "圣化护服",
+            "owner": "",
+            "icon": "equip:consecrated_wraps",
+            "changes": [
+              {
+                "label": "移出商店",
+                "text": "黑暗贤者、玛尔斯、军团指挥官、神谕者、伐木机、工程师、斧王、玛西、戴泽、光之守卫、朗戈、水晶室女、裂魂人",
+                "kind": "removed"
+              }
+            ]
+          },
+          {
+            "name": "赤红甲",
+            "owner": "",
+            "icon": "equip:crimson_guard",
+            "changes": [
+              {
+                "label": "移出商店",
+                "text": "昆卡、玛尔斯、军团指挥官、伐木机、斧王、朗戈、裂魂人",
+                "kind": "removed"
+              }
+            ]
+          },
+          {
+            "name": "洞察烟斗",
+            "owner": "",
+            "icon": "equip:pipe",
+            "changes": [
+              {
+                "label": "移出商店",
+                "text": "玛尔斯、伐木机、斧王、光之守卫、朗戈、裂魂人",
+                "kind": "removed"
+              }
+            ]
+          },
+          {
+            "name": "辉耀",
+            "owner": "",
+            "icon": "equip:radiance",
+            "changes": [
+              {
+                "label": "移出商店",
+                "text": "玛尔斯、军团指挥官、斧王、玛西、剧毒术士、裂魂人",
+                "kind": "removed"
+              },
+              {
+                "label": "加入商店",
+                "text": "贝格至友",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "血棘",
+            "owner": "",
+            "icon": "equip:bloodthorn",
+            "changes": [
+              {
+                "label": "移出商店",
+                "text": "风行者、天穹守望者",
+                "kind": "removed"
+              }
+            ]
+          },
+          {
+            "name": "缚灵索",
+            "owner": "",
+            "icon": "equip:gungir",
+            "changes": [
+              {
+                "label": "移出商店",
+                "text": "风行者",
+                "kind": "removed"
+              }
+            ]
+          },
+          {
+            "name": "空灵挂件",
+            "owner": "",
+            "icon": "equip:null_talisman",
+            "changes": [
+              {
+                "label": "移出商店",
+                "text": "工程师、戴泽、光之守卫",
+                "kind": "removed"
+              }
+            ]
+          },
+          {
+            "name": "黯灭",
+            "owner": "",
+            "icon": "equip:desolator",
+            "changes": [
+              {
+                "label": "移出商店",
+                "text": "戴泽",
+                "kind": "removed"
+              },
+              {
+                "label": "加入商店",
+                "text": "破晓辰星",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "散慧对剑",
+            "owner": "",
+            "icon": "equip:kaya_and_sange",
+            "changes": [
+              {
+                "label": "移出商店",
+                "text": "戴泽",
+                "kind": "removed"
+              }
+            ]
+          },
+          {
+            "name": "金箍棒",
+            "owner": "",
+            "icon": "equip:monkey_king_bar",
+            "changes": [
+              {
+                "label": "移出商店",
+                "text": "戴泽",
+                "kind": "removed"
+              }
+            ]
+          },
+          {
+            "name": "银月之晶",
+            "owner": "",
+            "icon": "equip:moon_shard",
+            "changes": [
+              {
+                "label": "移出商店",
+                "text": "戴泽",
+                "kind": "removed"
+              }
+            ]
+          },
+          {
+            "name": "护腕",
+            "owner": "",
+            "icon": "equip:bracer",
+            "changes": [
+              {
+                "label": "移出商店",
+                "text": "裂魂人",
+                "kind": "removed"
+              }
+            ]
+          },
+          {
+            "name": "怪蛇之息",
+            "owner": "",
+            "icon": "equip:hydras_breath",
+            "changes": [
+              {
+                "label": "移出商店",
+                "text": "熊战士",
+                "kind": "removed"
+              }
+            ]
+          },
+          {
+            "name": "阿哈利姆魔晶",
+            "owner": "",
+            "icon": "equip:aghanims_shard",
+            "changes": [
+              {
+                "label": "加入商店",
+                "text": "贝格至友、破晓辰星",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "秘奥闪光",
+            "owner": "",
+            "icon": "equip:arcane_blink",
+            "changes": [
+              {
+                "label": "加入商店",
+                "text": "贝格至友",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "强袭胸甲",
+            "owner": "",
+            "icon": "equip:assault",
+            "changes": [
+              {
+                "label": "加入商店",
+                "text": "贝格至友、破晓辰星",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "黑皇杖",
+            "owner": "",
+            "icon": "equip:black_king_bar",
+            "changes": [
+              {
+                "label": "加入商店",
+                "text": "贝格至友、破晓辰星",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "血精石",
+            "owner": "",
+            "icon": "equip:bloodstone",
+            "changes": [
+              {
+                "label": "加入商店",
+                "text": "贝格至友",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "克莱拉牧杖",
+            "owner": "",
+            "icon": "equip:crellas_crozier",
+            "changes": [
+              {
+                "label": "加入商店",
+                "text": "贝格至友",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "宽容之靴",
+            "owner": "",
+            "icon": "equip:boots_of_bearing",
+            "changes": [
+              {
+                "label": "加入商店",
+                "text": "贝格至友",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "卫士胫甲",
+            "owner": "",
+            "icon": "equip:guardian_greaves",
+            "changes": [
+              {
+                "label": "加入商店",
+                "text": "贝格至友、破晓辰星",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "玲珑心",
+            "owner": "",
+            "icon": "equip:octarine_core",
+            "changes": [
+              {
+                "label": "加入商店",
+                "text": "贝格至友",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "盛势闪光",
+            "owner": "",
+            "icon": "equip:overwhelming_blink",
+            "changes": [
+              {
+                "label": "加入商店",
+                "text": "贝格至友、破晓辰星",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "瑞斯图尔的奉献",
+            "owner": "",
+            "icon": "equip:ristuls_devotion",
+            "changes": [
+              {
+                "label": "加入商店",
+                "text": "贝格至友、破晓辰星",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "希瓦的守护",
+            "owner": "",
+            "icon": "equip:shivas_guard",
+            "changes": [
+              {
+                "label": "加入商店",
+                "text": "贝格至友、破晓辰星",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "阿哈利姆神杖",
+            "owner": "",
+            "icon": "equip:ultimate_scepter",
+            "changes": [
+              {
+                "label": "加入商店",
+                "text": "贝格至友、破晓辰星",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "风之杖",
+            "owner": "",
+            "icon": "equip:wind_waker",
+            "changes": [
+              {
+                "label": "加入商店",
+                "text": "贝格至友",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "莫尔迪基安的护足",
+            "owner": "",
+            "icon": "equip:berserkers_sabatons",
+            "changes": [
+              {
+                "label": "加入商店",
+                "text": "破晓辰星",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "代达罗斯之殇",
+            "owner": "",
+            "icon": "equip:greater_crit",
+            "changes": [
+              {
+                "label": "加入商店",
+                "text": "破晓辰星",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "鱼叉",
+            "owner": "",
+            "icon": "equip:harpoon",
+            "changes": [
+              {
+                "label": "加入商店",
+                "text": "破晓辰星",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "散夜对剑",
+            "owner": "",
+            "icon": "equip:sange_and_yasha",
+            "changes": [
+              {
+                "label": "加入商店",
+                "text": "破晓辰星",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "撒旦之邪力",
+            "owner": "",
+            "icon": "equip:satanic",
+            "changes": [
+              {
+                "label": "加入商店",
+                "text": "破晓辰星",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "古董收集成就",
+            "owner": "",
+            "icon": "",
+            "changes": [
+              {
+                "label": "达成条件",
+                "text": "从 26 件候选古董中合成 22 件即可，无需集齐。",
+                "kind": "changed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "events",
+        "title": "关卡、奇遇与成就",
+        "unit": "项",
+        "intro": {
+          "added": "蛙鸣牢狱进入轮换，法师之巅列入回合表。另有 8 个新遭遇仅出现在客户端配置中。",
+          "changed": "憨包的两项交易继续提供，作用范围和冷却时间的取舍有所变化。"
+        },
+        "objects": [
+          {
+            "name": "蛙鸣牢狱",
+            "owner": "普通关卡",
+            "changes": [
+              {
+                "label": "加入轮换",
+                "text": "第 12 回合可遇到。普通遭遇由 25 种增至 26 种。",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "法师之巅",
+            "owner": "首领",
+            "bossDetails": true,
+            "changes": [
+              {
+                "label": "隐藏首领",
+                "text": "法师之巅列在第 16 回合；计入开局房是第 17 房。首领配置由 8 场增至 9 场，轮换奖励关仍为 6 种。",
+                "kind": "added"
+              },
+              {
+                "label": "进入条件",
+                "text": "疯魔难度 6 起，本局生成隐藏房间后，拉比克才有 25% 概率在第 1 关后的休息室出现。花 500 金买书，不要使用。第 13 关后向回访的拉比克交书，或交普通阿哈利姆神杖，再分开踩亮压力板传送。250 金的卷轴不能开门。",
+                "kind": "added"
+              },
+              {
+                "label": "新增成就",
+                "text": "抵达阿哈利姆、击败阿哈利姆。活动成就由 26 项增至 28 项。",
+                "kind": "added"
+              }
+            ]
+          },
+          {
+            "name": "憨包",
+            "owner": "",
+            "icon": "",
+            "changes": [
+              {
+                "label": "冷却交易 · 作用范围减少",
+                "before": "45",
+                "after": "30",
+                "kind": "changed"
+              },
+              {
+                "label": "范围交易 · 作用范围增加",
+                "before": "60",
+                "after": "65",
+                "kind": "changed"
+              },
+              {
+                "label": "范围交易 · 冷却时间增加（%）",
+                "before": "11",
+                "after": "8",
+                "kind": "changed"
+              }
+            ]
+          },
+          {
+            "name": "虫群遭遇",
+            "owner": "普通关卡",
+            "icon": "",
+            "changes": [
+              {
+                "label": "未入轮换",
+                "text": "新增 8 个遭遇配置，当前不会从普通关卡轮换中抽到。",
+                "kind": "added"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "comparison": "本期对照更新前留存的客户端资料：装备与关卡取自 Build 27160998，强化数值对照 Build 27192093 的活动字典。数值明细只列两版都能逐档核对的属性。",
+    "source": "https://store.steampowered.com/news/app/570/view/1851729137112094",
+    "affixSummary": "强化共新增 51 条、移出 4 条，另有至少 154 条原有强化调整了数值。"
+  }
+]

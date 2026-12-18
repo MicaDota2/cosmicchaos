@@ -1,0 +1,562 @@
+[
+  {
+    "round": 1,
+    "name": "关卡 1-1",
+    "act": 1,
+    "kind": "combat",
+    "goldPool": 800,
+    "xpPool": 760,
+    "firstPlaceGold": 0,
+    "shopMaxCost": 1000,
+    "maxAffixLevel": 1,
+    "shrine": true,
+    "scrollVendor": true,
+    "bossElite": false,
+    "crateChickenGold": 500,
+    "fixedNpcs": [
+      "机关钢背兽"
+    ],
+    "scheduledNpcs": [
+      "蛋叔",
+      "拉比克"
+    ],
+    "optionalObjective": false,
+    "encounters": [
+      {
+        "key": "combat_1_melee_clowns",
+        "name": "欢乐大棒槌"
+      },
+      {
+        "key": "combat_1_bubble_frogs",
+        "name": "泡泡正在酝酿"
+      },
+      {
+        "key": "combat_1_cosmic_horrors",
+        "name": "来自大帐篷之外"
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "name": "关卡 1-2",
+    "act": 1,
+    "kind": "combat",
+    "goldPool": 1100,
+    "xpPool": 1000,
+    "firstPlaceGold": 0,
+    "shopMaxCost": 2000,
+    "maxAffixLevel": 4,
+    "shrine": true,
+    "scrollVendor": true,
+    "bossElite": false,
+    "crateChickenGold": 750,
+    "fixedNpcs": [
+      "机关钢背兽"
+    ],
+    "scheduledNpcs": [
+      "阿斯摩蒂尔"
+    ],
+    "optionalObjective": true,
+    "encounters": [
+      {
+        "key": "combat_2_ranged_clowns",
+        "name": "吐槽大会"
+      },
+      {
+        "key": "combat_2_stun_frogs",
+        "name": "坐地呱呱"
+      },
+      {
+        "key": "combat_2_cosmic_siphon",
+        "name": "迷失的灵魂"
+      }
+    ]
+  },
+  {
+    "round": 3,
+    "name": "关卡 1-3",
+    "act": 1,
+    "kind": "combat",
+    "goldPool": 1500,
+    "xpPool": 1600,
+    "firstPlaceGold": 0,
+    "shopMaxCost": 3000,
+    "maxAffixLevel": 4,
+    "shrine": true,
+    "scrollVendor": true,
+    "bossElite": false,
+    "crateChickenGold": 1050,
+    "fixedNpcs": [
+      "机关钢背兽"
+    ],
+    "scheduledNpcs": [
+      "阿斯摩蒂尔"
+    ],
+    "optionalObjective": true,
+    "encounters": [
+      {
+        "key": "combat_3_giant_clowns",
+        "name": "集体歇斯底里"
+      },
+      {
+        "key": "combat_3_frog_shaman",
+        "name": "怪蛙乱神"
+      },
+      {
+        "key": "combat_3_cosmic_impale",
+        "name": "拼命表演"
+      },
+      {
+        "key": "combat_3_cosmic_tentacle_valley",
+        "name": "宇宙花园"
+      }
+    ]
+  },
+  {
+    "round": 4,
+    "name": "第 1 关：终章",
+    "act": 1,
+    "kind": "boss",
+    "goldPool": 2000,
+    "xpPool": 2100,
+    "firstPlaceGold": 0,
+    "shopMaxCost": 3000,
+    "maxAffixLevel": 4,
+    "shrine": true,
+    "scrollVendor": false,
+    "bossElite": true,
+    "crateChickenGold": 1300,
+    "fixedNpcs": [
+      "炸毛怪"
+    ],
+    "scheduledNpcs": [
+      "阿斯摩蒂尔"
+    ],
+    "optionalObjective": false,
+    "encounters": [
+      {
+        "key": "combat_4_pugna_automaton",
+        "name": "拯救你的灵魂"
+      },
+      {
+        "key": "combat_4_tidehunter_automaton",
+        "name": "巨锚管理"
+      },
+      {
+        "key": "combat_4_life_stealer_automaton",
+        "name": "恶魔附身"
+      }
+    ]
+  },
+  {
+    "round": 5,
+    "name": "杂耍表演 1",
+    "act": 1,
+    "kind": "bonus",
+    "goldPool": 0,
+    "xpPool": 0,
+    "firstPlaceGold": 200,
+    "shopMaxCost": 4000,
+    "maxAffixLevel": 4,
+    "shrine": false,
+    "scrollVendor": true,
+    "bossElite": false,
+    "crateChickenGold": 0,
+    "fixedNpcs": [
+      "机关钢背兽"
+    ],
+    "scheduledNpcs": [
+      "阿斯摩蒂尔",
+      "老滑头"
+    ],
+    "optionalObjective": false,
+    "encounters": [
+      {
+        "key": "bonus_unicycle_race",
+        "name": "独轮车大赛"
+      },
+      {
+        "key": "bonus_tight_rope",
+        "name": "平衡表演"
+      },
+      {
+        "key": "bonus_rolling_globe",
+        "name": "环球旅行"
+      }
+    ]
+  },
+  {
+    "round": 6,
+    "name": "关卡 2-1",
+    "act": 2,
+    "kind": "combat",
+    "goldPool": 2000,
+    "xpPool": 2200,
+    "firstPlaceGold": 0,
+    "shopMaxCost": 6000,
+    "maxAffixLevel": 4,
+    "shrine": true,
+    "scrollVendor": true,
+    "bossElite": false,
+    "crateChickenGold": 1850,
+    "fixedNpcs": [
+      "机关钢背兽"
+    ],
+    "scheduledNpcs": [
+      "蛋叔",
+      "阿斯摩蒂尔",
+      "老滑头"
+    ],
+    "optionalObjective": true,
+    "encounters": [
+      {
+        "key": "combat_6_acrobat",
+        "name": "双重猴戏"
+      },
+      {
+        "key": "combat_6_submerge",
+        "name": "惊吓突袭"
+      },
+      {
+        "key": "combat_6_splitting_horrors",
+        "name": "疯狂倍增"
+      }
+    ]
+  },
+  {
+    "round": 7,
+    "name": "关卡 2-2",
+    "act": 2,
+    "kind": "combat",
+    "goldPool": 2250,
+    "xpPool": 2600,
+    "firstPlaceGold": 0,
+    "shopMaxCost": 10000,
+    "maxAffixLevel": 4,
+    "shrine": true,
+    "scrollVendor": true,
+    "bossElite": false,
+    "crateChickenGold": 2100,
+    "fixedNpcs": [
+      "机关钢背兽"
+    ],
+    "scheduledNpcs": [
+      "阿斯摩蒂尔",
+      "复印哥",
+      "老滑头"
+    ],
+    "optionalObjective": true,
+    "encounters": [
+      {
+        "key": "combat_7_pie_catapults",
+        "name": "派对至死"
+      },
+      {
+        "key": "combat_7_broodmother",
+        "name": "蛛丝与毁灭"
+      },
+      {
+        "key": "combat_7_cosmic_ogre_seals",
+        "name": "扑腾客栈"
+      }
+    ]
+  },
+  {
+    "round": 8,
+    "name": "关卡 2-3",
+    "act": 2,
+    "kind": "combat",
+    "goldPool": 2500,
+    "xpPool": 3000,
+    "firstPlaceGold": 0,
+    "shopMaxCost": 10000,
+    "maxAffixLevel": 4,
+    "shrine": true,
+    "scrollVendor": true,
+    "bossElite": false,
+    "crateChickenGold": 2400,
+    "fixedNpcs": [
+      "机关钢背兽"
+    ],
+    "scheduledNpcs": [
+      "阿斯摩蒂尔",
+      "老铁",
+      "复印哥",
+      "老滑头"
+    ],
+    "optionalObjective": true,
+    "encounters": [
+      {
+        "key": "combat_8_jester_archers",
+        "name": "人身弓击"
+      },
+      {
+        "key": "combat_8_frog_mystics",
+        "name": "黑蛙仪式"
+      },
+      {
+        "key": "combat_8_cosmic_tusks",
+        "name": "滚动骨头"
+      }
+    ]
+  },
+  {
+    "round": 9,
+    "name": "第 2 关：终章",
+    "act": 2,
+    "kind": "boss",
+    "goldPool": 3000,
+    "xpPool": 3400,
+    "firstPlaceGold": 0,
+    "shopMaxCost": 10000,
+    "maxAffixLevel": 4,
+    "shrine": true,
+    "scrollVendor": false,
+    "bossElite": true,
+    "crateChickenGold": 2650,
+    "fixedNpcs": [
+      "炸毛怪"
+    ],
+    "scheduledNpcs": [
+      "破烂王",
+      "阿斯摩蒂尔",
+      "老铁",
+      "复印哥",
+      "老滑头"
+    ],
+    "optionalObjective": false,
+    "encounters": [
+      {
+        "key": "combat_9_lich_automaton",
+        "name": "与死亡共舞"
+      },
+      {
+        "key": "combat_9_sven_automaton",
+        "name": "发条砍刀"
+      },
+      {
+        "key": "combat_9_morphling_automaton",
+        "name": "液态金属"
+      }
+    ]
+  },
+  {
+    "round": 10,
+    "name": "杂耍表演 2",
+    "act": 2,
+    "kind": "bonus",
+    "goldPool": 0,
+    "xpPool": 0,
+    "firstPlaceGold": 400,
+    "shopMaxCost": 10000,
+    "maxAffixLevel": 4,
+    "shrine": false,
+    "scrollVendor": true,
+    "bossElite": false,
+    "crateChickenGold": 0,
+    "fixedNpcs": [
+      "机关钢背兽"
+    ],
+    "scheduledNpcs": [
+      "破烂王",
+      "老铁",
+      "复印哥",
+      "老滑头"
+    ],
+    "optionalObjective": false,
+    "encounters": [
+      {
+        "key": "bonus_player_battle",
+        "name": "马戏团大乱斗"
+      },
+      {
+        "key": "bonus_hero_cannonball",
+        "name": "英雄炮弹"
+      },
+      {
+        "key": "bonus_mystery_box",
+        "name": "神秘洗牌"
+      }
+    ]
+  },
+  {
+    "round": 11,
+    "name": "关卡 3-1",
+    "act": 3,
+    "kind": "combat",
+    "goldPool": 3000,
+    "xpPool": 5600,
+    "firstPlaceGold": 0,
+    "shopMaxCost": 10000,
+    "maxAffixLevel": 4,
+    "shrine": true,
+    "scrollVendor": true,
+    "bossElite": false,
+    "crateChickenGold": 3200,
+    "fixedNpcs": [
+      "机关钢背兽"
+    ],
+    "scheduledNpcs": [
+      "破烂王",
+      "老铁",
+      "复印哥"
+    ],
+    "optionalObjective": true,
+    "encounters": [
+      {
+        "key": "combat_11_undying",
+        "name": "墓中有人"
+      },
+      {
+        "key": "combat_11_primal_beast",
+        "name": "傲慢与掠食"
+      },
+      {
+        "key": "combat_11_giga_frog",
+        "name": "蛙池乱斗"
+      }
+    ]
+  },
+  {
+    "round": 12,
+    "name": "关卡 3-2",
+    "act": 3,
+    "kind": "combat",
+    "goldPool": 3500,
+    "xpPool": 6500,
+    "firstPlaceGold": 0,
+    "shopMaxCost": 10000,
+    "maxAffixLevel": 4,
+    "shrine": true,
+    "scrollVendor": true,
+    "bossElite": false,
+    "crateChickenGold": 3450,
+    "fixedNpcs": [
+      "机关钢背兽"
+    ],
+    "scheduledNpcs": [
+      "超绝蛙",
+      "破烂王",
+      "老铁",
+      "复印哥"
+    ],
+    "optionalObjective": true,
+    "encounters": [
+      {
+        "key": "combat_12_clown_confluence",
+        "name": "小丑暴乱"
+      },
+      {
+        "key": "combat_12_cosmic_voids",
+        "name": "杀戮时刻"
+      },
+      {
+        "key": "combat_12_gaolers",
+        "name": "监牢蛙鸣"
+      }
+    ]
+  },
+  {
+    "round": 13,
+    "name": "关卡 3-3",
+    "act": 3,
+    "kind": "combat",
+    "goldPool": 4000,
+    "xpPool": 7500,
+    "firstPlaceGold": 0,
+    "shopMaxCost": 10000,
+    "maxAffixLevel": 4,
+    "shrine": true,
+    "scrollVendor": true,
+    "bossElite": false,
+    "crateChickenGold": 3750,
+    "fixedNpcs": [
+      "机关钢背兽"
+    ],
+    "scheduledNpcs": [
+      "超绝蛙",
+      "破烂王",
+      "老铁",
+      "复印哥"
+    ],
+    "optionalObjective": true,
+    "encounters": [
+      {
+        "key": "combat_13_holdout_stadium",
+        "name": "奇境大屠杀"
+      }
+    ]
+  },
+  {
+    "round": 14,
+    "name": "盛大终场",
+    "act": 3,
+    "kind": "finale",
+    "goldPool": 0,
+    "xpPool": 0,
+    "firstPlaceGold": 0,
+    "shopMaxCost": 10000,
+    "maxAffixLevel": 4,
+    "shrine": false,
+    "scrollVendor": false,
+    "bossElite": false,
+    "crateChickenGold": 4000,
+    "fixedNpcs": [],
+    "scheduledNpcs": [],
+    "optionalObjective": false,
+    "encounters": [
+      {
+        "key": "combat_15_cogliacci",
+        "name": "木偶王"
+      }
+    ]
+  },
+  {
+    "round": 15,
+    "name": "安可",
+    "act": 3,
+    "kind": "finale",
+    "goldPool": 0,
+    "xpPool": 0,
+    "firstPlaceGold": 0,
+    "shopMaxCost": 0,
+    "maxAffixLevel": 4,
+    "shrine": false,
+    "scrollVendor": false,
+    "bossElite": false,
+    "crateChickenGold": 0,
+    "fixedNpcs": [],
+    "scheduledNpcs": [],
+    "optionalObjective": false,
+    "encounters": [
+      {
+        "key": "combat_16_cogliacci_transformed",
+        "name": "返场环节"
+      }
+    ]
+  },
+  {
+    "round": 16,
+    "name": "第 16 关",
+    "act": 3,
+    "kind": "finale",
+    "goldPool": 0,
+    "xpPool": 0,
+    "firstPlaceGold": 0,
+    "shopMaxCost": 0,
+    "maxAffixLevel": 4,
+    "shrine": false,
+    "scrollVendor": false,
+    "bossElite": false,
+    "crateChickenGold": 0,
+    "fixedNpcs": [],
+    "scheduledNpcs": [],
+    "optionalObjective": false,
+    "encounters": [
+      {
+        "key": "combat_15_aghanim",
+        "name": "法师之巅"
+      }
+    ]
+  }
+]

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>迷乱奇境 · 本地攻略与数据库</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner"><a class="brand" href="index.html">迷乱奇境 · 本地攻略库</a><nav class="nav"><a class="active" href="index.html">首页</a><a href="heroes.html">全英雄攻略</a><a href="data.html">数据目录 / 英雄池</a><a href="#attack-dps">大炮DPS表</a></nav></div></header>
+<main class="page">
+  <section class="hero">
+    <div><span class="pill">The Midway of Madness</span><span class="pill">Build 27487976</span><span class="pill">离线静态站</span></div>
+    <h1>迷乱奇境 · 本地攻略与数据库</h1>
+    <p>把图鉴源数据按英雄、装备、纪念品、强化、关卡、商店与隐藏机制拆好存放；攻略页只做决策，不做数据堆砌。后续其他英雄可按同一结构继续产出。</p>
+    <div style="margin-top:12px"><a class="pill" href="#attack-dps" style="text-decoration:none;background:rgba(255,235,194,.12)">↓ 攻击力装备 × 强化镶孔 DPS计算器</a></div>
+  </section>
+  <div class="grid two" style="margin-top:20px">
+    <a class="card card-link" href="heroes.html">
+      <div class="kicker">All 31 Heroes</div>
+      <h2>全英雄 N5 攻略</h2>
+      <p>31位英雄完整详细页：先独立分析再对照NGA；含全部可用纪念品评分排序、经合法池校验的最终装备、逐关保守预算采购表、技能/纪念品强化优先级与N5红线。</p>
+      <p class="muted small">含10位英雄的图鉴38,000金木桩验证四件套；其余按数据计算+NGA流派+保守预算构建并逐项校验；31/31采购模拟可完成。</p>
+      <p><span class="badge green">打开全英雄 →</span></p>
+    </a>
+    <a class="card card-link" href="data.html">
+      <div class="kicker">Local Knowledge Base</div>
+      <h2>数据目录 / 全英雄池浏览</h2>
+      <p>规范化 JSON + CSV + 可搜索英雄池页面；覆盖全部 31 位英雄的商店池、古董池、核心/弹性纪念品池与基础技能。</p>
+      <p class="muted small">数据文件位于 <span class="path">data/normalized/</span> 与 <span class="path">data/tables/</span>；原始页面与隐藏机制计算表保留在 <span class="path">raw/</span> 与 <span class="path">data/</span>。</p>
+      <p><span class="badge blue">浏览数据 →</span></p>
+    </a>
+  </div>
+  <section class="block" id="attack-dps" style="margin-top:20px">
+    <div class="kicker">Attack Damage &amp; Augment DPS</div>
+    <h2>大炮为什么被社区认？攻击力装备 × 物品基础属性强化 DPS表</h2>
+    <p class="section-desc">同样是统一攻速，为什么大炮（代达罗斯之殇）比纯加攻击的装备更受偏爱？因为「物品基础属性」会同时强化它的<strong>攻击力、暴击率、暴击倍率</strong>；而暴击倍率会乘算你当时的<strong>全部攻击力</strong>（包括其他装备与英雄自身攻击），不是只乘大炮自己的88。金箍棒则是攻击力、穿刺触发率、额外魔法伤害三项同时被强化，但触发率100%封顶、且+50攻速按下表统一攻速口径未计。</p>
+    <div class="callout green"><strong>默认口径示例（普通25% / 无强化增幅 / 近战 / 其他攻击力200 / 统一攻速1.00次/秒）：</strong>大炮攻击力 88→110，暴击率 30%→37.5%，暴击倍率 225%→281.25%，期望每击DPS <strong>520.70</strong>；金箍棒 55→68.75、穿刺 80%→100%、额外伤害 70→87.5，期望DPS <strong>356.25</strong>；水晶剑 DPS <strong>330.00</strong>。大炮的物品贡献增量 320.70，是金箍棒 156.25 的约 <strong>2.05倍</strong>。如果只看装备自身（其他攻击力=0），普通25%下大炮仍为 184.77，高于金箍棒的 156.25。</div>
+    <div class="dps-controls">
+      <div class="dps-control-row"><span class="dps-control-label">物品基础属性品质</span><div class="seg" id="dpsQuality"></div></div>
+      <div class="dps-control-row"><span class="dps-control-label">同件强化增幅</span><div class="seg" id="dpsAmp"></div></div>
+      <div class="dps-control-row"><span class="dps-control-label">英雄攻击类型</span><div class="seg" id="dpsType"></div></div>
+      <div class="dps-control-row"><span class="dps-control-label">其他来源攻击力</span><input class="dps-slider" id="dpsBase" type="range" min="0" max="600" step="10" value="200"><span class="dps-val" id="dpsBaseVal">200</span></div>
+      <label class="dps-check" style="grid-column:1/-1"><input type="checkbox" id="dpsComponents"> 显示基础散件（攻击之爪/阔剑/大剑/恶魔刀锋/圣者遗物等）</label>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="v" id="dpsTierNow">普通 25%</div><div class="l">当前物品基础属性品质</div></div>
+      <div class="stat"><div class="v" id="dpsEffPct">25%</div><div class="l">有效强化幅度（与同件强化增幅叠乘）</div></div>
+      <div class="stat"><div class="v" id="dpsCount">37 件</div><div class="l">参与排序的实战装备</div></div>
+      <div class="stat"><div class="v" id="dpsTopDps">—</div><div class="l">当前第1期望DPS（1.0攻速）· <span id="dpsTopName">—</span></div></div>
+    </div>
+    <div class="callout blue" id="dpsInsight">加载计算器…</div>
+    <div class="table-wrap"><table class="dps-table">
+      <caption>统一攻速1.00次/秒；DPS=装备后单目标普攻期望（含暴击/穿刺/连环闪电原始期望）；排名随上方开关实时重算。</caption>
+      <thead><tr><th class="num">#</th><th>装备</th><th class="num">直接攻击力<br>基础→强化后</th><th>强化后的被动 / 触发</th><th class="num">附赠攻速<br>（未计入）</th><th class="num">DPS<br>1.0攻速</th><th class="num">比不出该装备<br>多出DPS</th><th class="num">强化收益<br>对比同装备0强化</th><th>特殊机制 / 未计入项</th></tr></thead>
+      <tbody id="dpsTbody"></tbody>
+    </table></div>
+    <h3>各品质阶级 DPS 总览（无强化 → 普通25% → 罕见50% → 稀有75% → 传说100% → 远古125%）</h3>
+    <p>每一格是该装备在该品质下的期望DPS（沿用当前“其他攻击力/攻击类型/同件强化增幅”）；每列最高值用金色底标出。可以直观看到：纯攻击装是线性+25%/档，而大炮、水晶剑、金箍棒、雷神/漩涡因被动也缩放，会出现非线性增长。</p>
+    <div class="table-wrap"><table>
+      <caption>传奇最高4档在商店；第5档“远古125%”由强化升级工具或复印哥获得；强化增幅最高档为远古+45%。</caption>
+      <thead><tr><th>装备</th><th class="num">无强化</th><th class="num">普通 25%</th><th class="num">罕见 50%</th><th class="num">稀有 75%</th><th class="num">传说 100%</th><th class="num">远古 125%</th></tr></thead>
+      <tbody id="dpsMatrixTbody"></tbody>
+    </table></div>
+    <div class="callout red"><strong>这张表的边界（别误用）：</strong>
+      <ul class="clean">
+        <li><strong>统一攻速：</strong>不计算装备提供的攻速。金箍棒+50、雷神之锤+90、血棘+70、三叉戟+30等未计入，所以它们在真实攻速下的DPS会更高。</li>
+        <li><strong>不计护甲/魔抗：</strong>金箍棒/雷神/漩涡的额外魔法伤害按图鉴原始数值计；物理暴击也未扣护甲。对高甲/高魔抗目标实际数值会下降。</li>
+        <li><strong>不计条件被动：</strong>黯灭/守卫之眼减甲、五锋长剑/魔童之爪每5秒暴击、回音/鱼叉额外一击、狂战分裂、辉耀灼烧、绝刃法术强化、主动技能等都不计入稳定每击表，单独写在最后一列。</li>
+        <li><strong>不计属性：</strong>蝴蝶/三叉戟/血棘/撒旦等附带力量/敏捷/智力，对主属性英雄会额外加攻击；本表只算直接攻击力词条。</li>
+        <li><strong>暴击与参考攻击力有关：</strong>大炮/水晶剑的期望会随“其他来源攻击力”升高而变强；把滑块拉到0就是只看装备自身。金箍棒穿刺触发率超过100%后按100%封顶。</li>
+      </ul>
+    </div>
+    <p class="dps-note">数据：<a href="data/normalized/attack-damage-augment-table.json">data/normalized/attack-damage-augment-table.json</a> · 明细CSV：<a href="data/tables/attack-damage-items.csv">data/tables/attack-damage-items.csv</a> · 品质与强化增幅档位来自 socket-affixes.json 与 hidden-mechanics.json（远古基础125%、远古强化增幅+45%）。</p>
+  </section>
+  <section class="block" style="margin-top:20px">
+    <div class="kicker">Snapshot</div>
+    <h2>数据库存量</h2>
+    <div class="stats">
+      <div class="stat"><div class="v">31</div><div class="l">英雄</div></div>
+      <div class="stat"><div class="v">209</div><div class="l">装备与配方</div></div>
+      <div class="stat"><div class="v">184</div><div class="l">纪念品自带效果</div></div>
+      <div class="stat"><div class="v">238</div><div class="l">纪念品镶嵌词条</div></div>
+      <div class="stat"><div class="v">556</div><div class="l">英雄技能强化</div></div>
+      <div class="stat"><div class="v">1,153</div><div class="l">图鉴条目总数</div></div>
+      <div class="stat"><div class="v">13</div><div class="l">隐藏机制章节</div></div>
+      <div class="stat"><div class="v">2f655f39</div><div class="l">dataRevision 前缀</div></div>
+    </div>
+    <div class="callout"><strong>版本：</strong>源页面为 <a href="https://dota2.tydesc.com" target="_blank" rel="noopener noreferrer">https://dota2.tydesc.com</a> 的「迷乱奇境强化图鉴」，客户端 Build 27487976，dataRevision 2f655f39ba2e6c89b8854495。所有数值与推荐均以该版本为准。</div>
+  </section>
+  <section class="block" id="data-source">
+    <div class="kicker">Data Source &amp; Attribution</div>
+    <h2>数据来源声明</h2>
+    <p>本站的英雄、装备、纪念品、技能强化、关卡、商店与隐藏机制等图鉴数据，整理并引用自 <a href="https://dota2.tydesc.com" target="_blank" rel="noopener noreferrer"><strong>https://dota2.tydesc.com</strong></a>（「迷乱奇境强化图鉴」）网站。</p>
+    <p>本站是非官方的本地攻略与数据整理站，与 <a href="https://dota2.tydesc.com" target="_blank" rel="noopener noreferrer">dota2.tydesc.com</a> 及 Valve Corporation 均无隶属或官方关联；游戏原始资料与图鉴数据版权归各自权利人所有。社区经验内容另来自用户提供的两篇 NGA 攻略。</p>
+    <div class="callout"><strong>原始数据链接：</strong><a href="https://dota2.tydesc.com" target="_blank" rel="noopener noreferrer">https://dota2.tydesc.com</a> · 本地快照 Build 27487976 · dataRevision 2f655f39ba2e6c89b8854495</div>
+  </section>
+  <section class="block">
+    <div class="kicker">How to Extend</div>
+    <h2>以后怎么做其他英雄攻略</h2>
+    <ol class="clean">
+      <li>在 <a href="data.html">全英雄池浏览</a> 或 <span class="path">data/normalized/heroes-index.json</span> 找到该英雄的商店池、古董池、核心/弹性纪念品池。</li>
+      <li>从 <span class="path">data/normalized/souvenirs.json</span> 与 <span class="path">data/normalized/souvenir-affixes.json</span> 取可用纪念品和词条；从 <span class="path">data/normalized/hero-skill-affixes.json</span> 取技能强化。</li>
+      <li>用 <span class="path">data/normalized/equipment-index.json</span> 的 <span class="path">socketCount</span>、价格、配方、光环判断装备效率；参考 <span class="path">data/normalized/hidden-mechanics.json</span> 的团队ROI、分桶、商店权重。</li>
+      <li>照 <span class="path">data/normalized/kotl-n5-solo-plan.json</span> 的结构写新英雄方案，再套用本静态站的表格样式即可。</li>
+    </ol>
+  </section>
+  <div class="footer">数据来源：<a href="https://dota2.tydesc.com" target="_blank" rel="noopener noreferrer">https://dota2.tydesc.com</a> · 本地离线副本 · 非官方攻略站 · Dota 2 游戏资料归 Valve Corporation 所有。</div>
+</main>
+<script src="assets/attack-dps.js"></script>
+</body>
+</html>

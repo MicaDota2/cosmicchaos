@@ -1,0 +1,3915 @@
+{
+  "npc_dota_boss_aghanim": {
+    "key": "npc_dota_boss_aghanim",
+    "name": "巅峰法师阿哈利姆",
+    "hp": 150000,
+    "dmgMin": 1500,
+    "dmgMax": 1750,
+    "armor": 65,
+    "magicResist": 35,
+    "ms": 450,
+    "isHero": true,
+    "isBoss": true,
+    "ccImmune": true,
+    "role": "首领",
+    "abilities": [
+      {
+        "key": "dark_carnival_aghanim_crystal_attack",
+        "name": "水晶震爆",
+        "desc": "重击引发水晶爆破与扩散脉冲，附带击退、护甲削弱与长达12秒的高额治疗抑制。",
+        "damageType": "物理伤害",
+        "cd": "0.5 / 0.42 / 0.34 / 0.26 / 0.18 / 0.1秒",
+        "cdScales": true,
+        "icon": "bsk:dark_carnival_aghanim_crystal_attack",
+        "params": [
+          {
+            "label": "水晶伤害",
+            "value": "1950 / 2070 / 2190 / 2310 / 2430 / 2550",
+            "scales": true
+          },
+          {
+            "label": "脉冲生命伤害",
+            "value": "16.5 / 17.7 / 18.9 / 20.1 / 21.3 / 22.5%",
+            "scales": true
+          },
+          {
+            "label": "爆破半径",
+            "value": "250"
+          },
+          {
+            "label": "脉冲半径",
+            "value": "400"
+          },
+          {
+            "label": "治疗降低",
+            "value": "55 / 59 / 63 / 67 / 71 / 75%",
+            "scales": true
+          },
+          {
+            "label": "护甲降低",
+            "value": "26 / 32 / 39 / 45 / 52 / 58%",
+            "scales": true
+          },
+          {
+            "label": "减益时长",
+            "value": "12.0秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_aghanim_staff_beams",
+        "name": "法杖射线",
+        "desc": "扫射持续追踪的奥术射线并在地面留下燃烧轨迹，按最大生命百分比持续灼烧。",
+        "damageType": "魔法伤害",
+        "cd": "5秒",
+        "icon": "bsk:dark_carnival_aghanim_staff_beams",
+        "params": [
+          {
+            "label": "每秒最大生命伤害",
+            "value": "33 / 35 / 38 / 40 / 43 / 45%",
+            "scales": true
+          },
+          {
+            "label": "射线半径",
+            "value": "200"
+          },
+          {
+            "label": "扫射时长",
+            "value": "6.0秒"
+          },
+          {
+            "label": "轨迹残留",
+            "value": "6.0 / 6.8 / 7.6 / 8.4 / 9.2 / 10.0秒",
+            "scales": true
+          },
+          {
+            "label": "扫射速度",
+            "value": "340 / 356 / 372 / 388 / 404 / 420",
+            "scales": true
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_aghanim_blink",
+        "name": "奥术闪烁",
+        "desc": "高速闪烁至竞技场新位置躲避围攻。",
+        "damageType": "无直接伤害",
+        "cd": "3.0秒",
+        "icon": "bsk:dark_carnival_aghanim_blink",
+        "params": [
+          {
+            "label": "闪烁速度",
+            "value": "2500"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_aghanim_summon_portals",
+        "name": "召唤传送门与砸地",
+        "desc": "重砸地面造成高额伤害与长眩晕，同时开启传送门持续涌出冰霜魔仆，传送门可以被攻击摧毁。",
+        "damageType": "魔法伤害",
+        "cd": "5秒",
+        "icon": "bsk:dark_carnival_aghanim_summon_portals",
+        "params": [
+          {
+            "label": "传送门数",
+            "value": "4 / 4 / 5 / 6 / 7 / 8道",
+            "scales": true
+          },
+          {
+            "label": "传送门生命",
+            "value": "18 / 16 / 15 / 14 / 10%",
+            "scales": true
+          },
+          {
+            "label": "重砸伤害",
+            "value": "3700 / 3940 / 4180 / 4420 / 4660 / 4900",
+            "scales": true
+          },
+          {
+            "label": "重砸半径",
+            "value": "400"
+          },
+          {
+            "label": "重砸眩晕",
+            "value": "3.0 / 3.8 / 4.6 / 5.4 / 6.2 / 7.0秒",
+            "scales": true
+          },
+          {
+            "label": "重砸前摇",
+            "value": "0.30秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_aghanim_spell_swap",
+        "name": "技能窃取",
+        "desc": "封印英雄的随机技能并生成魔晶，需击碎魔晶（12~24次攻击）方可夺回技能。",
+        "damageType": "魔法伤害",
+        "damageScope": "技能配置",
+        "cd": "7.5秒",
+        "icon": "bsk:dark_carnival_aghanim_spell_swap",
+        "params": [
+          {
+            "label": "击碎魔晶攻击数",
+            "value": "12 / 14 / 17 / 19 / 22 / 24次",
+            "scales": true
+          },
+          {
+            "label": "期间减速",
+            "value": "50%"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_aghanim_shard_attack",
+        "name": "魔晶螺旋弹幕",
+        "desc": "释放6波螺旋魔晶与旋转冰环弹幕，随施放次数持续增速增压。",
+        "damageType": "纯粹伤害",
+        "cd": "10.0秒",
+        "icon": "bsk:dark_carnival_aghanim_shard_attack",
+        "params": [
+          {
+            "label": "螺旋波数",
+            "value": "6波"
+          },
+          {
+            "label": "单波弹幕数",
+            "value": "12 / 12 / 13 / 14 / 15 / 16发",
+            "scales": true
+          },
+          {
+            "label": "弹幕伤害",
+            "value": "2450 / 2610 / 2770 / 2930 / 3090 / 3250",
+            "scales": true
+          },
+          {
+            "label": "弹道速度",
+            "value": "625 / 625 / 675 / 725 / 775 / 850",
+            "scales": true
+          },
+          {
+            "label": "每次施放增幅",
+            "value": "17%"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_aghanim_passive",
+        "name": "巅峰威压",
+        "desc": "自带随难度递增的状态抗性（20%→75%）。",
+        "damageType": "无直接伤害",
+        "icon": "bsk:dark_carnival_aghanim_passive",
+        "params": [
+          {
+            "label": "状态抗性",
+            "value": "20 / 28 / 36 / 44 / 52 / 75%",
+            "scales": true
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_aghanim_spear",
+        "name": "奥术长矛",
+        "desc": "射出超远程高速长矛，命中造成高额伤害并眩晕击退。",
+        "damageType": "魔法伤害",
+        "icon": "bsk:dark_carnival_aghanim_spear",
+        "params": [
+          {
+            "label": "长矛伤害",
+            "value": "2400 / 2560 / 2720 / 2880 / 3040 / 3200",
+            "scales": true
+          },
+          {
+            "label": "眩晕时间",
+            "value": "1.5 / 1.7 / 1.9 / 2.1 / 2.3 / 2.5秒",
+            "scales": true
+          },
+          {
+            "label": "飞行速度",
+            "value": "1100 / 1180 / 1260 / 1340 / 1420 / 1500",
+            "scales": true
+          }
+        ]
+      }
+    ],
+    "py": "dffsahlm sl sjzb fzsx asss zhcsmyzd jnqq mjlxdm dfwy ascm dianfengfashiahalimu shouling shuijingzhenbao fazhangshexian aoshushanshuo zhaohuanchuansongmenyuzadi jinengqiequ mojingluoxuandanmu dianfengweiya aoshuchangmao"
+  },
+  "npc_dota_boss_cogliacci": {
+    "key": "npc_dota_boss_cogliacci",
+    "name": "木偶王科里奥克奇",
+    "hp": 150000,
+    "dmgMin": 0,
+    "dmgMax": 0,
+    "armor": 65,
+    "magicResist": 35,
+    "ms": 275,
+    "isHero": true,
+    "isBoss": true,
+    "ccImmune": true,
+    "role": "首领",
+    "abilities": [
+      {
+        "key": "dark_carnival_cogliacci_whip",
+        "name": "驯兽长鞭",
+        "desc": "每阶段连续3次大范围挥鞭（附带恐惧），每次重抽会在前方引爆多道裂地爆裂且越抽范围越大。",
+        "damageType": "魔法伤害",
+        "cd": "3.5秒",
+        "icon": "bsk:dark_carnival_cogliacci_whip",
+        "params": [
+          {
+            "label": "挥鞭伤害",
+            "value": "2100 / 2300 / 2500 / 2700 / 2900 / 3100",
+            "scales": true
+          },
+          {
+            "label": "每阶段连抽",
+            "value": "3次"
+          },
+          {
+            "label": "裂爆次数",
+            "value": "3次"
+          },
+          {
+            "label": "恐惧时间",
+            "value": "0.75 / 0.8 / 0.85 / 0.9 / 1.0 / 1.1秒",
+            "scales": true
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_cogliacci_unicycle_move",
+        "name": "独轮车狂飙",
+        "desc": "独轮车撞中英雄时会将其击飞。遇到毒云要离开云区，飞刀命中还会造成流血。每次施放后，冲撞速度和伤害提高 4%。",
+        "damageType": "物理伤害",
+        "damageScope": "冲撞",
+        "cd": "3.0秒",
+        "icon": "bsk:dark_carnival_cogliacci_unicycle_move",
+        "params": [
+          {
+            "label": "撞击伤害",
+            "value": "1820 / 2080 / 2340 / 2600 / 2860 / 3120",
+            "scales": true
+          },
+          {
+            "label": "冲撞速度",
+            "value": "1300 / 1400 / 1500 / 1600 / 1700 / 1800",
+            "scales": true
+          },
+          {
+            "label": "每次施放速度增幅",
+            "value": "4%"
+          },
+          {
+            "label": "每次施放伤害增幅",
+            "value": "4%"
+          },
+          {
+            "label": "毒云每秒伤害",
+            "value": "450 / 500 / 550 / 600 / 650 / 700",
+            "scales": true
+          },
+          {
+            "label": "毒云伤害间隔",
+            "value": "0.5秒"
+          },
+          {
+            "label": "沿途飞刀伤害",
+            "value": "850 / 900 / 950 / 1000 / 1050 / 1100",
+            "scales": true
+          },
+          {
+            "label": "流血最大生命",
+            "value": "4 / 4.5 / 5 / 5.5 / 6 / 6.5%/秒",
+            "scales": true
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_cogliacci_wheel_of_wonder",
+        "name": "奇迹之轮",
+        "desc": "分4波召唤总计20座奇迹之轮横扫场地，且每次施放后数量递增；安可第二形态下滚轮数量与生成速率翻倍。",
+        "damageType": "纯粹伤害",
+        "cd": "10秒",
+        "icon": "bsk:dark_carnival_cogliacci_wheel_of_wonder",
+        "params": [
+          {
+            "label": "基础滚轮总数",
+            "value": "20个"
+          },
+          {
+            "label": "波次数",
+            "value": "4波"
+          },
+          {
+            "label": "重复施放数量增幅",
+            "value": "8%"
+          },
+          {
+            "label": "滚轮伤害",
+            "value": "1500 / 1600 / 1700 / 1800 / 1900 / 2000",
+            "scales": true
+          },
+          {
+            "label": "滚动速度",
+            "value": "650 / 680 / 710 / 740 / 770 / 800",
+            "scales": true
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_cogliacci_spotlight",
+        "name": "暗影聚光灯",
+        "desc": "光圈外的黑暗会持续造成伤害，伤害包含固定值和最大生命值的百分比，对幻象和召唤单位另按倍率提高。跟随移动的光圈，并避开会把英雄拖出去的钩爪。",
+        "damageType": "魔法伤害",
+        "cd": "10秒",
+        "icon": "bsk:dark_carnival_cogliacci_spotlight",
+        "params": [
+          {
+            "label": "聚光灯半径",
+            "value": "305 / 290 / 275 / 260 / 245 / 230",
+            "scales": true
+          },
+          {
+            "label": "黑暗固定每秒伤害",
+            "value": "120 / 130 / 140 / 150 / 160 / 170",
+            "scales": true
+          },
+          {
+            "label": "黑暗每秒生命伤害",
+            "value": "31 / 33 / 35 / 37 / 39 / 41%最大生命",
+            "scales": true
+          },
+          {
+            "label": "黑暗伤害间隔",
+            "value": "0.1秒"
+          },
+          {
+            "label": "对幻象与召唤物的伤害倍率",
+            "value": "2倍"
+          },
+          {
+            "label": "暗影钩爪",
+            "value": "3道"
+          },
+          {
+            "label": "钩爪伤害",
+            "value": "1800 / 1950 / 2100 / 2250 / 2400 / 2550",
+            "scales": true
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_cogliacci_the_box_summons",
+        "name": "魔盒与棺材救援",
+        "desc": "投掷至多8个魔盒：含追击撞飞盒（夺取1件物品）与召唤混蛋盒子的刷怪盒；当玩家阵亡时会被装入30,000+血量棺材，队友击碎棺材即可现场复活！",
+        "damageType": "魔法伤害",
+        "damageScope": "技能配置",
+        "cd": "10秒",
+        "icon": "bsk:dark_carnival_cogliacci_the_box_summons",
+        "params": [
+          {
+            "label": "魔盒上限",
+            "value": "8个"
+          },
+          {
+            "label": "单盒召唤小丑",
+            "value": "1 / 1 / 1 / 2 / 2 / 2只",
+            "scales": true
+          },
+          {
+            "label": "救援棺材基础生命",
+            "value": "30000"
+          },
+          {
+            "label": "每难度棺材增量",
+            "value": "2000"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_cogliacci_passive",
+        "name": "木偶王威压",
+        "desc": "自带随难度变化的高额状态抗性（20%→70%）；在花衣小丑（难度 4）及以上击败第一形态后，自动触发安可第二形态变身。",
+        "damageType": "无直接伤害",
+        "icon": "bsk:dark_carnival_cogliacci_passive",
+        "params": [
+          {
+            "label": "状态抗性",
+            "value": "20 / 30 / 40 / 50 / 60 / 70%",
+            "scales": true
+          },
+          {
+            "label": "安可触发最低难度",
+            "value": "4（花衣小丑及以上）"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_cogliacci_impalement_arts",
+        "name": "穿刺飞刀舞",
+        "desc": "持续引导4波共32把螺旋扩展飞刀扫射全场，命中附带4秒百分比最大生命流血与瞬间强减速。",
+        "damageType": "魔法伤害",
+        "damageScope": "飞刀命中",
+        "cd": "10秒",
+        "icon": "bsk:dark_carnival_cogliacci_impalement_arts",
+        "params": [
+          {
+            "label": "飞刀波数",
+            "value": "4波"
+          },
+          {
+            "label": "每波刀数",
+            "value": "8把"
+          },
+          {
+            "label": "飞刀伤害",
+            "value": "1800 / 2000 / 2200 / 2400 / 2600 / 2800",
+            "scales": true
+          },
+          {
+            "label": "流血每秒",
+            "value": "3.5 / 4 / 4.5 / 5 / 5.5 / 6.0%最大生命",
+            "scales": true
+          },
+          {
+            "label": "流血持续",
+            "value": "4秒"
+          },
+          {
+            "label": "流血间隔",
+            "value": "1.0秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_cogliacci_bounce_attack",
+        "name": "弹跳火球雨",
+        "desc": "火球落地或滚动撞到英雄时，都会造成伤害和眩晕。躲开落点后，还要避开弹跳后的滚动路线。",
+        "damageType": "魔法伤害",
+        "cd": "10秒",
+        "icon": "bsk:dark_carnival_cogliacci_bounce_attack",
+        "params": [
+          {
+            "label": "落地伤害",
+            "value": "1500 / 1700 / 1900 / 2100 / 2300 / 2500",
+            "scales": true
+          },
+          {
+            "label": "落地眩晕",
+            "value": "0.5秒"
+          },
+          {
+            "label": "滚动命中伤害",
+            "value": "1500 / 1700 / 1900 / 2100 / 2300 / 2500",
+            "scales": true
+          },
+          {
+            "label": "滚动眩晕",
+            "value": "1.0秒"
+          },
+          {
+            "label": "弹跳次数",
+            "value": "3次"
+          },
+          {
+            "label": "弹幕波数配置",
+            "value": "6波"
+          },
+          {
+            "label": "每次施放下落增速",
+            "value": "8%"
+          }
+        ]
+      }
+    ],
+    "py": "mowklakq sl xszb dlckb qjzl ayjgd mhygcjy mowwy ccfdw dthqy muouwangkeliaokeqi shouling xunshouzhangbian dulunchekuangbiao qijizhilun anyingjuguangdeng moheyuguancaijiuyuan muouwangweiya chuancifeidaowu dantiaohuoqiuyu"
+  },
+  "npc_dota_bug_melee_creep": {
+    "key": "npc_dota_bug_melee_creep",
+    "name": "甲壳爬行者",
+    "hp": 85,
+    "dmgMin": 35,
+    "dmgMax": 35,
+    "armor": 0,
+    "magicResist": 0,
+    "ms": 200,
+    "isHero": false,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "基础杂兵",
+    "abilities": [],
+    "py": "jqpxz jczb jiaqiaopaxingzhe jichuzabing"
+  },
+  "npc_dota_bug_melee_creep_giant": {
+    "key": "npc_dota_bug_melee_creep_giant",
+    "name": "巨型爬行者",
+    "hp": 380,
+    "dmgMin": 90,
+    "dmgMax": 95,
+    "armor": 0,
+    "magicResist": 0,
+    "ms": 175,
+    "isHero": false,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "基础杂兵",
+    "abilities": [],
+    "py": "jxpxz jczb juxingpaxingzhe jichuzabing"
+  },
+  "npc_dota_bug_swarm_creep": {
+    "key": "npc_dota_bug_swarm_creep",
+    "name": "疾行虫",
+    "hp": 25,
+    "dmgMin": 10,
+    "dmgMax": 10,
+    "armor": 0,
+    "magicResist": 0,
+    "ms": 200,
+    "isHero": false,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "基础杂兵",
+    "abilities": [],
+    "py": "jxc jczb jixingchong jichuzabing"
+  },
+  "npc_dota_clown_melee_creep": {
+    "key": "npc_dota_clown_melee_creep",
+    "name": "硬核段子手",
+    "hp": 40,
+    "dmgMin": 20,
+    "dmgMax": 20,
+    "armor": 0,
+    "magicResist": 0,
+    "ms": 200,
+    "isHero": false,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "基础杂兵",
+    "abilities": [],
+    "py": "yhdzs jczb yingheduanzishou jichuzabing"
+  },
+  "npc_dota_clown_melee_creep_medium": {
+    "key": "npc_dota_clown_melee_creep_medium",
+    "name": "俏皮话大王",
+    "hp": 165,
+    "dmgMin": 37,
+    "dmgMax": 43,
+    "armor": 0,
+    "magicResist": 0,
+    "ms": 225,
+    "isHero": false,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "近战队长",
+    "abilities": [],
+    "py": "qphdw jzdz qiaopihuadawang jinzhanduizhang"
+  },
+  "npc_dota_cogliacci_box_clown": {
+    "key": "npc_dota_cogliacci_box_clown",
+    "name": "混蛋盒子",
+    "hp": 4750,
+    "dmgMin": 800,
+    "dmgMax": 800,
+    "armor": 0,
+    "magicResist": 25,
+    "ms": 250,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "首领召唤",
+    "abilities": [],
+    "py": "hdhz slzh hundanhezi shoulingzhaohuan"
+  },
+  "npc_dota_creature_aghanim_minion": {
+    "key": "npc_dota_creature_aghanim_minion",
+    "name": "阿哈利姆魔仆",
+    "hp": 1900,
+    "dmgMin": 1225,
+    "dmgMax": 1225,
+    "armor": 25,
+    "magicResist": 0,
+    "ms": 300,
+    "isHero": false,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "传送门魔仆",
+    "abilities": [
+      {
+        "key": "ghost_frost_attack",
+        "name": "寒霜攻击",
+        "desc": "普通攻击附带寒冷减速效果，同时降低目标的移动速度与攻击速度。",
+        "damageType": "无直接伤害",
+        "params": [
+          {
+            "label": "移动减速",
+            "value": "-25 / -28 / -31 / -37%",
+            "scales": true
+          },
+          {
+            "label": "攻速降低",
+            "value": "-25 / -28 / -31 / -37%",
+            "scales": true
+          },
+          {
+            "label": "持续",
+            "value": "1.5秒"
+          }
+        ]
+      }
+    ],
+    "py": "ahlmmp csmmp hsgj ahalimumopu chuansongmenmopu hanshuanggongji"
+  },
+  "npc_dota_creature_primal_beast": {
+    "key": "npc_dota_creature_primal_beast",
+    "name": "压轴大毛兽",
+    "hp": 15000,
+    "dmgMin": 400,
+    "dmgMax": 425,
+    "armor": 8,
+    "magicResist": 25,
+    "ms": 330,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": true,
+    "role": "重型敌人",
+    "abilities": [
+      {
+        "key": "dark_carnival_primal_beast_boss_onslaught",
+        "name": "突袭冲撞",
+        "desc": "蓄力后沿直线连续冲撞，将沿途英雄击退并造成高额伤害。",
+        "damageType": "伤害类型未注明",
+        "cd": "10秒",
+        "params": [
+          {
+            "label": "蓄力时间",
+            "value": "2.5秒"
+          },
+          {
+            "label": "连续冲刺",
+            "value": "2次"
+          },
+          {
+            "label": "单次冲锋",
+            "value": "1.3秒"
+          },
+          {
+            "label": "冲锋速度",
+            "value": "1700"
+          },
+          {
+            "label": "撞击伤害",
+            "value": "138%攻击力"
+          },
+          {
+            "label": "撞击半径",
+            "value": "220"
+          },
+          {
+            "label": "击退距离",
+            "value": "500"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_primal_beast_pulverize",
+        "name": "捶打",
+        "desc": "抓住目标持续捶地造成大范围溅射，每次捶击伤害递增；累计承伤或控制可打断。",
+        "damageType": "魔法伤害",
+        "cd": "5秒",
+        "params": [
+          {
+            "label": "持续施法",
+            "value": "4.0秒"
+          },
+          {
+            "label": "溅射半径",
+            "value": "600"
+          },
+          {
+            "label": "单次伤害",
+            "value": "50%攻击力"
+          },
+          {
+            "label": "每击递增",
+            "value": "14%"
+          },
+          {
+            "label": "打断所需承伤",
+            "value": "35%最大生命"
+          },
+          {
+            "label": "捶击间隔",
+            "value": "0.75秒"
+          },
+          {
+            "label": "微眩晕",
+            "value": "0.2秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_primal_beast_trample",
+        "name": "踏平",
+        "desc": "持续高速踩踏周围地面，每移动一段距离就对身边的英雄触发一次范围伤害。",
+        "damageType": "魔法伤害",
+        "cd": "15秒",
+        "params": [
+          {
+            "label": "持续时间",
+            "value": "5.5秒"
+          },
+          {
+            "label": "踩踏半径",
+            "value": "300"
+          },
+          {
+            "label": "触发所需移动距离",
+            "value": "140"
+          },
+          {
+            "label": "单次伤害",
+            "value": "120%攻击力"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_primal_beast_uproar",
+        "name": "咤哮",
+        "desc": "发出怒吼驱散自身负面状态，大幅减速周围敌人并提升自身护甲、攻速与魔抗。",
+        "damageType": "无直接伤害",
+        "cd": "15秒",
+        "params": [
+          {
+            "label": "怒吼半径",
+            "value": "900"
+          },
+          {
+            "label": "敌方减速",
+            "value": "40%"
+          },
+          {
+            "label": "自身护甲",
+            "value": "20"
+          },
+          {
+            "label": "自身攻速",
+            "value": "100"
+          },
+          {
+            "label": "自身魔抗",
+            "value": "50%"
+          },
+          {
+            "label": "增益持续",
+            "value": "7秒"
+          },
+          {
+            "label": "敌方减速持续",
+            "value": "8.0秒"
+          }
+        ]
+      }
+    ],
+    "py": "yzdms zxdr txcz cd tp zx yazhoudamaoshou zhongxingdiren tuxichongzhuang chuida taping zhaxiao"
+  },
+  "npc_dota_dark_carnival_bashy": {
+    "key": "npc_dota_dark_carnival_bashy",
+    "name": "斯小达",
+    "hp": 37500,
+    "dmgMin": 150,
+    "dmgMax": 175,
+    "armor": 8,
+    "magicResist": 0,
+    "ms": 300,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "机制怪物",
+    "abilities": [
+      {
+        "key": "dark_carnival_bashy_bash",
+        "name": "深海重击",
+        "desc": "每3次攻击触发强力重击，造成高倍率额外伤害与眩晕。",
+        "damageType": "物理伤害",
+        "params": [
+          {
+            "label": "触发普攻数",
+            "value": "3次"
+          },
+          {
+            "label": "重击倍率",
+            "value": "435%攻击力"
+          },
+          {
+            "label": "眩晕时间",
+            "value": "1.0秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_bashy_sprint",
+        "name": "守卫冲刺",
+        "desc": "大幅提升移速追击目标。",
+        "damageType": "无直接伤害",
+        "cd": "15秒",
+        "params": [
+          {
+            "label": "移速加成",
+            "value": "50%"
+          },
+          {
+            "label": "持续时间",
+            "value": "10秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_bashy_crush",
+        "name": "鱼人碎击",
+        "desc": "砸击地面眩晕并减速周围敌人，留下持续水洼。",
+        "damageType": "物理伤害",
+        "cd": "5秒",
+        "params": [
+          {
+            "label": "碎击半径",
+            "value": "250"
+          },
+          {
+            "label": "伤害倍率",
+            "value": "182%攻击力"
+          },
+          {
+            "label": "眩晕时间",
+            "value": "1.0秒"
+          },
+          {
+            "label": "命中后减速",
+            "value": "-50%"
+          },
+          {
+            "label": "减速持续",
+            "value": "5秒"
+          },
+          {
+            "label": "水洼半径",
+            "value": "400"
+          },
+          {
+            "label": "水洼持续",
+            "value": "10秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_bashy_passive",
+        "name": "兄弟之怒",
+        "desc": "搭档斯小拉阵亡后体型变为200%并狂暴提速追击。",
+        "damageType": "无直接伤害",
+        "params": [
+          {
+            "label": "狂暴体型",
+            "value": "200%"
+          },
+          {
+            "label": "狂暴移速",
+            "value": "700"
+          }
+        ]
+      }
+    ],
+    "py": "sxd jzgw shzj swcc yrsj xdzn sixiaoda jizhiguaiwu shenhaizhongji shouweichongci yurensuiji xiongdizhinu"
+  },
+  "npc_dota_dark_carnival_broodmother": {
+    "key": "npc_dota_dark_carnival_broodmother",
+    "name": "织丝者",
+    "hp": 3850,
+    "dmgMin": 425,
+    "dmgMax": 475,
+    "armor": 0,
+    "magicResist": 25,
+    "ms": 330,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": true,
+    "role": "重型敌人",
+    "abilities": [
+      {
+        "key": "dark_carnival_broodmother_spin_web",
+        "name": "织网",
+        "desc": "布置大范围蛛网区域，在网内大幅提升移速与转身速度。",
+        "damageType": "无直接伤害",
+        "cd": "45.0秒",
+        "params": [
+          {
+            "label": "蛛网数量",
+            "value": "6张"
+          },
+          {
+            "label": "蛛网半径",
+            "value": "770"
+          },
+          {
+            "label": "网内移速",
+            "value": "45"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_broodmother_lay_eggs",
+        "name": "产卵孵化",
+        "desc": "在周围产下多枚蛛卵，倒计时结束后孵化出小蜘蛛。",
+        "damageType": "无直接伤害",
+        "cd": "16.0秒",
+        "params": [
+          {
+            "label": "每次产卵",
+            "value": "3枚"
+          },
+          {
+            "label": "孵化时间",
+            "value": "6.0秒"
+          },
+          {
+            "label": "单卵孵化",
+            "value": "2只"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_broodmother_incapacitating_bite",
+        "name": "麻痹之咬",
+        "desc": "攻击附带被动减速与高额落空概率。",
+        "damageType": "无直接伤害",
+        "params": [
+          {
+            "label": "致盲落空",
+            "value": "40%"
+          },
+          {
+            "label": "移动减速",
+            "value": "-30%"
+          },
+          {
+            "label": "持续时间",
+            "value": "3.0秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_broodmother_kidnap",
+        "name": "蛛丝拖拽",
+        "desc": "射出蛛丝捆绑并持续拖拽英雄造成周期伤害，累计承伤可打断。",
+        "damageType": "物理伤害",
+        "cd": "18.0秒",
+        "params": [
+          {
+            "label": "拖拽时长",
+            "value": "3.0秒"
+          },
+          {
+            "label": "每秒伤害",
+            "value": "44%攻击力"
+          },
+          {
+            "label": "拖拽伤害间隔",
+            "value": "0.5秒"
+          },
+          {
+            "label": "挣脱距离",
+            "value": "425"
+          },
+          {
+            "label": "打断所需承伤",
+            "value": "65%最大生命"
+          }
+        ]
+      }
+    ],
+    "py": "zsz zxdr zw clfh mbzy zstz zhisizhe zhongxingdiren zhiwang chanluanfuhua mabizhiyao zhusituozhuai"
+  },
+  "npc_dota_dark_carnival_bubble_frog": {
+    "key": "npc_dota_dark_carnival_bubble_frog",
+    "name": "两栖法师",
+    "hp": 143,
+    "dmgMin": 34,
+    "dmgMax": 34,
+    "armor": 0,
+    "magicResist": 25,
+    "ms": 175,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "机制怪物",
+    "abilities": [
+      {
+        "key": "dark_carnival_bubble_cannon",
+        "name": "泡泡连射",
+        "desc": "呈扇形发射多发泡泡弹幕，命中后造成短暂的 100% 减速。",
+        "damageType": "魔法伤害",
+        "cd": "3.0秒",
+        "params": [
+          {
+            "label": "泡泡数量",
+            "value": "9发"
+          },
+          {
+            "label": "散射角度",
+            "value": "30.0°"
+          },
+          {
+            "label": "伤害倍率",
+            "value": "100%攻击力"
+          },
+          {
+            "label": "命中减速",
+            "value": "100%"
+          },
+          {
+            "label": "减速持续",
+            "value": "0.2秒"
+          }
+        ]
+      }
+    ],
+    "py": "lqfs jzgw ppls liangqifashi jizhiguaiwu paopaolianshe"
+  },
+  "npc_dota_dark_carnival_cosmic_horror": {
+    "key": "npc_dota_dark_carnival_cosmic_horror",
+    "name": "宇宙恐怖",
+    "hp": 70,
+    "dmgMin": 30,
+    "dmgMax": 30,
+    "armor": 0,
+    "magicResist": 0,
+    "ms": 200,
+    "isHero": false,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "基础杂兵",
+    "abilities": [],
+    "py": "yzkb jczb yuzhoukongbu jichuzabing"
+  },
+  "npc_dota_dark_carnival_cosmic_jelly": {
+    "key": "npc_dota_dark_carnival_cosmic_jelly",
+    "name": "团块投掷机",
+    "hp": 500,
+    "dmgMin": 45,
+    "dmgMax": 50,
+    "armor": 0,
+    "magicResist": 0,
+    "ms": 175,
+    "isHero": false,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "亡语自爆",
+    "abilities": [
+      {
+        "key": "dark_carnival_cosmic_jelly_acid_burst",
+        "name": "亡语酸爆",
+        "desc": "阵亡后短暂延迟引爆，造成范围伤害与减速，并留下持续腐蚀酸池。",
+        "damageType": "魔法伤害",
+        "params": [
+          {
+            "label": "爆炸半径",
+            "value": "330"
+          },
+          {
+            "label": "爆炸伤害",
+            "value": "189%攻击力"
+          },
+          {
+            "label": "酸池伤害倍率",
+            "value": "59%攻击力"
+          },
+          {
+            "label": "酸池伤害间隔",
+            "value": "0.5秒"
+          },
+          {
+            "label": "酸池持续",
+            "value": "5秒"
+          },
+          {
+            "label": "爆炸减速",
+            "value": "-25%"
+          },
+          {
+            "label": "减速持续",
+            "value": "3秒"
+          }
+        ]
+      }
+    ],
+    "py": "tktzj wyzb wysb tuankuaitouzhiji wangyuzibao wangyusuanbao"
+  },
+  "npc_dota_dark_carnival_death_prophet": {
+    "key": "npc_dota_dark_carnival_death_prophet",
+    "name": "灵魂幽灵",
+    "hp": 700,
+    "dmgMin": 95,
+    "dmgMax": 115,
+    "armor": 0,
+    "magicResist": 0,
+    "ms": 220,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "机制怪物",
+    "abilities": [
+      {
+        "key": "dark_carnival_death_prophet_spirit_siphon",
+        "name": "吸魂巫术",
+        "desc": "连接英雄持续吸取生命并获得移速加成，造成足够伤害可打断。",
+        "damageType": "魔法伤害",
+        "cd": "12秒",
+        "params": [
+          {
+            "label": "连接时长",
+            "value": "6秒"
+          },
+          {
+            "label": "每秒伤害",
+            "value": "56%攻击力"
+          },
+          {
+            "label": "吸取间隔",
+            "value": "0.25秒"
+          },
+          {
+            "label": "自身移速",
+            "value": "30%"
+          },
+          {
+            "label": "打断所需承伤",
+            "value": "55%最大生命"
+          }
+        ]
+      }
+    ],
+    "py": "lhyl jzgw xhws linghunyouling jizhiguaiwu xihunwushu"
+  },
+  "npc_dota_dark_carnival_faceless_void": {
+    "key": "npc_dota_dark_carnival_faceless_void",
+    "name": "太空时光",
+    "hp": 18500,
+    "dmgMin": 925,
+    "dmgMax": 1025,
+    "armor": 8,
+    "magicResist": 0,
+    "ms": 300,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": true,
+    "role": "重型敌人",
+    "abilities": [
+      {
+        "key": "dark_carnival_faceless_void_time_walk",
+        "name": "时间漫游",
+        "desc": "极速位移逼近英雄。",
+        "damageType": "无直接伤害",
+        "cd": "8秒",
+        "params": [
+          {
+            "label": "位移速度",
+            "value": "3000"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_faceless_void_time_zone_bolt",
+        "name": "逆转时空",
+        "desc": "时空弹生成结界。结界内英雄受到减速和周期伤害，怪物获得移速加成。",
+        "damageType": "伤害类型未注明",
+        "cd": "6秒",
+        "params": [
+          {
+            "label": "结界半径",
+            "value": "375"
+          },
+          {
+            "label": "结界持续",
+            "value": "5.0秒"
+          },
+          {
+            "label": "移速/施法减速",
+            "value": "50%"
+          },
+          {
+            "label": "攻速降低",
+            "value": "60"
+          },
+          {
+            "label": "每秒伤害",
+            "value": "65%攻击力"
+          },
+          {
+            "label": "伤害间隔",
+            "value": "0.5秒"
+          },
+          {
+            "label": "怪物移速加成",
+            "value": "30%"
+          }
+        ]
+      }
+    ],
+    "py": "tksg zxdr sjmy nzsk taikongshiguang zhongxingdiren shijianmanyou nizhuanshikong"
+  },
+  "npc_dota_dark_carnival_frog_mystic": {
+    "key": "npc_dota_dark_carnival_frog_mystic",
+    "name": "蛙灵术士",
+    "hp": 5275,
+    "dmgMin": 350,
+    "dmgMax": 425,
+    "armor": 0,
+    "magicResist": 25,
+    "ms": 200,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "机制怪物",
+    "abilities": [
+      {
+        "key": "dark_carnival_frog_mystic_bubble_lob",
+        "name": "巨泡抛射",
+        "desc": "向远处高抛巨型水泡，延迟落地造成高额范围伤害与眩晕。",
+        "damageType": "魔法伤害",
+        "cd": "5.0秒",
+        "params": [
+          {
+            "label": "爆炸半径",
+            "value": "275"
+          },
+          {
+            "label": "滞空预警",
+            "value": "1.5秒"
+          },
+          {
+            "label": "伤害倍率",
+            "value": "300%攻击力"
+          },
+          {
+            "label": "眩晕时间",
+            "value": "1.2秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_frog_mystic_bloodlust",
+        "name": "狂蛙嗜血",
+        "desc": "为周围友军施加嗜血增益与护盾，大幅提升攻速与移速。",
+        "damageType": "无直接伤害",
+        "cd": "7.0秒",
+        "params": [
+          {
+            "label": "作用半径",
+            "value": "550"
+          },
+          {
+            "label": "护盾",
+            "value": "25%攻击力"
+          },
+          {
+            "label": "攻速加成",
+            "value": "120"
+          },
+          {
+            "label": "移速加成",
+            "value": "35%"
+          },
+          {
+            "label": "持续时间",
+            "value": "8.0秒"
+          }
+        ]
+      }
+    ],
+    "py": "wlss jzgw jpps kwsx walingshushi jizhiguaiwu jupaopaoshe kuangwashixue"
+  },
+  "npc_dota_dark_carnival_frog_shaman": {
+    "key": "npc_dota_dark_carnival_frog_shaman",
+    "name": "变形蝌蚪",
+    "hp": 1350,
+    "dmgMin": 425,
+    "dmgMax": 475,
+    "armor": 0,
+    "magicResist": 0,
+    "ms": 220,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "机制怪物",
+    "abilities": [
+      {
+        "key": "dark_carnival_frog_shaman_swing",
+        "name": "沼泽重挥",
+        "desc": "近身挥击并击退目标，降低其移速与攻速。",
+        "damageType": "物理伤害",
+        "cd": "4.0秒",
+        "params": [
+          {
+            "label": "挥击半径",
+            "value": "115"
+          },
+          {
+            "label": "击退距离",
+            "value": "200"
+          },
+          {
+            "label": "移动减速",
+            "value": "-40%"
+          },
+          {
+            "label": "攻速降低",
+            "value": "-40%"
+          },
+          {
+            "label": "减速时长",
+            "value": "2.0秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_frog_shaman_fish_hex",
+        "name": "变鱼妖术",
+        "desc": "发射直线妖术飞弹，命中后将英雄变为无害的鱼并大幅减速。",
+        "damageType": "魔法伤害",
+        "damageScope": "技能配置",
+        "cd": "15秒",
+        "params": [
+          {
+            "label": "射程",
+            "value": "1000"
+          },
+          {
+            "label": "变鱼时长",
+            "value": "2.0秒"
+          },
+          {
+            "label": "变鱼移速",
+            "value": "100"
+          }
+        ]
+      }
+    ],
+    "py": "bxkd jzgw zzzh byys bianxingkedou jizhiguaiwu zhaozezhonghui bianyuyaoshu"
+  },
+  "npc_dota_dark_carnival_gaoler": {
+    "key": "npc_dota_dark_carnival_gaoler",
+    "name": "狱卒",
+    "hp": 13250,
+    "dmgMin": 2625,
+    "dmgMax": 2875,
+    "armor": 12,
+    "magicResist": 0,
+    "ms": 225,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": true,
+    "role": "重型敌人",
+    "abilities": [
+      {
+        "key": "dark_carnival_gaoler_melee_smash",
+        "name": "狱卒重击",
+        "desc": "抡动武器重砸身边的敌人，造成伤害并短暂眩晕。",
+        "damageType": "物理伤害",
+        "cd": "2.4秒",
+        "params": [
+          {
+            "label": "伤害",
+            "value": "100%攻击力"
+          },
+          {
+            "label": "作用半径",
+            "value": "250"
+          },
+          {
+            "label": "眩晕时间",
+            "value": "0.5秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_gaoler_shock",
+        "name": "狱卒震击",
+        "desc": "以自身为中心向外逐圈释放电击，每一圈的范围都比上一圈更大，命中造成伤害。",
+        "damageType": "魔法伤害",
+        "cd": "20秒",
+        "params": [
+          {
+            "label": "单圈伤害",
+            "value": "75%攻击力"
+          },
+          {
+            "label": "持续施法",
+            "value": "5.0秒"
+          },
+          {
+            "label": "起始半径",
+            "value": "300"
+          },
+          {
+            "label": "每圈扩大",
+            "value": "80"
+          },
+          {
+            "label": "圈间隔",
+            "value": "0.7秒"
+          }
+        ]
+      }
+    ],
+    "py": "yz zxdr yzzj yuzu zhongxingdiren yuzuzhongji yuzuzhenji"
+  },
+  "npc_dota_dark_carnival_monkey_king": {
+    "key": "npc_dota_dark_carnival_monkey_king",
+    "name": "小丑猴",
+    "hp": 2200,
+    "dmgMin": 125,
+    "dmgMax": 140,
+    "armor": 0,
+    "magicResist": 25,
+    "ms": 250,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "机制怪物",
+    "abilities": [
+      {
+        "key": "dark_carnival_monkey_king_boundless_strike",
+        "name": "凌空棒击",
+        "desc": "腾跃扑向目标位置并重击地面，造成范围眩晕。",
+        "damageType": "物理伤害",
+        "damageScope": "固定伤害为 0",
+        "cd": "9.0秒",
+        "params": [
+          {
+            "label": "砸击固定伤害",
+            "value": "0"
+          },
+          {
+            "label": "砸击半径",
+            "value": "175"
+          },
+          {
+            "label": "眩晕时间",
+            "value": "0.75秒"
+          },
+          {
+            "label": "腾跃时长",
+            "value": "1.0秒"
+          }
+        ]
+      },
+      {
+        "key": "monkey_king_tree_dance",
+        "name": "丛林之舞",
+        "desc": "跃上附近树木隐蔽伺机突袭；树木被砍倒时会坠落并眩晕。",
+        "damageType": "无直接伤害",
+        "cd": "1.0秒",
+        "params": [
+          {
+            "label": "跃树距离",
+            "value": "1000"
+          },
+          {
+            "label": "坠树眩晕",
+            "value": "3.0秒"
+          }
+        ]
+      },
+      {
+        "key": "monkey_king_primal_spring",
+        "name": "乾坤之跃",
+        "desc": "从树顶蓄力跃下，对落点范围内的英雄造成伤害并减速。",
+        "damageType": "魔法伤害",
+        "cd": "12.0秒",
+        "params": [
+          {
+            "label": "落地伤害",
+            "value": "321"
+          },
+          {
+            "label": "落点半径",
+            "value": "415"
+          },
+          {
+            "label": "移动减速",
+            "value": "40%"
+          },
+          {
+            "label": "减速时长",
+            "value": "4.0秒"
+          }
+        ]
+      }
+    ],
+    "py": "xch jzgw lkbj clzw qkzy xiaochouhou jizhiguaiwu lingkongbangji conglinzhiwu qiankunzhiyue"
+  },
+  "npc_dota_dark_carnival_naga_siren": {
+    "key": "npc_dota_dark_carnival_naga_siren",
+    "name": "海妖",
+    "hp": 2175,
+    "dmgMin": 350,
+    "dmgMax": 355,
+    "armor": 0,
+    "magicResist": 0,
+    "ms": 175,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "机制怪物",
+    "abilities": [
+      {
+        "key": "dark_carnival_naga_siren_ensnare",
+        "name": "诱捕",
+        "desc": "抛出渔网缠绕范围内的英雄，使其无法移动并造成伤害。",
+        "damageType": "物理伤害",
+        "cd": "10秒",
+        "params": [
+          {
+            "label": "伤害",
+            "value": "200%攻击力"
+          },
+          {
+            "label": "缠绕时间",
+            "value": "1.5秒"
+          },
+          {
+            "label": "作用半径",
+            "value": "250"
+          }
+        ]
+      }
+    ],
+    "py": "hy jzgw yb haiyao jizhiguaiwu youbu"
+  },
+  "npc_dota_dark_carnival_nyx_assassin": {
+    "key": "npc_dota_dark_carnival_nyx_assassin",
+    "name": "穿刺圣甲虫",
+    "hp": 1350,
+    "dmgMin": 85,
+    "dmgMax": 100,
+    "armor": 0,
+    "magicResist": 0,
+    "ms": 260,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "机制怪物",
+    "abilities": [
+      {
+        "key": "dark_carnival_nyx_assassin_impale",
+        "name": "地刺穿刺",
+        "desc": "向目标方向释放直线地刺，挑飞眩晕并造成高额倍率伤害。",
+        "damageType": "魔法伤害",
+        "cd": "10秒",
+        "params": [
+          {
+            "label": "地刺宽度",
+            "value": "155"
+          },
+          {
+            "label": "伤害倍率",
+            "value": "356%攻击力"
+          },
+          {
+            "label": "眩晕时间",
+            "value": "1.0秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_nyx_assassin_summon_zealots",
+        "name": "孵化虫丘",
+        "desc": "召唤可被攻击摧毁的虫丘，倒计时结束后孵化狂热虫。",
+        "damageType": "无直接伤害",
+        "cd": "6秒",
+        "params": [
+          {
+            "label": "孵化时间",
+            "value": "5秒"
+          },
+          {
+            "label": "摧毁所需攻击",
+            "value": "2次"
+          },
+          {
+            "label": "同时上限",
+            "value": "3只"
+          }
+        ]
+      }
+    ],
+    "py": "ccsjc jzgw dccc fhcq chuancishengjiachong jizhiguaiwu dicichuanci fuhuachongqiu"
+  },
+  "npc_dota_dark_carnival_smashy": {
+    "key": "npc_dota_dark_carnival_smashy",
+    "name": "斯小拉",
+    "hp": 52500,
+    "dmgMin": 1380,
+    "dmgMax": 1560,
+    "armor": 12,
+    "magicResist": 0,
+    "ms": 300,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": true,
+    "role": "重型敌人",
+    "abilities": [
+      {
+        "key": "dark_carnival_smashy_crush",
+        "name": "鱼人碎击",
+        "desc": "超大范围鱼人碎击，眩晕并强减速范围内所有英雄。",
+        "damageType": "物理伤害",
+        "cd": "5秒",
+        "params": [
+          {
+            "label": "碎击半径",
+            "value": "700"
+          },
+          {
+            "label": "伤害倍率",
+            "value": "200%攻击力"
+          },
+          {
+            "label": "眩晕时间",
+            "value": "1.0秒"
+          },
+          {
+            "label": "命中后减速",
+            "value": "-50%"
+          },
+          {
+            "label": "减速持续",
+            "value": "5秒"
+          },
+          {
+            "label": "水洼半径",
+            "value": "600"
+          },
+          {
+            "label": "水洼持续",
+            "value": "10秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_smashy_corrosive_haze",
+        "name": "侵蚀雾霭",
+        "desc": "大幅削弱目标护甲。",
+        "damageType": "无直接伤害",
+        "cd": "15秒",
+        "params": [
+          {
+            "label": "护甲降低",
+            "value": "-20"
+          },
+          {
+            "label": "持续时间",
+            "value": "10秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_smashy_passive",
+        "name": "兄弟之怒",
+        "desc": "搭档斯小达阵亡后移速提升50%进入狂暴追击。",
+        "damageType": "无直接伤害",
+        "params": [
+          {
+            "label": "狂暴移速加成",
+            "value": "50%"
+          }
+        ]
+      }
+    ],
+    "py": "sxl zxdr yrsj qswa xdzn sixiaola zhongxingdiren yurensuiji qinshiwuai xiongdizhinu"
+  },
+  "npc_dota_dark_carnival_splitting_horror_large": {
+    "key": "npc_dota_dark_carnival_splitting_horror_large",
+    "name": "臃肿的恐怖",
+    "hp": 1500,
+    "dmgMin": 65,
+    "dmgMax": 70,
+    "armor": 0,
+    "magicResist": 0,
+    "ms": 250,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "机制怪物",
+    "abilities": [
+      {
+        "key": "dark_carnival_splitting_horror_split_large",
+        "name": "高阶分裂",
+        "desc": "阵亡后分裂为多只膨胀的宇宙恐怖继续战斗。",
+        "damageType": "无直接伤害",
+        "params": [
+          {
+            "label": "分裂数量",
+            "value": "3只"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_splitting_horror_eldritch_grasp",
+        "name": "邪异之握",
+        "desc": "触手缠住英雄后持续造成伤害并减速，拉近时另有一次伤害；拉开距离可以挣脱。",
+        "damageType": "魔法伤害",
+        "cd": "12秒",
+        "icon": "bsk:dark_carnival_splitting_horror_eldritch_grasp",
+        "params": [
+          {
+            "label": "持续时间",
+            "value": "3.0秒"
+          },
+          {
+            "label": "持续伤害",
+            "value": "52%攻击力/秒"
+          },
+          {
+            "label": "伤害间隔",
+            "value": "0.5秒"
+          },
+          {
+            "label": "拉扯爆发",
+            "value": "286%攻击力"
+          },
+          {
+            "label": "挣脱距离",
+            "value": "425"
+          },
+          {
+            "label": "减速下限",
+            "value": "10%"
+          },
+          {
+            "label": "减速上限",
+            "value": "40%"
+          }
+        ]
+      }
+    ],
+    "py": "yzdkb jzgw gjfl xyzw yongzhongdekongbu jizhiguaiwu gaojiefenlie xieyizhiwo"
+  },
+  "npc_dota_dark_carnival_splitting_horror_medium": {
+    "key": "npc_dota_dark_carnival_splitting_horror_medium",
+    "name": "膨胀的恐怖",
+    "hp": 300,
+    "dmgMin": 35,
+    "dmgMax": 40,
+    "armor": 0,
+    "magicResist": 0,
+    "ms": 200,
+    "isHero": false,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "分裂次体",
+    "abilities": [
+      {
+        "key": "dark_carnival_splitting_horror_split_medium",
+        "name": "次级分裂",
+        "desc": "阵亡后继续分裂为多只基础宇宙恐怖。",
+        "damageType": "无直接伤害",
+        "params": [
+          {
+            "label": "分裂数量",
+            "value": "4只"
+          }
+        ]
+      }
+    ],
+    "py": "pzdkb flct cjfl pengzhangdekongbu fenlieciti cijifenlie"
+  },
+  "npc_dota_dark_carnival_stun_frog": {
+    "key": "npc_dota_dark_carnival_stun_frog",
+    "name": "长鞭",
+    "hp": 625,
+    "dmgMin": 65,
+    "dmgMax": 70,
+    "armor": 0,
+    "magicResist": 0,
+    "ms": 260,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "机制怪物",
+    "abilities": [
+      {
+        "key": "dark_carnival_frogmen_tendrils_of_the_deep",
+        "name": "深渊触须波",
+        "desc": "向前方释放多道扩散触须波，造成高倍率伤害并眩晕。",
+        "damageType": "魔法伤害",
+        "cd": "12秒",
+        "params": [
+          {
+            "label": "射程",
+            "value": "600"
+          },
+          {
+            "label": "伤害倍率",
+            "value": "333%攻击力"
+          },
+          {
+            "label": "眩晕时间",
+            "value": "0.5秒"
+          }
+        ]
+      }
+    ],
+    "py": "zb jzgw sycxb zhangbian jizhiguaiwu shenyuanchuxubo"
+  },
+  "npc_dota_dark_carnival_submerge_frog": {
+    "key": "npc_dota_dark_carnival_submerge_frog",
+    "name": "泥潜蛙",
+    "hp": 2000,
+    "dmgMin": 110,
+    "dmgMax": 130,
+    "armor": 0,
+    "magicResist": 0,
+    "ms": 230,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": true,
+    "role": "重型敌人",
+    "abilities": [
+      {
+        "key": "frog_submerge",
+        "name": "潜入水中",
+        "desc": "潜入地下获得移速加成并留下水洼轨迹，隐蔽接近英雄。",
+        "damageType": "无直接伤害",
+        "cd": "1秒",
+        "params": [
+          {
+            "label": "潜行移速加成",
+            "value": "25%"
+          },
+          {
+            "label": "水洼半径",
+            "value": "220"
+          }
+        ]
+      },
+      {
+        "key": "frog_emerge",
+        "name": "现身",
+        "desc": "从水下高高跃起砸地，造成高额范围伤害与眩晕。",
+        "damageType": "魔法伤害",
+        "cd": "2秒",
+        "params": [
+          {
+            "label": "现身半径",
+            "value": "300"
+          },
+          {
+            "label": "伤害倍率",
+            "value": "322%攻击力"
+          },
+          {
+            "label": "眩晕时间",
+            "value": "0.5秒"
+          },
+          {
+            "label": "再次潜行间隔",
+            "value": "12.0秒"
+          }
+        ]
+      }
+    ],
+    "py": "nqw zxdr qrsz xs niqianwa zhongxingdiren qianrushuizhong xianshen"
+  },
+  "npc_dota_dark_carnival_tendril_of_beyond": {
+    "key": "npc_dota_dark_carnival_tendril_of_beyond",
+    "name": "彼岸触须",
+    "hp": 1100,
+    "dmgMin": 350,
+    "dmgMax": 400,
+    "armor": 0,
+    "magicResist": 0,
+    "ms": 0,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "机制怪物",
+    "abilities": [
+      {
+        "key": "dark_carnival_tendril_of_beyond_strike",
+        "name": "触须拍击",
+        "desc": "对射程内英雄挥舞触须重拍，造成范围伤害与眩晕。",
+        "damageType": "物理伤害",
+        "cd": "3秒",
+        "params": [
+          {
+            "label": "攻击射程",
+            "value": "700"
+          },
+          {
+            "label": "拍击半径",
+            "value": "150"
+          },
+          {
+            "label": "眩晕时间",
+            "value": "0.6秒"
+          }
+        ]
+      }
+    ],
+    "py": "bacx jzgw cxpj bianchuxu jizhiguaiwu chuxupaiji"
+  },
+  "npc_dota_dark_carnival_undead_ogre_seal": {
+    "key": "npc_dota_dark_carnival_undead_ogre_seal",
+    "name": "腐烂怪",
+    "hp": 5250,
+    "dmgMin": 525,
+    "dmgMax": 550,
+    "armor": 6,
+    "magicResist": 0,
+    "ms": 285,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": true,
+    "role": "重型敌人",
+    "abilities": [
+      {
+        "key": "dark_carnival_undead_ogre_seal_flop",
+        "name": "腹部扑打",
+        "desc": "连续向前扑跳砸地，每次落地造成大范围伤害与眩晕。",
+        "damageType": "物理伤害",
+        "cd": "10秒",
+        "params": [
+          {
+            "label": "砸击半径",
+            "value": "360"
+          },
+          {
+            "label": "单跳伤害",
+            "value": "117%攻击力"
+          },
+          {
+            "label": "眩晕时间",
+            "value": "1.0秒"
+          },
+          {
+            "label": "跳跃距离",
+            "value": "400"
+          }
+        ]
+      }
+    ],
+    "py": "flg zxdr fbpd fulanguai zhongxingdiren fubupuda"
+  },
+  "npc_dota_dark_carnival_undead_tusk": {
+    "key": "npc_dota_dark_carnival_undead_tusk",
+    "name": "翻滚幽魂",
+    "hp": 7871,
+    "dmgMin": 400,
+    "dmgMax": 425,
+    "armor": 6,
+    "magicResist": 0,
+    "ms": 275,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": true,
+    "role": "重型敌人",
+    "abilities": [
+      {
+        "key": "dark_carnival_undead_tusk_bone_ball",
+        "name": "骨球",
+        "desc": "蓄力卷起周围同伴化作滚球冲向英雄，滚动过程不断变大并眩晕撞击目标。",
+        "damageType": "魔法伤害",
+        "cd": "21秒",
+        "params": [
+          {
+            "label": "蓄力时间",
+            "value": "1.5秒"
+          },
+          {
+            "label": "滚动时长",
+            "value": "4.0秒"
+          },
+          {
+            "label": "撞击伤害",
+            "value": "150%攻击力"
+          },
+          {
+            "label": "眩晕时间",
+            "value": "0.5秒"
+          },
+          {
+            "label": "初始半径",
+            "value": "220"
+          },
+          {
+            "label": "滚动速度",
+            "value": "350"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_undead_tusk_walrus_kick",
+        "name": "海象飞踢",
+        "desc": "强力飞踢造成4倍攻击力伤害，将目标击飞并减速。",
+        "damageType": "魔法伤害",
+        "cd": "10秒",
+        "params": [
+          {
+            "label": "伤害倍率",
+            "value": "400%攻击力"
+          },
+          {
+            "label": "击飞距离",
+            "value": "600"
+          },
+          {
+            "label": "落地减速",
+            "value": "40%"
+          },
+          {
+            "label": "减速时长",
+            "value": "2秒"
+          }
+        ]
+      }
+    ],
+    "py": "fgyh zxdr gq hxft fangunyouhun zhongxingdiren guqiu haixiangfeiti"
+  },
+  "npc_dota_dark_carnival_undying_clown": {
+    "key": "npc_dota_dark_carnival_undying_clown",
+    "name": "腐烂小丑",
+    "hp": 18000,
+    "dmgMin": 475,
+    "dmgMax": 500,
+    "armor": 4,
+    "magicResist": 0,
+    "ms": 200,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": true,
+    "role": "重型敌人",
+    "abilities": [
+      {
+        "key": "dark_carnival_undying_clown_decay",
+        "name": "腐朽",
+        "desc": "延迟引爆目标区域，造成相当于自身攻击力的伤害（对小兵和召唤物翻倍），窃取力量并造成短暂的 100% 强减速，自身随窃取的力量膨胀。",
+        "damageType": "魔法伤害",
+        "cd": "4.0秒",
+        "params": [
+          {
+            "label": "伤害",
+            "value": "100%攻击力"
+          },
+          {
+            "label": "对小兵伤害倍率",
+            "value": "2.0倍"
+          },
+          {
+            "label": "移动减速",
+            "value": "100%"
+          },
+          {
+            "label": "减速时长",
+            "value": "1.0秒"
+          },
+          {
+            "label": "生效延迟",
+            "value": "1.2秒"
+          },
+          {
+            "label": "作用半径",
+            "value": "345"
+          },
+          {
+            "label": "窃取力量",
+            "value": "15"
+          },
+          {
+            "label": "窃取持续",
+            "value": "20.0秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_undying_clown_tombstone",
+        "name": "召唤墓碑",
+        "desc": "立起高耐久墓碑，周期性在周围每名英雄身旁刷出大批食尸僵尸。",
+        "damageType": "无直接伤害",
+        "cd": "20.0秒",
+        "params": [
+          {
+            "label": "墓碑持续",
+            "value": "15.0秒"
+          },
+          {
+            "label": "摧毁所需攻击",
+            "value": "12次"
+          },
+          {
+            "label": "刷怪半径",
+            "value": "1100"
+          },
+          {
+            "label": "刷僵间隔",
+            "value": "4.0秒"
+          },
+          {
+            "label": "每目标刷怪",
+            "value": "3只"
+          },
+          {
+            "label": "僵尸伤害",
+            "value": "16%攻击力"
+          },
+          {
+            "label": "僵尸存活",
+            "value": "25.0秒"
+          },
+          {
+            "label": "僵尸生命",
+            "value": "3点"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_undying_clown_zombie_bite",
+        "name": "僵尸撕咬",
+        "desc": "撕咬前方目标造成高额伤害并全额吸血，使目标输出降低且被减速。",
+        "damageType": "魔法伤害",
+        "cd": "12秒",
+        "params": [
+          {
+            "label": "伤害倍率",
+            "value": "250%攻击力"
+          },
+          {
+            "label": "吸血比例",
+            "value": "100%"
+          },
+          {
+            "label": "降低目标伤害",
+            "value": "40%"
+          },
+          {
+            "label": "减益时长",
+            "value": "3秒"
+          },
+          {
+            "label": "目标减速",
+            "value": "25%"
+          }
+        ]
+      }
+    ],
+    "py": "flxc zxdr fx zhmb jssy fulanxiaochou zhongxingdiren fuxiu zhaohuanmubei jiangshisiyao"
+  },
+  "npc_dota_dark_carnival_whoopie_clown": {
+    "key": "npc_dota_dark_carnival_whoopie_clown",
+    "name": "气袋小丑",
+    "hp": 1013,
+    "dmgMin": 550,
+    "dmgMax": 575,
+    "armor": 0,
+    "magicResist": 25,
+    "ms": 200,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "机制怪物",
+    "abilities": [
+      {
+        "key": "dark_carnival_whoopie_blast",
+        "name": "气袋爆冲",
+        "desc": "向前发射气浪造成伤害，随后向后弹开。落点的云雾会使英雄减速。",
+        "damageType": "魔法伤害",
+        "cd": "2.5秒",
+        "params": [
+          {
+            "label": "伤害倍率",
+            "value": "85%攻击力"
+          },
+          {
+            "label": "射程",
+            "value": "1200"
+          },
+          {
+            "label": "毒云半径",
+            "value": "440"
+          },
+          {
+            "label": "毒云减速",
+            "value": "-30.0%"
+          },
+          {
+            "label": "毒云持续",
+            "value": "3.0秒"
+          }
+        ]
+      }
+    ],
+    "py": "qdxc jzgw qdbc qidaixiaochou jizhiguaiwu qidaibaochong"
+  },
+  "npc_dota_exploding_swarm_beetle": {
+    "key": "npc_dota_exploding_swarm_beetle",
+    "name": "爆炸甲虫",
+    "hp": 4,
+    "dmgMin": 350,
+    "dmgMax": 350,
+    "armor": 0,
+    "magicResist": 100,
+    "ms": 250,
+    "isHero": false,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "机制怪物",
+    "abilities": [
+      {
+        "key": "dark_carnival_swarm_beetle_explosion",
+        "name": "甲虫爆炸",
+        "desc": "甲虫只有 1 点生命，爆炸前有短暂延迟，会对周围造成伤害。先把它点掉，再离开爆炸范围。",
+        "damageType": "伤害类型未注明",
+        "cd": "30秒",
+        "params": [
+          {
+            "label": "爆炸伤害",
+            "value": "100%攻击力"
+          },
+          {
+            "label": "爆炸半径",
+            "value": "300"
+          },
+          {
+            "label": "爆炸延迟",
+            "value": "1.5秒"
+          },
+          {
+            "label": "甲虫生命",
+            "value": "1点"
+          }
+        ]
+      }
+    ],
+    "py": "bzjc jzgw jcbz baozhajiachong jizhiguaiwu jiachongbaozha"
+  },
+  "npc_dota_frog_melee_creep": {
+    "key": "npc_dota_frog_melee_creep",
+    "name": "重装步兵",
+    "hp": 55,
+    "dmgMin": 25,
+    "dmgMax": 25,
+    "armor": 0,
+    "magicResist": 0,
+    "ms": 200,
+    "isHero": false,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "基础杂兵",
+    "abilities": [],
+    "py": "zzbb jczb zhongzhuangbubing jichuzabing"
+  },
+  "npc_dota_frog_melee_creep_medium": {
+    "key": "npc_dota_frog_melee_creep_medium",
+    "name": "长须蛙",
+    "hp": 250,
+    "dmgMin": 75,
+    "dmgMax": 80,
+    "armor": 0,
+    "magicResist": 0,
+    "ms": 175,
+    "isHero": false,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "中型近战",
+    "abilities": [],
+    "py": "zxw zxjz zhangxuwa zhongxingjinzhan"
+  },
+  "npc_dota_giant_melee_clown": {
+    "key": "npc_dota_giant_melee_clown",
+    "name": "滑稽小丑",
+    "hp": 1400,
+    "dmgMin": 375,
+    "dmgMax": 425,
+    "armor": 0,
+    "magicResist": 0,
+    "ms": 220,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "机制怪物",
+    "abilities": [
+      {
+        "key": "giant_clown_melee_smash",
+        "name": "重锤砸击",
+        "desc": "短暂前摇后向前方范围重砸，造成范围伤害与眩晕。",
+        "damageType": "物理伤害",
+        "cd": "3秒",
+        "params": [
+          {
+            "label": "砸击半径",
+            "value": "225"
+          },
+          {
+            "label": "眩晕时间",
+            "value": "0.6秒"
+          }
+        ]
+      }
+    ],
+    "py": "hjxc jzgw zczj huajixiaochou jizhiguaiwu zhongchuizaji"
+  },
+  "npc_dota_giga_melee_clown": {
+    "key": "npc_dota_giga_melee_clown",
+    "name": "爆笑小丑",
+    "hp": 33000,
+    "dmgMin": 3350,
+    "dmgMax": 3800,
+    "armor": 12,
+    "magicResist": 0,
+    "ms": 300,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": true,
+    "role": "重型敌人",
+    "abilities": [
+      {
+        "key": "giga_clown_melee_smash",
+        "name": "巨锤重击",
+        "desc": "蓄力重锤砸击前方范围并长时间眩晕。",
+        "damageType": "物理伤害",
+        "cd": "2.4秒",
+        "params": [
+          {
+            "label": "砸击半径",
+            "value": "250"
+          },
+          {
+            "label": "眩晕时间",
+            "value": "1.2秒"
+          }
+        ]
+      },
+      {
+        "key": "giga_clown_jump_smash",
+        "name": "飞身压顶",
+        "desc": "跃起砸向目标区域，造成高额倍率范围伤害与眩晕。",
+        "damageType": "物理伤害",
+        "cd": "3.75秒",
+        "params": [
+          {
+            "label": "砸击半径",
+            "value": "375"
+          },
+          {
+            "label": "伤害倍率",
+            "value": "175%攻击力"
+          },
+          {
+            "label": "眩晕时间",
+            "value": "1.25秒"
+          }
+        ]
+      }
+    ],
+    "py": "bxxc zxdr jczj fsyd baoxiaoxiaochou zhongxingdiren juchuizhongji feishenyading"
+  },
+  "npc_dota_giga_melee_frog": {
+    "key": "npc_dota_giga_melee_frog",
+    "name": "巨型牛蛙",
+    "hp": 26500,
+    "dmgMin": 2750,
+    "dmgMax": 3000,
+    "armor": 12,
+    "magicResist": 0,
+    "ms": 300,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": true,
+    "role": "重型敌人",
+    "abilities": [
+      {
+        "key": "giga_frog_melee_smash",
+        "name": "重爪拍击",
+        "desc": "近身蓄力重拍造成范围伤害与眩晕。",
+        "damageType": "物理伤害",
+        "cd": "2.4秒",
+        "params": [
+          {
+            "label": "拍击半径",
+            "value": "230"
+          },
+          {
+            "label": "眩晕时间",
+            "value": "0.9秒"
+          }
+        ]
+      },
+      {
+        "key": "giga_frog_rock_throw",
+        "name": "投掷巨石",
+        "desc": "向远处抛射巨石，落地造成范围伤害与较长眩晕。",
+        "damageType": "物理伤害",
+        "cd": "8秒",
+        "params": [
+          {
+            "label": "落点半径",
+            "value": "225"
+          },
+          {
+            "label": "最短投距",
+            "value": "550"
+          },
+          {
+            "label": "眩晕时间",
+            "value": "1.4秒"
+          },
+          {
+            "label": "伤害倍率",
+            "value": "100%攻击力"
+          }
+        ]
+      }
+    ],
+    "py": "jxnw zxdr zzpj tzjs juxingniuwa zhongxingdiren zhongzhaopaiji touzhijushi"
+  },
+  "npc_dota_jester_archer": {
+    "key": "npc_dota_jester_archer",
+    "name": "弓击人",
+    "hp": 5000,
+    "dmgMin": 180,
+    "dmgMax": 220,
+    "armor": 0,
+    "magicResist": 0,
+    "ms": 300,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "机制怪物",
+    "abilities": [
+      {
+        "key": "jester_summon_jack_in_the_box",
+        "name": "召唤玩偶盒",
+        "desc": "投掷焦油减速区域并召唤骷髅弓手持续射击。",
+        "damageType": "物理伤害",
+        "damageScope": "弓手射击",
+        "cd": "10秒",
+        "params": [
+          {
+            "label": "焦油半径",
+            "value": "330"
+          },
+          {
+            "label": "移动减速",
+            "value": "-25%"
+          },
+          {
+            "label": "召唤伤害",
+            "value": "56%攻击力"
+          },
+          {
+            "label": "盒子受击次数",
+            "value": "1次"
+          },
+          {
+            "label": "减速持续",
+            "value": "1.5秒"
+          },
+          {
+            "label": "弓手攻击间隔",
+            "value": "1.5秒"
+          }
+        ]
+      },
+      {
+        "key": "jester_arrow_barrage",
+        "name": "箭雨齐射",
+        "desc": "连续射出多波宽幅穿透箭矢。",
+        "damageType": "物理伤害",
+        "cd": "4秒",
+        "params": [
+          {
+            "label": "齐射波数",
+            "value": "3波"
+          },
+          {
+            "label": "射程",
+            "value": "1400"
+          },
+          {
+            "label": "单波伤害",
+            "value": "128%攻击力"
+          }
+        ]
+      }
+    ],
+    "py": "gjr jzgw zhwoh jyqs gongjiren jizhiguaiwu zhaohuanwanouhe jianyuqishe"
+  },
+  "npc_dota_lich_automaton": {
+    "key": "npc_dota_lich_automaton",
+    "name": "艾斯瑞安构造体",
+    "hp": 35000,
+    "dmgMin": 275,
+    "dmgMax": 325,
+    "armor": 11,
+    "magicResist": 30,
+    "ms": 0,
+    "isHero": true,
+    "isBoss": true,
+    "ccImmune": true,
+    "role": "首领",
+    "abilities": [
+      {
+        "key": "dark_carnival_lich_automaton_dead_mans_drift",
+        "name": "亡者漂移",
+        "desc": "无视常规移速限制，以800高速滑行至竞技场新位置。",
+        "damageType": "无直接伤害",
+        "cd": "12秒",
+        "icon": "bsk:dark_carnival_lich_automaton_dead_mans_drift",
+        "params": [
+          {
+            "label": "漂移速度",
+            "value": "800"
+          },
+          {
+            "label": "最大位移",
+            "value": "2500"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_lich_automaton_chain_frost_linear",
+        "name": "线性连环霜冻",
+        "desc": "连续释放高速冰霜弹在英雄与寒冰尖碑之间弹射，造成高额伤害与移速/攻速双重减速。",
+        "damageType": "魔法伤害",
+        "cd": "18.0秒",
+        "icon": "bsk:dark_carnival_lich_automaton_chain_frost_linear",
+        "params": [
+          {
+            "label": "单次弹射伤害",
+            "value": "950 / 1100 / 1250 / 1400 / 1550",
+            "scales": true
+          },
+          {
+            "label": "释放间隔",
+            "value": "1.25 / 1.2 / 1.15 / 1.1 / 1.0 / 1.0秒",
+            "scales": true
+          },
+          {
+            "label": "移动减速",
+            "value": "-35%"
+          },
+          {
+            "label": "攻速降低",
+            "value": "-65"
+          },
+          {
+            "label": "减速持续",
+            "value": "2.0秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_lich_automaton_lich_ice_spire",
+        "name": "寒冰尖碑",
+        "desc": "召唤缓慢追踪英雄的寒冰尖碑，提供减速光环并充当连环霜冻的弹射节点。尖碑可以被攻击拆除：英雄攻击 4 次，召唤物攻击 8 次。",
+        "damageType": "无直接伤害",
+        "cd": "12秒",
+        "icon": "bsk:dark_carnival_lich_automaton_lich_ice_spire",
+        "params": [
+          {
+            "label": "场上上限",
+            "value": "4座"
+          },
+          {
+            "label": "英雄攻击拆除",
+            "value": "4次"
+          },
+          {
+            "label": "召唤物攻击拆除",
+            "value": "8次"
+          },
+          {
+            "label": "光环减速",
+            "value": "-10%"
+          },
+          {
+            "label": "减速光环半径",
+            "value": "550"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_lich_automaton_lich_frost_shield",
+        "name": "冰霜魔盾",
+        "desc": "在身周套上持续冰霜脉冲护盾，每秒对周围造成寒冷伤害并减速。",
+        "damageType": "魔法伤害",
+        "cd": "30 / 25 / 20 / 15 / 12秒",
+        "cdScales": true,
+        "icon": "bsk:dark_carnival_lich_automaton_lich_frost_shield",
+        "params": [
+          {
+            "label": "单次脉冲伤害",
+            "value": "175 / 200 / 225 / 250 / 275",
+            "scales": true
+          },
+          {
+            "label": "脉冲间隔",
+            "value": "1.0秒"
+          },
+          {
+            "label": "脉冲半径",
+            "value": "400"
+          },
+          {
+            "label": "脉冲减速",
+            "value": "10%"
+          },
+          {
+            "label": "减速持续",
+            "value": "0.5秒"
+          },
+          {
+            "label": "持续时间",
+            "value": "4 / 5 / 6 / 7 / 8秒",
+            "scales": true
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_lich_automaton_impending_gaze",
+        "name": "阴邪凝视",
+        "desc": "预警4秒后强制牵引目标，并持续吸取目标的魔法。",
+        "damageType": "无直接伤害",
+        "cd": "24秒",
+        "icon": "bsk:dark_carnival_lich_automaton_impending_gaze",
+        "params": [
+          {
+            "label": "预警延迟",
+            "value": "4.0秒"
+          },
+          {
+            "label": "牵引时长",
+            "value": "2.0秒"
+          },
+          {
+            "label": "牵引速度",
+            "value": "400"
+          },
+          {
+            "label": "每次吸取魔法",
+            "value": "5%"
+          },
+          {
+            "label": "吸取间隔",
+            "value": "0.1秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_lich_automaton_icicle",
+        "name": "极寒冰锥",
+        "desc": "高频发射高速直线冰锥，命中造成高额伤害与1秒100%极寒减速。",
+        "damageType": "魔法伤害",
+        "cd": "2.0秒",
+        "icon": "bsk:dark_carnival_lich_automaton_icicle",
+        "params": [
+          {
+            "label": "冰锥伤害",
+            "value": "850 / 975 / 1100 / 1225 / 1350",
+            "scales": true
+          },
+          {
+            "label": "飞行速度",
+            "value": "1200"
+          },
+          {
+            "label": "移动减速",
+            "value": "-100%"
+          },
+          {
+            "label": "冰缓时长",
+            "value": "1.0秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_lich_automaton_hypothermia",
+        "name": "失温寒潮",
+        "desc": "全屏爆发极寒冲击波，将周围英雄冰封1.5秒并击退800码，附带长达10秒的80%重度减速。",
+        "damageType": "纯粹伤害",
+        "damageScope": "技能配置",
+        "icon": "bsk:dark_carnival_lich_automaton_hypothermia",
+        "params": [
+          {
+            "label": "冰封时长",
+            "value": "1.5秒"
+          },
+          {
+            "label": "击退距离",
+            "value": "800"
+          },
+          {
+            "label": "移动减速",
+            "value": "-80%"
+          },
+          {
+            "label": "攻速降低",
+            "value": "-200"
+          },
+          {
+            "label": "减速时长",
+            "value": "10.0秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_lich_automaton_icicle_bomb",
+        "name": "爆裂冰弹",
+        "desc": "向远处发射爆炸冰弹，爆裂后向四周散射8枚冰锥弹幕。",
+        "damageType": "魔法伤害",
+        "cd": "8.0秒",
+        "icon": "bsk:dark_carnival_lich_automaton_icicle_bomb",
+        "params": [
+          {
+            "label": "爆炸/冰锥伤害",
+            "value": "850 / 975 / 1100 / 1225 / 1350",
+            "scales": true
+          },
+          {
+            "label": "爆炸半径",
+            "value": "275"
+          },
+          {
+            "label": "散射冰锥",
+            "value": "8枚"
+          },
+          {
+            "label": "冰锥减速",
+            "value": "-100%"
+          },
+          {
+            "label": "减速时长",
+            "value": "1.0秒"
+          }
+        ]
+      }
+    ],
+    "py": "asragzt sl wzpy xxlhsd hbjb bsmd yxns jhbz swhc blbd aisiruiangouzaoti shouling wangzhepiaoyi xianxinglianhuanshuangdong hanbingjianbei bingshuangmodun yinxieningshi jihanbingzhui shiwenhanchao baoliebingdan"
+  },
+  "npc_dota_life_stealer_automaton": {
+    "key": "npc_dota_life_stealer_automaton",
+    "name": "尖牙怪Mk2",
+    "hp": 8500,
+    "dmgMin": 0,
+    "dmgMax": 0,
+    "armor": 4,
+    "magicResist": 35,
+    "ms": 275,
+    "isHero": true,
+    "isBoss": true,
+    "ccImmune": true,
+    "role": "首领",
+    "abilities": [
+      {
+        "key": "dark_carnival_life_stealer_automaton_rage",
+        "name": "机械狂暴",
+        "desc": "累计承伤达到阈值后进入狂暴，体型变大，移动速度和伤害提高，利爪顺劈的冷却缩短。",
+        "damageType": "无直接伤害",
+        "icon": "bsk:dark_carnival_life_stealer_automaton_rage",
+        "params": [
+          {
+            "label": "触发承伤阈值",
+            "value": "30.0%最大生命"
+          },
+          {
+            "label": "狂暴持续",
+            "value": "6.0秒"
+          },
+          {
+            "label": "狂暴移速加成",
+            "value": "300"
+          },
+          {
+            "label": "狂暴伤害加成",
+            "value": "10%"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_life_stealer_automaton_swipe",
+        "name": "利爪顺劈",
+        "desc": "向前方80°扇形大范围挥爪击退敌人；狂暴状态下攻速骤增且伤害大幅提升。",
+        "damageType": "物理伤害",
+        "cd": "2秒",
+        "icon": "bsk:dark_carnival_life_stealer_automaton_swipe",
+        "params": [
+          {
+            "label": "常规伤害",
+            "value": "180 / 200 / 220 / 240 / 260",
+            "scales": true
+          },
+          {
+            "label": "狂暴伤害",
+            "value": "300 / 340 / 380 / 420 / 460",
+            "scales": true
+          },
+          {
+            "label": "狂暴冷却",
+            "value": "0.5秒"
+          },
+          {
+            "label": "挥爪半径",
+            "value": "500"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_life_stealer_automaton_infest",
+        "name": "感染小兵",
+        "desc": "半血以下时钻入场上小丑杂兵体内3秒，期间持续撕咬并破体爆炸造成范围伤害与眩晕。",
+        "damageType": "魔法伤害",
+        "cd": "18秒",
+        "icon": "bsk:dark_carnival_life_stealer_automaton_infest",
+        "params": [
+          {
+            "label": "触发血量阈值",
+            "value": "50%"
+          },
+          {
+            "label": "寄生时长",
+            "value": "3.0秒"
+          },
+          {
+            "label": "撕咬伤害",
+            "value": "50 / 55 / 60 / 65 / 70",
+            "scales": true
+          },
+          {
+            "label": "撕咬间隔",
+            "value": "0.5秒"
+          },
+          {
+            "label": "破体伤害",
+            "value": "450 / 525 / 600 / 675 / 750",
+            "scales": true
+          },
+          {
+            "label": "破体半径",
+            "value": "450"
+          },
+          {
+            "label": "破体眩晕",
+            "value": "0.6秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_life_stealer_automaton_infest_ally",
+        "name": "双体合击感染",
+        "desc": "低血量(30%以下)时钻入另一只尖牙怪Mk2体内协同作战，随后破体爆发大范围伤害。",
+        "damageType": "魔法伤害",
+        "icon": "bsk:dark_carnival_life_stealer_automaton_infest_ally",
+        "params": [
+          {
+            "label": "触发血量阈值",
+            "value": "30%"
+          },
+          {
+            "label": "合体时长",
+            "value": "4.0秒"
+          },
+          {
+            "label": "破体伤害",
+            "value": "490 / 540 / 590 / 635 / 685",
+            "scales": true
+          },
+          {
+            "label": "破体半径",
+            "value": "450"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_life_stealer_automaton_open_wounds",
+        "name": "撕裂跳扑",
+        "desc": "高跃扑向远处英雄，落地造成伤害与 50% 减速；狂暴与搭档协同状态下冷却减半。",
+        "damageType": "魔法伤害",
+        "cd": "10秒",
+        "icon": "bsk:dark_carnival_life_stealer_automaton_open_wounds",
+        "params": [
+          {
+            "label": "落地伤害",
+            "value": "100 / 125 / 150 / 175 / 200",
+            "scales": true
+          },
+          {
+            "label": "落点半径",
+            "value": "275"
+          },
+          {
+            "label": "移动减速",
+            "value": "50%"
+          },
+          {
+            "label": "减速时长",
+            "value": "4.0秒"
+          },
+          {
+            "label": "狂暴冷却",
+            "value": "5秒"
+          }
+        ]
+      }
+    ],
+    "py": "jyg sl jxkb lzsp grxb sthjgr sltp jianyaguai shouling jixiekuangbao lizhuashunpi ganranxiaobing shuangtihejiganran silietiaopu"
+  },
+  "npc_dota_morphling_automaton": {
+    "key": "npc_dota_morphling_automaton",
+    "name": "元素模仿机",
+    "hp": 30000,
+    "dmgMin": 110,
+    "dmgMax": 150,
+    "armor": 11,
+    "magicResist": 30,
+    "ms": 150,
+    "isHero": true,
+    "isBoss": true,
+    "ccImmune": true,
+    "role": "首领",
+    "abilities": [
+      {
+        "key": "dark_carnival_morphling_automaton_agi_adaptive_strike",
+        "name": "变体打击（敏捷）",
+        "desc": "连续释放2次范围打击并眩晕目标，每施放满一定次数就会变形复制一名英雄。",
+        "damageType": "魔法伤害",
+        "cd": "1.8秒",
+        "icon": "bsk:dark_carnival_morphling_automaton_agi_adaptive_strike",
+        "params": [
+          {
+            "label": "单次伤害",
+            "value": "885 / 975 / 1060 / 1150 / 1240",
+            "scales": true
+          },
+          {
+            "label": "打击半径",
+            "value": "350"
+          },
+          {
+            "label": "落地预警",
+            "value": "1.4秒"
+          },
+          {
+            "label": "连续打击",
+            "value": "2次"
+          },
+          {
+            "label": "眩晕时间",
+            "value": "1 / 1.05 / 1.1 / 1.15 / 1.2秒",
+            "scales": true
+          },
+          {
+            "label": "变形复制所需施放",
+            "value": "2次"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_morphling_automaton_str_waveform",
+        "name": "波浪形态",
+        "desc": "化作巨浪高速冲刺穿透战场，对路径英雄造成伤害与5秒30%减速。",
+        "damageType": "魔法伤害",
+        "icon": "bsk:dark_carnival_morphling_automaton_str_waveform",
+        "params": [
+          {
+            "label": "波浪伤害",
+            "value": "490 / 540 / 590 / 635 / 685",
+            "scales": true
+          },
+          {
+            "label": "冲刺速度",
+            "value": "1250"
+          },
+          {
+            "label": "波浪宽度",
+            "value": "250"
+          },
+          {
+            "label": "移动减速",
+            "value": "30%"
+          },
+          {
+            "label": "减速时长",
+            "value": "5.0秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_morphling_automaton_modes",
+        "name": "属性变换",
+        "desc": "在敏捷形态（移速150 / 护甲10 / 魔抗25%）与力量形态（移速100 / 护甲15 / 魔抗50%）间自由切换，并会变形施放英雄技能。",
+        "damageType": "无直接伤害",
+        "icon": "bsk:dark_carnival_morphling_automaton_modes",
+        "params": [
+          {
+            "label": "敏捷形态护甲",
+            "value": "10"
+          },
+          {
+            "label": "敏捷形态魔抗",
+            "value": "25%"
+          },
+          {
+            "label": "力量形态护甲",
+            "value": "15"
+          },
+          {
+            "label": "力量形态魔抗",
+            "value": "50%"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_morphling_automaton_tidal_wave",
+        "name": "潮汐波浪",
+        "desc": "向外接连推出多道宽阔的横向波浪扫过场地，命中造成魔法伤害；波浪袭来前有短暂预警。",
+        "damageType": "魔法伤害",
+        "icon": "bsk:dark_carnival_morphling_automaton_tidal_wave",
+        "params": [
+          {
+            "label": "波浪数量",
+            "value": "13道"
+          },
+          {
+            "label": "波浪圈数",
+            "value": "2圈"
+          },
+          {
+            "label": "每道伤害",
+            "value": "1000"
+          },
+          {
+            "label": "波浪宽度",
+            "value": "600"
+          },
+          {
+            "label": "推进距离",
+            "value": "2000"
+          },
+          {
+            "label": "推进速度",
+            "value": "400"
+          },
+          {
+            "label": "波浪间隔",
+            "value": "0.6秒"
+          },
+          {
+            "label": "预警时间",
+            "value": "0.4秒"
+          }
+        ]
+      }
+    ],
+    "py": "ysmfj sl btdj mj blxt sxbh cxbl yuansumofangji shouling biantidaji minjie bolangxingtai shuxingbianhuan chaoxibolang"
+  },
+  "npc_dota_pie_catapult": {
+    "key": "npc_dota_pie_catapult",
+    "name": "投挞机",
+    "hp": 1800,
+    "dmgMin": 850,
+    "dmgMax": 850,
+    "armor": 0,
+    "magicResist": 50,
+    "ms": 100,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": true,
+    "role": "重型敌人",
+    "abilities": [
+      {
+        "key": "pie_catapult_pie_launch",
+        "name": "奶油派齐射",
+        "desc": "远距离抛射巨型奶油派，落地造成伤害并大幅降低移速与攻速。",
+        "damageType": "魔法伤害",
+        "cd": "5秒",
+        "params": [
+          {
+            "label": "落点半径",
+            "value": "275"
+          },
+          {
+            "label": "伤害倍率",
+            "value": "100%攻击力"
+          },
+          {
+            "label": "移动减速",
+            "value": "50%"
+          },
+          {
+            "label": "攻速降低",
+            "value": "50"
+          },
+          {
+            "label": "残留时长",
+            "value": "3秒"
+          }
+        ]
+      }
+    ],
+    "py": "ttj zxdr nypqs toutaji zhongxingdiren naiyoupaiqishe"
+  },
+  "npc_dota_pugna_automaton": {
+    "key": "npc_dota_pugna_automaton",
+    "name": "机械弥赛亚",
+    "hp": 12500,
+    "dmgMin": 50,
+    "dmgMax": 80,
+    "armor": 4,
+    "magicResist": 30,
+    "ms": 100,
+    "isHero": true,
+    "isBoss": true,
+    "ccImmune": true,
+    "role": "首领",
+    "abilities": [
+      {
+        "key": "dark_carnival_pugna_automaton_summon_wards",
+        "name": "幽冥守卫",
+        "desc": "召唤至多2座幽冥守卫，对范围内施法英雄按魔法消耗造成反噬伤害，可被普攻摧毁。",
+        "damageType": "魔法伤害",
+        "damageScope": "守卫反噬",
+        "cd": "32秒",
+        "icon": "bsk:dark_carnival_pugna_automaton_summon_wards",
+        "params": [
+          {
+            "label": "反噬半径",
+            "value": "1400"
+          },
+          {
+            "label": "基础反噬伤害",
+            "value": "88 / 97 / 106 / 114 / 123",
+            "scales": true
+          },
+          {
+            "label": "耗蓝伤害倍率",
+            "value": "1.0倍"
+          },
+          {
+            "label": "摧毁所需攻击",
+            "value": "4次"
+          },
+          {
+            "label": "上限数量",
+            "value": "2座"
+          },
+          {
+            "label": "守卫持续",
+            "value": "60秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_pugna_automaton_nether_blast",
+        "name": "幽冥爆轰连阵",
+        "desc": "连续锁定英雄位置降下5轮延迟爆轰，每轮间隔0.9秒，需持续走位躲避。",
+        "damageType": "魔法伤害",
+        "cd": "6秒",
+        "icon": "bsk:dark_carnival_pugna_automaton_nether_blast",
+        "params": [
+          {
+            "label": "连爆次数",
+            "value": "5次"
+          },
+          {
+            "label": "连爆间隔",
+            "value": "0.9秒"
+          },
+          {
+            "label": "单次预警延迟",
+            "value": "1.5秒"
+          },
+          {
+            "label": "爆炸半径",
+            "value": "250"
+          },
+          {
+            "label": "单次伤害",
+            "value": "340 / 375 / 410 / 440 / 475",
+            "scales": true
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_pugna_automaton_decrepify",
+        "name": "衰老虚无波",
+        "desc": "向外发射3轮环状虚无波，命中造成伤害、减速，并使目标承受的魔法伤害提高 50%。",
+        "damageType": "魔法伤害",
+        "cd": "22秒",
+        "icon": "bsk:dark_carnival_pugna_automaton_decrepify",
+        "params": [
+          {
+            "label": "波浪轮数",
+            "value": "3轮"
+          },
+          {
+            "label": "单波伤害",
+            "value": "245 / 270 / 295 / 320 / 345",
+            "scales": true
+          },
+          {
+            "label": "移动减速",
+            "value": "-45%"
+          },
+          {
+            "label": "衰老持续",
+            "value": "3秒"
+          },
+          {
+            "label": "目标魔法抗性增减",
+            "value": "-50%"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_pugna_automaton_life_drain",
+        "name": "生命汲取",
+        "desc": "持续汲取英雄的生命，伤害逐步提高，也能借幽冥守卫连锁汲取。集火或控制首领可以打断施法。",
+        "damageType": "魔法伤害",
+        "cd": "40秒",
+        "icon": "bsk:dark_carnival_pugna_automaton_life_drain",
+        "params": [
+          {
+            "label": "起始伤害",
+            "value": "86 / 95 / 103 / 112 / 120",
+            "scales": true
+          },
+          {
+            "label": "每跳递增",
+            "value": "27 / 30 / 32 / 35 / 38",
+            "scales": true
+          },
+          {
+            "label": "伤害上限",
+            "value": "215 / 235 / 260 / 280 / 300",
+            "scales": true
+          },
+          {
+            "label": "汲取间隔",
+            "value": "0.25秒"
+          },
+          {
+            "label": "守卫连锁伤害",
+            "value": "75%"
+          },
+          {
+            "label": "最长持续",
+            "value": "10.0秒"
+          },
+          {
+            "label": "打断所需伤害",
+            "value": "2000"
+          },
+          {
+            "label": "最大回血上限",
+            "value": "15%"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_pugna_automaton_nether_ward_swap",
+        "name": "守卫换位",
+        "desc": "当英雄逼近时与场上的幽冥守卫瞬间互换位置，受到伤害会缩短该技能冷却。",
+        "damageType": "无直接伤害",
+        "cd": "16秒",
+        "icon": "bsk:dark_carnival_pugna_automaton_nether_ward_swap",
+        "params": [
+          {
+            "label": "触发近身半径",
+            "value": "750"
+          }
+        ]
+      }
+    ],
+    "py": "jxmsy sl ymsw ymbhlz slxwb smjq swhw jixiemisaiya shouling youmingshouwei youmingbaohonglianzhen shuailaoxuwubo shengmingjiqu shouweihuanwei"
+  },
+  "npc_dota_ranged_clown": {
+    "key": "npc_dota_ranged_clown",
+    "name": "众包工人",
+    "hp": 300,
+    "dmgMin": 250,
+    "dmgMax": 275,
+    "armor": 0,
+    "magicResist": 25,
+    "ms": 200,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "机制怪物",
+    "abilities": [
+      {
+        "key": "ranged_clown_attack",
+        "name": "抛射杂耍球",
+        "desc": "远距离直线发射投射物攻击目标。",
+        "damageType": "魔法伤害",
+        "cd": "2.5秒",
+        "params": [
+          {
+            "label": "射程",
+            "value": "1452"
+          },
+          {
+            "label": "弹道速度",
+            "value": "950"
+          }
+        ]
+      }
+    ],
+    "py": "zbgr jzgw pszsq zhongbaogongren jizhiguaiwu paoshezashuaqiu"
+  },
+  "npc_dota_ranged_clown_flamethrower": {
+    "key": "npc_dota_ranged_clown_flamethrower",
+    "name": "吐槽大师",
+    "hp": 3400,
+    "dmgMin": 175,
+    "dmgMax": 175,
+    "armor": 0,
+    "magicResist": 25,
+    "ms": 200,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": true,
+    "role": "重型敌人",
+    "abilities": [
+      {
+        "key": "dark_carnival_flamethrower",
+        "name": "扇形喷火",
+        "desc": "向正前方扇面连续喷射大量火焰弹幕。",
+        "damageType": "魔法伤害",
+        "cd": "2.0秒",
+        "params": [
+          {
+            "label": "火焰弹数",
+            "value": "24发"
+          },
+          {
+            "label": "扇面角度",
+            "value": "45.0°"
+          },
+          {
+            "label": "单发伤害",
+            "value": "100%攻击力"
+          },
+          {
+            "label": "飞行速度",
+            "value": "800"
+          }
+        ]
+      }
+    ],
+    "py": "tcds zxdr sxph tucaodashi zhongxingdiren shanxingpenhuo"
+  },
+  "npc_dota_sandstinger": {
+    "key": "npc_dota_sandstinger",
+    "name": "沙刺蝎",
+    "hp": 66000,
+    "dmgMin": 1900,
+    "dmgMax": 2100,
+    "armor": 14,
+    "magicResist": 25,
+    "ms": 310,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": true,
+    "role": "重型敌人",
+    "abilities": [
+      {
+        "key": "sandstinger_burrowstrike",
+        "name": "掘地穿刺",
+        "desc": "潜入地下沿直线向远处英雄掘进，钻出时把周围的英雄击飞并眩晕。",
+        "damageType": "魔法伤害",
+        "cd": "9秒",
+        "params": [
+          {
+            "label": "伤害",
+            "value": "100%攻击力"
+          },
+          {
+            "label": "作用半径",
+            "value": "300"
+          },
+          {
+            "label": "掘进距离",
+            "value": "1550"
+          },
+          {
+            "label": "眩晕时间",
+            "value": "1.0秒"
+          },
+          {
+            "label": "击飞距离",
+            "value": "250"
+          }
+        ]
+      },
+      {
+        "key": "sandstinger_burrow",
+        "name": "潜地",
+        "desc": "钻入地下潜行一段时间，再从目标身旁钻出。",
+        "damageType": "无直接伤害",
+        "cd": "16秒",
+        "params": [
+          {
+            "label": "潜地持续",
+            "value": "7.0秒"
+          }
+        ]
+      },
+      {
+        "key": "sandstinger_tail_slam",
+        "name": "尾部重击",
+        "desc": "蓄力后连续多次用尾部砸击身边的区域，命中的英雄受到伤害并眩晕。",
+        "damageType": "物理伤害",
+        "cd": "0.5秒",
+        "params": [
+          {
+            "label": "单次伤害",
+            "value": "200%攻击力"
+          },
+          {
+            "label": "砸击次数",
+            "value": "4次"
+          },
+          {
+            "label": "作用半径",
+            "value": "175"
+          },
+          {
+            "label": "眩晕时间",
+            "value": "1.5秒"
+          },
+          {
+            "label": "前摇",
+            "value": "1.8秒"
+          }
+        ]
+      },
+      {
+        "key": "sandstinger_stinger",
+        "name": "毒刺",
+        "desc": "用毒刺刺击身边的敌人，造成伤害并施加持续减速。",
+        "damageType": "物理伤害",
+        "cd": "2.5秒",
+        "params": [
+          {
+            "label": "伤害",
+            "value": "100%攻击力"
+          },
+          {
+            "label": "作用半径",
+            "value": "200"
+          },
+          {
+            "label": "移动减速",
+            "value": "-30%"
+          },
+          {
+            "label": "减速持续",
+            "value": "3.0秒"
+          }
+        ]
+      }
+    ],
+    "py": "scx zxdr jdcc qd wbzj dc shacixie zhongxingdiren juedichuanci qiandi weibuzhongji duci"
+  },
+  "npc_dota_slime_launcher": {
+    "key": "npc_dota_slime_launcher",
+    "name": "烂泥发射器",
+    "hp": 300,
+    "dmgMin": 250,
+    "dmgMax": 275,
+    "armor": 0,
+    "magicResist": 25,
+    "ms": 200,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": false,
+    "role": "机制怪物",
+    "abilities": [
+      {
+        "key": "slime_launcher_area_ignite",
+        "name": "烂泥点燃",
+        "desc": "向远处的英雄抛射烂泥，落点区域被点燃，站在里面的英雄持续受到伤害，并被减速、降低护甲。",
+        "damageType": "物理伤害",
+        "cd": "8秒",
+        "params": [
+          {
+            "label": "命中伤害",
+            "value": "15%攻击力"
+          },
+          {
+            "label": "区域半径",
+            "value": "250"
+          },
+          {
+            "label": "区域持续",
+            "value": "2.0秒"
+          },
+          {
+            "label": "伤害间隔",
+            "value": "0.5秒"
+          },
+          {
+            "label": "移动减速",
+            "value": "-30%"
+          },
+          {
+            "label": "降低护甲",
+            "value": "3"
+          }
+        ]
+      }
+    ],
+    "py": "lnfsq jzgw lndr lannifasheqi jizhiguaiwu lannidianran"
+  },
+  "npc_dota_snail_trebuchet": {
+    "key": "npc_dota_snail_trebuchet",
+    "name": "鼻涕虫弹弓",
+    "hp": 2450,
+    "dmgMin": 700,
+    "dmgMax": 700,
+    "armor": 0,
+    "magicResist": 50,
+    "ms": 100,
+    "isHero": true,
+    "isBoss": false,
+    "ccImmune": true,
+    "role": "重型敌人",
+    "abilities": [
+      {
+        "key": "snail_trebuchet_rock_cluster",
+        "name": "碎石齐射",
+        "desc": "连续抛射多轮巨石，落点分裂为多块碎石并造成眩晕。",
+        "damageType": "魔法伤害",
+        "cd": "6秒",
+        "params": [
+          {
+            "label": "齐射轮数",
+            "value": "5轮"
+          },
+          {
+            "label": "分裂碎石",
+            "value": "3枚"
+          },
+          {
+            "label": "主石半径",
+            "value": "150"
+          },
+          {
+            "label": "眩晕时间",
+            "value": "0.75秒"
+          },
+          {
+            "label": "伤害倍率",
+            "value": "100%攻击力"
+          }
+        ]
+      }
+    ],
+    "py": "btcdg zxdr ssqs bitichongdangong zhongxingdiren suishiqishe"
+  },
+  "npc_dota_sven_automaton": {
+    "key": "npc_dota_sven_automaton",
+    "name": "流浪复制品",
+    "hp": 33000,
+    "dmgMin": 0,
+    "dmgMax": 0,
+    "armor": 11,
+    "magicResist": 30,
+    "ms": 300,
+    "isHero": true,
+    "isBoss": true,
+    "ccImmune": true,
+    "role": "首领",
+    "abilities": [
+      {
+        "key": "dark_carnival_sven_automaton_storm_hammer",
+        "name": "风暴之拳",
+        "desc": "向远处英雄掷出高速风暴铁锤，命中造成范围眩晕。",
+        "damageType": "魔法伤害",
+        "cd": "9.0秒",
+        "icon": "bsk:dark_carnival_sven_automaton_storm_hammer",
+        "params": [
+          {
+            "label": "铁锤伤害",
+            "value": "780 / 860 / 935 / 1015 / 1090",
+            "scales": true
+          },
+          {
+            "label": "爆炸半径",
+            "value": "275"
+          },
+          {
+            "label": "眩晕时间",
+            "value": "1.2 / 1.3 / 1.4 / 1.5 / 1.6秒",
+            "scales": true
+          },
+          {
+            "label": "飞行速度",
+            "value": "900"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_sven_automaton_cleave_wave",
+        "name": "顺劈剑气波",
+        "desc": "挥砍释放高速直线剑气，穿透沿途所有单位造成高额伤害。",
+        "damageType": "魔法伤害",
+        "cd": "6秒",
+        "icon": "bsk:dark_carnival_sven_automaton_cleave_wave",
+        "params": [
+          {
+            "label": "剑气伤害",
+            "value": "1225 / 1350 / 1470 / 1595 / 1715",
+            "scales": true
+          },
+          {
+            "label": "剑气速度",
+            "value": "1200"
+          },
+          {
+            "label": "剑气宽度",
+            "value": "150"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_sven_automaton_warcry_orbit",
+        "name": "环绕复仇之盾",
+        "desc": "召唤多面环绕旋转的复仇之盾抵挡伤害，盾阵还会向外扩圈压迫走位；每面护盾只有 8 点生命，可以攻击击碎。",
+        "damageType": "魔法伤害",
+        "damageScope": "技能配置",
+        "cd": "25秒",
+        "icon": "bsk:dark_carnival_sven_automaton_warcry_orbit",
+        "params": [
+          {
+            "label": "初始环绕半径",
+            "value": "250"
+          },
+          {
+            "label": "最大扩散半径",
+            "value": "2000"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_sven_automaton_cleaving_strike",
+        "name": "巨力顺劈",
+        "desc": "向正前方140°大扇面挥砍击退并减速；神之力量期间冷却降至0.75秒且伤害翻倍！",
+        "damageType": "物理伤害",
+        "cd": "4秒",
+        "icon": "bsk:dark_carnival_sven_automaton_cleaving_strike",
+        "params": [
+          {
+            "label": "常规伤害",
+            "value": "975 / 1075 / 1170 / 1270 / 1365",
+            "scales": true
+          },
+          {
+            "label": "神力伤害",
+            "value": "1950 / 2145 / 2340 / 2535 / 2730",
+            "scales": true
+          },
+          {
+            "label": "神力冷却",
+            "value": "0.75秒"
+          },
+          {
+            "label": "挥砍半径",
+            "value": "500"
+          },
+          {
+            "label": "击退距离",
+            "value": "350"
+          },
+          {
+            "label": "击退后减速",
+            "value": "40%"
+          },
+          {
+            "label": "减速持续",
+            "value": "2.5秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_sven_automaton_gods_strength",
+        "name": "神之力量",
+        "desc": "发出全屏冲击进入强化状态：移动速度+75%，并极大强化巨力顺劈频率与威力。",
+        "damageType": "无直接伤害",
+        "cd": "30秒",
+        "icon": "bsk:dark_carnival_sven_automaton_gods_strength",
+        "params": [
+          {
+            "label": "持续时间",
+            "value": "12.0秒"
+          },
+          {
+            "label": "移速加成",
+            "value": "75%"
+          },
+          {
+            "label": "变身前摇",
+            "value": "1.0秒"
+          }
+        ]
+      }
+    ],
+    "py": "llfzp sl fbzq spjqb hrfczd jlsp szll liulangfuzhipin shouling fengbaozhiquan shunpijianqibo huanraofuchouzhidun julishunpi shenzhililiang"
+  },
+  "npc_dota_tidehunter_automaton": {
+    "key": "npc_dota_tidehunter_automaton",
+    "name": "麦尔朗恩的造物",
+    "hp": 15000,
+    "dmgMin": 275,
+    "dmgMax": 325,
+    "armor": 4,
+    "magicResist": 30,
+    "ms": 300,
+    "isHero": true,
+    "isBoss": true,
+    "ccImmune": true,
+    "role": "首领",
+    "abilities": [
+      {
+        "key": "dark_carnival_tidehunter_automaton_gush",
+        "name": "巨浪冲击",
+        "desc": "释放宽幅巨浪造成伤害、40%减速并削减6点护甲。",
+        "damageType": "魔法伤害",
+        "cd": "6秒",
+        "icon": "bsk:dark_carnival_tidehunter_automaton_gush",
+        "params": [
+          {
+            "label": "巨浪伤害",
+            "value": "410 / 450 / 490 / 535 / 575",
+            "scales": true
+          },
+          {
+            "label": "移动减速",
+            "value": "-40%"
+          },
+          {
+            "label": "护甲削弱",
+            "value": "6"
+          },
+          {
+            "label": "减益时长",
+            "value": "3秒"
+          },
+          {
+            "label": "浪宽半径",
+            "value": "250"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_tidehunter_automaton_anchor_smash",
+        "name": "锚击",
+        "desc": "挥舞巨锚重击周围敌人，造成物理伤害并降低25%基础攻击力。",
+        "damageType": "物理伤害",
+        "cd": "5.0秒",
+        "icon": "bsk:dark_carnival_tidehunter_automaton_anchor_smash",
+        "params": [
+          {
+            "label": "额外伤害",
+            "value": "200 / 210 / 220 / 230 / 240",
+            "scales": true
+          },
+          {
+            "label": "降低攻击力",
+            "value": "-25%"
+          },
+          {
+            "label": "减益时长",
+            "value": "5.0 / 5.25 / 5.5 / 5.75 / 6.0秒",
+            "scales": true
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_tidehunter_automaton_dead_in_the_water",
+        "name": "水中死寂",
+        "desc": "掷出重锚锁链束缚英雄，将移速压低至100并限制活动范围，需普攻3次击碎船锚。",
+        "damageType": "魔法伤害",
+        "damageScope": "基础伤害为 0",
+        "cd": "12秒",
+        "icon": "bsk:dark_carnival_tidehunter_automaton_dead_in_the_water",
+        "params": [
+          {
+            "label": "击碎所需攻击",
+            "value": "3次"
+          },
+          {
+            "label": "锁链长度",
+            "value": "350"
+          },
+          {
+            "label": "束缚移速上限",
+            "value": "100"
+          },
+          {
+            "label": "持续时长",
+            "value": "30秒"
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_tidehunter_automaton_ravage",
+        "name": "毁灭",
+        "desc": "向四周发出高速扩散的触手冲击波，命中造成伤害并长时间眩晕。",
+        "damageType": "魔法伤害",
+        "cd": "15秒",
+        "icon": "bsk:dark_carnival_tidehunter_automaton_ravage",
+        "params": [
+          {
+            "label": "触手伤害",
+            "value": "400 / 425 / 450 / 475 / 500",
+            "scales": true
+          },
+          {
+            "label": "眩晕时间",
+            "value": "1.6 / 1.7 / 1.8 / 1.9 / 2.0秒",
+            "scales": true
+          },
+          {
+            "label": "扩散速度",
+            "value": "625 / 635 / 645 / 655 / 665",
+            "scales": true
+          }
+        ]
+      },
+      {
+        "key": "dark_carnival_tidehunter_automaton_backstroke",
+        "name": "仰泳冲刺",
+        "desc": "乘浪向远处高速滑行重新调整站位。",
+        "damageType": "魔法伤害",
+        "cd": "15秒",
+        "icon": "bsk:dark_carnival_tidehunter_automaton_backstroke",
+        "params": [
+          {
+            "label": "冲刺伤害",
+            "value": "295 / 325 / 355 / 385 / 415",
+            "scales": true
+          },
+          {
+            "label": "滑行速度",
+            "value": "675"
+          },
+          {
+            "label": "浪道宽度",
+            "value": "200"
+          }
+        ]
+      }
+    ],
+    "py": "meledzw sl jlcj mj szsj hm yycc maierlangendezaowu shouling julangchongji maoji shuizhongsiji huimie yangyongchongci"
+  }
+}

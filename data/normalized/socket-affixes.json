@@ -1,0 +1,104 @@
+[
+  {
+    "id": "is-1",
+    "cat": "item_socket",
+    "seq": 1,
+    "name": "物品基础属性",
+    "en": "Item Base Stats",
+    "desc": "把这个强化拖到有空镶孔的物品上，使该物品的属性加成和被动技能数值提升该等级对应的百分比。",
+    "src": "npc_items_affixes.txt",
+    "attrs": [
+      [
+        "属性和被动加成",
+        "25",
+        "50",
+        "75",
+        "100"
+      ]
+    ],
+    "icon": "socket:dark_carnival_affix_item_stat_bonus",
+    "py": "wpjcsx sxhbdjc wupinjichushuxing shuxinghebeidongjiacheng"
+  },
+  {
+    "id": "is-2",
+    "cat": "item_socket",
+    "seq": 2,
+    "name": "物品主动技能",
+    "en": "Item Active Ability",
+    "desc": "把这个强化拖到有空镶孔的物品上，使该物品的主动技能数值提升该等级对应的百分比。",
+    "src": "npc_items_affixes.txt",
+    "attrs": [
+      [
+        "主动技能加成",
+        "30",
+        "55",
+        "80",
+        "105"
+      ]
+    ],
+    "icon": "socket:dark_carnival_affix_item_active_bonus",
+    "py": "wpzdjn zdjnjc wupinzhudongjineng zhudongjinengjiacheng",
+    "calibrated": true
+  },
+  {
+    "id": "is-3",
+    "cat": "item_socket",
+    "seq": 3,
+    "name": "物品额外充能",
+    "en": "Item Extra Charge",
+    "desc": "把这个强化拖到有空镶孔的物品上，使其获得相应主动技能的第二次充能。",
+    "src": "npc_items_affixes.txt",
+    "attrs": [
+      [
+        "额外充能次数",
+        "0",
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "icon": "socket:dark_carnival_affix_item_extra_charge",
+    "py": "wpewcn ewcncs wupinewaichongneng ewaichongnengcishu"
+  },
+  {
+    "id": "is-4",
+    "cat": "item_socket",
+    "seq": 4,
+    "name": "相邻增幅",
+    "en": "Adjacent Amplifier",
+    "desc": "把这个强化拖到有空镶孔的物品上，使其正上方和正下方镶孔的强化威力提升该等级对应的百分比。",
+    "src": "npc_items_affixes.txt",
+    "attrs": [
+      [
+        "相邻强化威力",
+        "25",
+        "50",
+        "75",
+        "100"
+      ]
+    ],
+    "icon": "socket:dark_carnival_affix_support_adjacent",
+    "py": "xlzf xlqhwl xianglinzengfu xianglinqianghuaweili",
+    "dropDisabled": true
+  },
+  {
+    "id": "is-5",
+    "cat": "item_socket",
+    "seq": 5,
+    "name": "强化增幅",
+    "en": "Augment Amplifier",
+    "desc": "把这个强化拖到有空镶孔的物品上，使该物品所有其他镶孔的强化威力提升该等级对应的百分比。",
+    "src": "npc_items_affixes.txt",
+    "attrs": [
+      [
+        "强化威力",
+        "0",
+        "15",
+        "25",
+        "35"
+      ]
+    ],
+    "icon": "socket:dark_carnival_affix_support_all",
+    "py": "qhzf qhwl qianghuazengfu qianghuaweili"
+  }
+]

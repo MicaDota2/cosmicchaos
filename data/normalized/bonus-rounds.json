@@ -1,0 +1,401 @@
+[
+  {
+    "key": "bonus_tight_rope",
+    "name": "平衡表演",
+    "en": "Balance Act",
+    "round": 5,
+    "roundName": "杂耍表演 1",
+    "act": 1,
+    "duration": 60,
+    "setupDuration": 30,
+    "firstPlaceGold": 200,
+    "archived": false,
+    "objective": "走过钢丝绳，不要掉下去。",
+    "mapKey": "arena_tight_rope",
+    "icon": "evn:bonus_round",
+    "metrics": [
+      {
+        "label": "剩余尝试奖励",
+        "value": "每次 200 金（共 3 次尝试）"
+      },
+      {
+        "label": "金币价值",
+        "value": "40 金（最多 25 枚）"
+      },
+      {
+        "label": "属性书刷新",
+        "value": "最多 4 本（+1 全属性）"
+      },
+      {
+        "label": "额外生命",
+        "value": "1 枚（15～35 秒间刷出）"
+      },
+      {
+        "label": "飞刀速度",
+        "value": "200～600"
+      },
+      {
+        "label": "飞刀频率",
+        "value": "每 2.0～4.0 秒"
+      }
+    ],
+    "rules": [
+      "在高空平行钢丝绳上躲避四周射来的飞刀，存活至倒计时结束。",
+      "每名玩家拥有 3 次尝试机会，结算时每保留 1 次剩余尝试奖励 200 金钱。",
+      "「跳跃」（冷却 0.7 秒）可在相邻钢丝间切换位置，「战盾」可在 2 秒内格挡任意方向飞刀。"
+    ],
+    "skills": [
+      {
+        "key": "dark_carnival_tight_rope_jump",
+        "name": "跳跃",
+        "desc": "跳跃到相邻绳索上的最近点，最远为140距离。",
+        "cd": "0.7秒",
+        "icon": "bon:dark_carnival_tight_rope_jump"
+      },
+      {
+        "key": "dark_carnival_tight_rope_shield",
+        "name": "战盾",
+        "desc": "在2秒内，来自任意方向射向你的匕首都会被格挡。",
+        "cd": "12秒",
+        "icon": "bon:dark_carnival_tight_rope_shield"
+      }
+    ],
+    "py": "phby zsby ty zd pinghengbiaoyan zashuabiaoyan tiaoyue zhandun"
+  },
+  {
+    "key": "bonus_unicycle_race",
+    "name": "独轮车大赛",
+    "en": "Unicycle Derby",
+    "round": 5,
+    "roundName": "杂耍表演 1",
+    "act": 1,
+    "duration": 45,
+    "setupDuration": 0,
+    "firstPlaceGold": 200,
+    "archived": false,
+    "objective": "尽可能多骑几圈，沿途收集金币。躲开香蕉。",
+    "mapKey": "event_unicycle_track",
+    "icon": "evn:bonus_round",
+    "metrics": [
+      {
+        "label": "每圈奖励",
+        "value": "200 金钱"
+      },
+      {
+        "label": "赛道金币",
+        "value": "47 枚 × 10 金"
+      },
+      {
+        "label": "属性书刷新",
+        "value": "4 本（+1 全属性）"
+      },
+      {
+        "label": "额外生命",
+        "value": "1 枚"
+      },
+      {
+        "label": "最大骑速",
+        "value": "750"
+      },
+      {
+        "label": "香蕉皮陷阱",
+        "value": "8 个（撞击眩晕 1.5 秒）"
+      }
+    ],
+    "rules": [
+      "骑乘独轮车绕环形赛道竞速，每完成 1 圈获得 200 金钱，沿途可拾取金币、+1 全属性书与 1 枚额外生命。",
+      "撞上墙壁、树木或其他骑手会被弹回减速，碾过香蕉皮会摔下独轮车并眩晕 1.5 秒；摔落后走到车旁可重新骑乘。",
+      "冲刺加速期间转向半径增大；「减速」技能冷却 1 秒，可快速降低车速。"
+    ],
+    "skills": [
+      {
+        "key": "unicycle_race_summon_unicycle",
+        "name": "独轮车",
+        "desc": "一辆竞速独轮车。撞上墙壁、树木或其他骑手会将你弹回并使你被减速，而你下车时撞到的骑手会被眩晕。如果你被撞下车，可以走回你的独轮车重新骑上去。",
+        "cd": "3.0秒",
+        "icon": "bon:unicycle_race_summon_unicycle"
+      },
+      {
+        "key": "unicycle_race_speed_boost",
+        "name": "加速",
+        "desc": "用力蹬2秒。提升最大速度和加速度。加速时转向更困难。",
+        "cd": "5秒",
+        "icon": "bon:unicycle_race_speed_boost"
+      },
+      {
+        "key": "unicycle_race_slow_down",
+        "name": "减速",
+        "desc": "急刹车0.5秒，以便通过急转弯。",
+        "cd": "1秒",
+        "icon": "bon:unicycle_race_slow_down"
+      },
+      {
+        "key": "unicycle_race_bananas",
+        "name": "香蕉",
+        "desc": "向你所在的赛道上投掷一个香蕉皮。第一个碾过它的骑手会从独轮车上摔下来。",
+        "cd": "20秒",
+        "icon": "bon:unicycle_race_bananas"
+      }
+    ],
+    "py": "dlcds zsby dlc js xj dulunchedasai zashuabiaoyan dulunche jiasu jiansu xiangjiao"
+  },
+  {
+    "key": "bonus_rolling_globe",
+    "name": "环球旅行",
+    "en": "Rolling Globe",
+    "round": 5,
+    "roundName": "杂耍表演 1",
+    "act": 1,
+    "duration": 60,
+    "setupDuration": 30,
+    "firstPlaceGold": 200,
+    "archived": false,
+    "objective": "接住金币，躲开炸弹，小心大风",
+    "mapKey": "arena_rolling_globe",
+    "icon": "evn:bonus_round",
+    "metrics": [
+      {
+        "label": "单枚金币",
+        "value": "30 金钱"
+      },
+      {
+        "label": "属性书刷新",
+        "value": "最多 4 本（+1 全属性）"
+      },
+      {
+        "label": "额外生命",
+        "value": "1 枚（10～30 秒间下落）"
+      },
+      {
+        "label": "炸弹几率/半径",
+        "value": "15% / 275 半径"
+      },
+      {
+        "label": "狂风吹力",
+        "value": "常规 370 → 末段 700"
+      },
+      {
+        "label": "掉台复活",
+        "value": "3 秒"
+      }
+    ],
+    "rules": [
+      "站在滚球上于浮空圆台接取下落的金币、属性书与额外生命，场内混杂 15% 概率炸弹（半径 275）。",
+      "每 4～9 秒刮起持续 4 秒的横风，末段风速升至 700。",
+      "两球相撞会互相弹开并眩晕 1 秒；「疯狂冲刺！」可抗风加速，但期间锁定朝向且结束后停顿 1 秒。"
+    ],
+    "skills": [
+      {
+        "key": "dark_carnival_rolling_globe_mad_dash",
+        "name": "疯狂冲刺！",
+        "desc": "以更大的力度向你面朝的方向推动你的球，持续1.5秒。冲刺期间你的朝向将被锁定，冲刺结束后需要1秒来喘口气。",
+        "cd": "7秒",
+        "icon": "bon:dark_carnival_rolling_globe_mad_dash"
+      }
+    ],
+    "py": "hqlx zsby fkcc huanqiulvxing zashuabiaoyan fengkuangchongci"
+  },
+  {
+    "key": "bonus_mystery_box",
+    "name": "神秘洗牌",
+    "en": "Mystery Box",
+    "round": 10,
+    "roundName": "杂耍表演 2",
+    "act": 2,
+    "duration": 45,
+    "setupDuration": 30,
+    "firstPlaceGold": 400,
+    "archived": false,
+    "objective": "盯紧移动的箱子，打开其中三个可以获得里面的内容。",
+    "mapKey": "arena_mystery_box",
+    "icon": "evn:bonus_round",
+    "metrics": [
+      {
+        "label": "每人开箱机会",
+        "value": "3 次"
+      },
+      {
+        "label": "大金币箱（12个）",
+        "value": "500 金钱"
+      },
+      {
+        "label": "小金币箱",
+        "value": "150 金钱"
+      },
+      {
+        "label": "属性书箱",
+        "value": "4 个（+3 全属性）"
+      },
+      {
+        "label": "额外生命箱",
+        "value": "1 个"
+      },
+      {
+        "label": "洗牌节奏",
+        "value": "揭示 6 秒 → 慢洗 3 次 → 快洗 4 次"
+      }
+    ],
+    "rules": [
+      "开场展示 6 秒全部箱子内容，随后合盖进行 3 次慢速洗牌（速度 300）与 4 次高速洗牌（速度 950）。",
+      "洗牌结束后每名玩家拥有 3 次开箱机会，箱内包含 500 金大金币、+3 全属性书、额外生命及 150 金小金币。"
+    ],
+    "skills": [
+      {
+        "key": "dark_carnival_mystery_box_open",
+        "name": "开箱",
+        "desc": "打开一个百戏大王的箱子，看看里面有什么。",
+        "icon": "bon:dark_carnival_mystery_box_open"
+      }
+    ],
+    "py": "smxp zsby kx shenmixipai zashuabiaoyan kaixiang"
+  },
+  {
+    "key": "bonus_hero_cannonball",
+    "name": "英雄炮弹",
+    "en": "Hero Cannonball",
+    "round": 10,
+    "roundName": "杂耍表演 2",
+    "act": 2,
+    "duration": 45,
+    "setupDuration": 30,
+    "firstPlaceGold": 400,
+    "archived": false,
+    "objective": "从大炮里把自己发射出去，击碎目标，但要避开红色的目标。",
+    "mapKey": "arena_hero_cannonball",
+    "icon": "evn:bonus_round",
+    "metrics": [
+      {
+        "label": "普通靶（50个）",
+        "value": "+4 分（= 40 金）"
+      },
+      {
+        "label": "金色靶（10个）",
+        "value": "+25 分（= 250 金）"
+      },
+      {
+        "label": "红色靶（15个）",
+        "value": "-10 分（扣 100 金）"
+      },
+      {
+        "label": "属性书靶",
+        "value": "4 个（+3 全属性）"
+      },
+      {
+        "label": "额外生命靶",
+        "value": "1 个（高速移动 495）"
+      },
+      {
+        "label": "装填 / 爆炸半径",
+        "value": "1.0 秒装填 / 250 半径"
+      }
+    ],
+    "rules": [
+      "调整大炮仰角（15°～65°）与朝向发射至靶场撞碎标靶；每 1 积分结算为 10 金钱。",
+      "金色标靶 +250 金，属性书标靶提供 +3 全属性（共 4 个），生命标靶提供 +1 生命（1 个）。",
+      "落点具有 250 半径范围溅射，命中红色标靶扣 10 分（-100 金）。"
+    ],
+    "skills": [
+      {
+        "key": "dark_carnival_hero_cannonball_fire",
+        "name": "发射！",
+        "desc": "面向前方，把自己从大炮里发射出去。",
+        "icon": "bon:dark_carnival_hero_cannonball_fire"
+      }
+    ],
+    "py": "yxpd zsby fs yingxiongpaodan zashuabiaoyan fashe"
+  },
+  {
+    "key": "bonus_player_battle",
+    "name": "马戏团大乱斗",
+    "en": "Big Top Brawl",
+    "round": 10,
+    "roundName": "杂耍表演 2",
+    "act": 2,
+    "duration": 45,
+    "setupDuration": 0,
+    "firstPlaceGold": 400,
+    "archived": false,
+    "objective": "战斗至倒计时结束。",
+    "mapKey": "arena_player_battle",
+    "icon": "evn:bonus_round",
+    "metrics": [
+      {
+        "label": "伤害转金钱",
+        "value": "每造成 100 伤害 = 20 金钱"
+      },
+      {
+        "label": "个人金钱上限",
+        "value": "3500 金钱"
+      },
+      {
+        "label": "一人队伍生命倍率",
+        "value": "3 倍"
+      },
+      {
+        "label": "击败掉金币",
+        "value": "5～10 枚"
+      },
+      {
+        "label": "场内复活",
+        "value": "3 秒"
+      },
+      {
+        "label": "决胜失血",
+        "value": "5 秒后每 1 秒结算扣血，每 2 秒提升一次幅度"
+      }
+    ],
+    "rules": [
+      "玩家在角斗场中展开 45 秒混战，对其他玩家每造成 100 点伤害获得 20 金钱（个人上限 3,500 金）。",
+      "大乱斗中，一人队伍的生命倍率配置为 3；本关不会消耗团队正式生命，阵亡后 3 秒复活。",
+      "决胜阶段进入失血计时：5 秒后每 1 秒结算扣血（起始 5%），每 2 秒提升一次扣血幅度（+5%）。",
+      "存活到最后可达成成就「大帐篷混战中存活到最后」。"
+    ],
+    "skills": [],
+    "py": "mxtdld zsby maxituandaluandou zashuabiaoyan"
+  },
+  {
+    "key": "bonus_chicken",
+    "name": "咯咯鸡",
+    "en": "Cluckles Wrangle",
+    "round": 0,
+    "roundName": "杂耍表演（未入轮换）",
+    "act": 0,
+    "duration": 30,
+    "setupDuration": 3,
+    "firstPlaceGold": 0,
+    "archived": true,
+    "objective": "在限定时间内追击并攻击咯咯鸡，收集它不断抖落的金袋（未入当前轮换）。",
+    "mapKey": "event_bonus_chicken_simple",
+    "icon": "evn:bonus_round",
+    "metrics": [
+      {
+        "label": "总计金币上限",
+        "value": "2500 / 4000 金钱"
+      },
+      {
+        "label": "每掉落伤害阈值",
+        "value": "200 / 400 伤害"
+      },
+      {
+        "label": "单次掉落",
+        "value": "3 袋 × 20 / 40 金"
+      },
+      {
+        "label": "金袋停留",
+        "value": "8.0 秒"
+      }
+    ],
+    "rules": [
+      "存档奖励关（当前轮换未启用）：咯咯鸡不会阵亡，每承受固定伤害就会抖落 3 袋金币，且每掉一袋移速都会提升。"
+    ],
+    "skills": [
+      {
+        "key": "dark_carnival_bonus_chicken",
+        "name": "金鹅",
+        "desc": "咯咯鸡每受到200 / 400点伤害就会抖落3袋金袋，每袋价值20 / 40金钱，最高总计2500 / 4000金钱。咯咯鸡每掉落一袋金袋都会跑得更快，不会阵亡。",
+        "icon": "bon:dark_carnival_bonus_chicken"
+      }
+    ],
+    "py": "ggj zsby wrlh je gegeji zashuabiaoyan weirulunhuan jine"
+  }
+]

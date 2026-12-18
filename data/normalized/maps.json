@@ -1,0 +1,308 @@
+{
+  "arena_arena": {
+    "key": "arena_arena",
+    "name": "主舞台竞技场",
+    "theme": "夜魇马戏团",
+    "icon": "map:arena_arena"
+  },
+  "arena_badlands": {
+    "key": "arena_badlands",
+    "name": "荒原演武场",
+    "theme": "夜魇马戏团",
+    "icon": "map:arena_badlands"
+  },
+  "arena_bog": {
+    "key": "arena_bog",
+    "name": "泥沼池塘",
+    "theme": "天辉沼泽",
+    "icon": "map:arena_bog"
+  },
+  "arena_mire": {
+    "key": "arena_mire",
+    "name": "深陷泥潭",
+    "theme": "天辉沼泽",
+    "icon": "map:arena_mire"
+  },
+  "arena_center_plateau": {
+    "key": "arena_center_plateau",
+    "name": "中央高台",
+    "theme": "夜魇马戏团",
+    "icon": "map:arena_center_plateau"
+  },
+  "arena_cliffs": {
+    "key": "arena_cliffs",
+    "name": "绝壁剧场",
+    "theme": "夜魇马戏团",
+    "icon": "map:arena_cliffs"
+  },
+  "arena_forest": {
+    "key": "arena_forest",
+    "name": "暗影林地",
+    "theme": "夜魇马戏团",
+    "icon": "map:arena_forest"
+  },
+  "arena_gloom": {
+    "key": "arena_gloom",
+    "name": "幽暗林间",
+    "theme": "夜魇马戏团",
+    "icon": "map:arena_gloom"
+  },
+  "arena_hollow": {
+    "key": "arena_hollow",
+    "name": "空心洼地",
+    "theme": "夜魇马戏团",
+    "icon": "map:arena_hollow"
+  },
+  "arena_meadow": {
+    "key": "arena_meadow",
+    "name": "夜幕草甸",
+    "theme": "夜魇马戏团",
+    "icon": "map:arena_meadow"
+  },
+  "arena_mines": {
+    "key": "arena_mines",
+    "name": "废弃矿坑",
+    "theme": "夜魇马戏团",
+    "icon": "map:arena_mines"
+  },
+  "arena_oasis": {
+    "key": "arena_oasis",
+    "name": "残月绿洲",
+    "theme": "夜魇马戏团",
+    "icon": "map:arena_oasis"
+  },
+  "arena_plains": {
+    "key": "arena_plains",
+    "name": "焦土平原",
+    "theme": "夜魇马戏团",
+    "icon": "map:arena_plains"
+  },
+  "arena_spider_river": {
+    "key": "arena_spider_river",
+    "name": "蛛网河道",
+    "theme": "天辉沼泽",
+    "icon": "map:arena_spider_river"
+  },
+  "arena_long2": {
+    "key": "arena_long2",
+    "name": "双轨长街",
+    "theme": "夜魇马戏团",
+    "icon": "map:arena_long2"
+  },
+  "arena_corridor": {
+    "key": "arena_corridor",
+    "name": "长廊通道",
+    "theme": "夜魇马戏团",
+    "icon": "map:arena_corridor"
+  },
+  "arena_river": {
+    "key": "arena_river",
+    "name": "沼泽浅河",
+    "theme": "天辉沼泽",
+    "icon": "map:arena_river"
+  },
+  "event_bonus_chicken_simple": {
+    "key": "event_bonus_chicken_simple",
+    "name": "咯咯鸡围场",
+    "theme": "奖励赛道",
+    "icon": "map:event_bonus_chicken_simple"
+  },
+  "arena_swamp": {
+    "key": "arena_swamp",
+    "name": "幽蛙泽地",
+    "theme": "天辉沼泽",
+    "icon": "map:arena_swamp"
+  },
+  "arena_wetlands": {
+    "key": "arena_wetlands",
+    "name": "湿润洼泽",
+    "theme": "天辉沼泽",
+    "icon": "map:arena_wetlands"
+  },
+  "arena_aghanim": {
+    "key": "arena_aghanim",
+    "name": "法师之巅圣殿",
+    "theme": "首领竞技场",
+    "icon": "map:arena_aghanim"
+  },
+  "arena_pugna": {
+    "key": "arena_pugna",
+    "name": "机械弥赛亚殿堂",
+    "theme": "首领竞技场",
+    "icon": "map:arena_pugna"
+  },
+  "arena_lifestealer": {
+    "key": "arena_lifestealer",
+    "name": "铁笼角斗场",
+    "theme": "首领竞技场",
+    "icon": "map:arena_lifestealer"
+  },
+  "arena_lich": {
+    "key": "arena_lich",
+    "name": "永冻冰厅",
+    "theme": "首领竞技场",
+    "icon": "map:arena_lich"
+  },
+  "arena_sven": {
+    "key": "arena_sven",
+    "name": "发条锻造台",
+    "theme": "首领竞技场",
+    "icon": "map:arena_sven"
+  },
+  "arena_morphling": {
+    "key": "arena_morphling",
+    "name": "水银镜池",
+    "theme": "首领竞技场",
+    "icon": "map:arena_morphling"
+  },
+  "arena_tidehunter": {
+    "key": "arena_tidehunter",
+    "name": "巨锚港口",
+    "theme": "首领竞技场",
+    "icon": "map:arena_tidehunter"
+  },
+  "arena_cascade": {
+    "key": "arena_cascade",
+    "name": "叠瀑水台",
+    "theme": "天辉沼泽",
+    "icon": "map:arena_cascade"
+  },
+  "arena_cogliacci": {
+    "key": "arena_cogliacci",
+    "name": "科里奥克奇大帐篷",
+    "theme": "首领竞技场",
+    "icon": "map:arena_cogliacci"
+  },
+  "arena_holdout_stadium": {
+    "key": "arena_holdout_stadium",
+    "name": "奇境大竞技场",
+    "theme": "坚守竞技场",
+    "icon": "map:arena_holdout_stadium"
+  },
+  "arena_holdout_bridges": {
+    "key": "arena_holdout_bridges",
+    "name": "坚守双桥竞技场",
+    "theme": "坚守竞技场",
+    "icon": "map:arena_holdout_bridges"
+  },
+  "arena_player_battle": {
+    "key": "arena_player_battle",
+    "name": "大乱斗角斗场",
+    "theme": "奖励赛道",
+    "icon": "map:arena_player_battle"
+  },
+  "arena_twisted_plateau": {
+    "key": "arena_twisted_plateau",
+    "name": "扭曲高原",
+    "theme": "宇宙奇境",
+    "icon": "map:arena_twisted_plateau"
+  },
+  "arena_carnival_town": {
+    "key": "arena_carnival_town",
+    "name": "嘉年华小镇",
+    "theme": "夜魇马戏团",
+    "icon": "map:arena_carnival_town"
+  },
+  "arena_craggy": {
+    "key": "arena_craggy",
+    "name": "嶙峋岩地",
+    "theme": "夜魇马戏团",
+    "icon": "map:arena_craggy"
+  },
+  "arena_cosmic_arena": {
+    "key": "arena_cosmic_arena",
+    "name": "宇宙竞技场",
+    "theme": "宇宙奇境",
+    "icon": "map:arena_cosmic_arena"
+  },
+  "arena_seal_river": {
+    "key": "arena_seal_river",
+    "name": "冰封海豹河",
+    "theme": "宇宙奇境",
+    "icon": "map:arena_seal_river"
+  },
+  "arena_well_station": {
+    "key": "arena_well_station",
+    "name": "异界井站",
+    "theme": "宇宙奇境",
+    "icon": "map:arena_well_station"
+  },
+  "arena_outworld_grove": {
+    "key": "arena_outworld_grove",
+    "name": "异界林苑",
+    "theme": "宇宙奇境",
+    "icon": "map:arena_outworld_grove"
+  },
+  "arenas_waterfalls": {
+    "key": "arenas_waterfalls",
+    "name": "飞瀑峡道",
+    "theme": "天辉沼泽",
+    "icon": "map:arenas_waterfalls"
+  },
+  "arena_lilypads": {
+    "key": "arena_lilypads",
+    "name": "睡莲水道",
+    "theme": "天辉沼泽",
+    "icon": "map:arena_lilypads"
+  },
+  "arena_submerge_city": {
+    "key": "arena_submerge_city",
+    "name": "沉没古城",
+    "theme": "天辉沼泽",
+    "icon": "map:arena_submerge_city"
+  },
+  "arena_tight_rope": {
+    "key": "arena_tight_rope",
+    "name": "高空钢丝赛场",
+    "theme": "奖励赛道",
+    "icon": "map:arena_tight_rope"
+  },
+  "arena_rolling_globe": {
+    "key": "arena_rolling_globe",
+    "name": "滚球浮空圆台",
+    "theme": "奖励赛道",
+    "icon": "map:arena_rolling_globe"
+  },
+  "arena_hero_cannonball": {
+    "key": "arena_hero_cannonball",
+    "name": "英雄炮弹靶场",
+    "theme": "奖励赛道",
+    "icon": "map:arena_hero_cannonball"
+  },
+  "arena_mystery_box": {
+    "key": "arena_mystery_box",
+    "name": "神秘洗牌舞台",
+    "theme": "奖励赛道",
+    "icon": "map:arena_mystery_box"
+  },
+  "arena_autumn_trail": {
+    "key": "arena_autumn_trail",
+    "name": "星秋古道",
+    "theme": "宇宙奇境",
+    "icon": "map:arena_autumn_trail"
+  },
+  "arena_ball_park": {
+    "key": "arena_ball_park",
+    "name": "星界游乐场",
+    "theme": "宇宙奇境",
+    "icon": "map:arena_ball_park"
+  },
+  "arena_love_tunnel": {
+    "key": "arena_love_tunnel",
+    "name": "迷情隧道",
+    "theme": "宇宙奇境",
+    "icon": "map:arena_love_tunnel"
+  },
+  "arena_tentacle_valley": {
+    "key": "arena_tentacle_valley",
+    "name": "触须峡谷",
+    "theme": "宇宙奇境",
+    "icon": "map:arena_tentacle_valley"
+  },
+  "event_unicycle_track": {
+    "key": "event_unicycle_track",
+    "name": "独轮车环形赛道",
+    "theme": "奖励赛道",
+    "icon": "map:event_unicycle_track"
+  }
+}

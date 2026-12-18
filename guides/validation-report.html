@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>全英雄攻略数据校验报告 | 迷乱奇境</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner"><a class="brand" href="../index.html">迷乱奇境 · 本地攻略库</a><nav class="nav"><a href="../index.html">首页</a><a href="../heroes.html">全英雄攻略</a><a href="../data.html">数据目录</a></nav></div></header>
+<main class="page">
+  <section class="hero">
+    <div><span class="pill">Validation Report</span><span class="pill">Build 27487976</span></div>
+    <h1>全英雄攻略数据校验报告</h1>
+  </section>
+  <section class="block" style="margin-top:20px">
+<h1>全英雄攻略数据校验报告</h1>
+<ul class="clean"><li>数据版本：图鉴 Build <code>27487976</code>，dataRevision <code>2f655f39ba2e6c89b8854495</code></li><li>社区输入：<code>raw/nga-guide.txt</code>、<code>raw/nga-guide2.txt</code>（用户提供）</li><li>生成时间：2026-12-18T18:29:47.222Z</li></ul>
+<h2>校验规则</h2>
+<ol class="clean"><li>装备合法性：每个英雄推荐装备必须在图鉴该英雄的 <code>shopItems</code> / <code>antiques</code> / <code>extraAntiques</code> 中，或属于 <code>kind=component</code> 的通用合成配件。</li><li>纪念品合法性：纪念品评分全表只使用该英雄核心/弹性池；专属纪念品按图鉴T0-T3分层。</li><li>技能强化合法性：只从 <code>hero-skill-affixes.json</code> 中该英雄实际存在的词条里筛选。</li><li>参考模型：图鉴38,000金木桩Top10的四件套逐项比对，10位英雄全部一致。</li><li>预算模拟：每关保守收入（截图向下取整100→下调15%→取整50，合计32,500金），按图鉴配方展开装备组件，逐关模拟采购。</li></ol>
+<h2>汇总结果</h2>
+<ul class="clean"><li>英雄总数：<strong>31 / 31</strong></li><li>装备合法性通过：<strong>31 / 31</strong></li><li>逐件装备校验通过：<strong>145 / 145</strong></li><li>保守预算逐关采购模拟可完成：<strong>31 / 31</strong></li><li>含38k参考模型的英雄：<strong>10</strong></li></ul>
+<h2>逐英雄状态</h2>
+<div class="table-wrap"><table><thead><tr><th>英雄</th><th>NGA评级</th><th>定位</th><th>装备合法</th><th>件数</th><th>采购完成</th><th>关13余钱</th><th>38k模型</th></tr></thead><tbody><tr><td>斧王</td><td>A-</td><td>团队前排 / 物理副C</td><td>通过</td><td>5/5</td><td>通过</td><td>7,100</td><td>—</td></tr><tr><td>水晶室女</td><td>B</td><td>法核 / 团队辅助</td><td>通过</td><td>5/5</td><td>通过</td><td>3,025</td><td>—</td></tr><tr><td>黑暗贤者</td><td>A-</td><td>团队功能 / 控制</td><td>通过</td><td>5/5</td><td>通过</td><td>7,475</td><td>—</td></tr><tr><td>矮人直升机</td><td>S-</td><td>远程物理/法系主C</td><td>通过</td><td>4/4</td><td>通过</td><td>11,400</td><td>是</td></tr><tr><td>森海飞霞</td><td>A-</td><td>远程物理主C</td><td>通过</td><td>5/5</td><td>通过</td><td>5,200</td><td>—</td></tr><tr><td>昆卡</td><td>S</td><td>全面核心 / 物理或团队</td><td>通过</td><td>5/5</td><td>通过</td><td>4,675</td><td>—</td></tr><tr><td>军团指挥官</td><td>S+</td><td>近战物理主C</td><td>通过</td><td>5/5</td><td>通过</td><td>5,600</td><td>—</td></tr><tr><td>莉娜</td><td>S-</td><td>法核 / 物理炮台</td><td>通过</td><td>4/4</td><td>通过</td><td>10,825</td><td>是</td></tr><tr><td>伐木机</td><td>A+</td><td>法系输出</td><td>通过</td><td>5/5</td><td>通过</td><td>5,850</td><td>—</td></tr><tr><td>狙击手</td><td>天梯分挂钩</td><td>远程物理主C</td><td>通过</td><td>4/4</td><td>通过</td><td>10,625</td><td>是</td></tr><tr><td>剧毒术士</td><td>A+</td><td>物理/法系双修</td><td>通过</td><td>5/5</td><td>通过</td><td>4,000</td><td>—</td></tr><tr><td>虚无之灵</td><td>S-</td><td>近战法系 / 切入</td><td>通过</td><td>5/5</td><td>通过</td><td>1,950</td><td>—</td></tr><tr><td>凯</td><td>S</td><td>近战物理主C</td><td>通过</td><td>4/4</td><td>通过</td><td>12,625</td><td>是</td></tr><tr><td>朗戈</td><td>B+</td><td>团队辅助</td><td>通过</td><td>5/5</td><td>通过</td><td>7,475</td><td>—</td></tr><tr><td>玛西</td><td>S-</td><td>近战物理核心 / 功能</td><td>通过</td><td>5/5</td><td>通过</td><td>2,550</td><td>—</td></tr><tr><td>米拉娜</td><td>B+</td><td>远程物理主C</td><td>通过</td><td>5/5</td><td>通过</td><td>4,850</td><td>—</td></tr><tr><td>琼英碧灵</td><td>A</td><td>远程核心 / 爆发</td><td>通过</td><td>4/4</td><td>通过</td><td>11,225</td><td>是</td></tr><tr><td>电炎绝手</td><td>S</td><td>远程物理/法系核心</td><td>通过</td><td>4/4</td><td>通过</td><td>10,575</td><td>是</td></tr><tr><td>工程师</td><td>A+</td><td>法系 / 功能输出</td><td>通过</td><td>5/5</td><td>通过</td><td>4,275</td><td>—</td></tr><tr><td>巨魔战将</td><td>S</td><td>近战物理主C</td><td>通过</td><td>4/4</td><td>通过</td><td>12,625</td><td>是</td></tr><tr><td>贝格至友</td><td>A</td><td>智力输出 / 法核</td><td>通过</td><td>5/5</td><td>通过</td><td>8,750</td><td>—</td></tr><tr><td>天穹守望者</td><td>S-</td><td>远程核心 / 法系</td><td>通过</td><td>4/4</td><td>通过</td><td>11,900</td><td>是</td></tr><tr><td>戴泽</td><td>S-</td><td>物理核心 / 团队辅助双修</td><td>通过</td><td>5/5</td><td>通过</td><td>6,100</td><td>—</td></tr><tr><td>祈求者</td><td>S-</td><td>法核 / 多面手</td><td>通过</td><td>4/4</td><td>通过</td><td>12,650</td><td>是</td></tr><tr><td>光之守卫</td><td>A+</td><td>功能法核 / 团队保护</td><td>通过</td><td>5/5</td><td>通过</td><td>7,475</td><td>—</td></tr><tr><td>玛尔斯</td><td>S</td><td>团队控制 / 前排</td><td>通过</td><td>5/5</td><td>通过</td><td>6,200</td><td>—</td></tr><tr><td>神谕者</td><td>B</td><td>团队保人</td><td>通过</td><td>5/5</td><td>通过</td><td>3,025</td><td>—</td></tr><tr><td>裂魂人</td><td>B-</td><td>团队前排 / 控制</td><td>通过</td><td>5/5</td><td>通过</td><td>3,150</td><td>—</td></tr><tr><td>熊战士</td><td>D</td><td>单体攻坚 / 物理主C</td><td>通过</td><td>4/4</td><td>通过</td><td>12,625</td><td>是</td></tr><tr><td>风行者</td><td>S-</td><td>远程物理核心 / 团队风步</td><td>通过</td><td>5/5</td><td>通过</td><td>4,350</td><td>—</td></tr><tr><td>破晓辰星</td><td>S-</td><td>近战物理主C</td><td>通过</td><td>5/5</td><td>通过</td><td>2,550</td><td>—</td></tr></tbody></table></div>
+<h2>重要说明</h2>
+<ul class="clean"><li>NGA评级为主观社区经验，随版本和队伍会变化；不是官方强度榜。</li><li>社区俗称映射：大祭品=瑞斯图尔的奉献，大微光=欺诈师斗篷，大笛子=秘术师铠甲，大假腿=艾莫克之鞋，臂章鞋=莫尔迪基安的护足，推推鞋=原力鞋，大炮=代达罗斯之殇，疯脸鞋=深渊便鞋。</li><li>某些装备配方散件合计与成装售价存在小额差异，采购模拟用“配方差价”补齐；逐关表用于规划，不代表每关必然刷出对应组件。</li><li>光之守卫另有专页 <code>heroes/keeper_of_the_light.html</code>：含大祭品弹性/T5换槽、逐关采购、社区攻略评估。</li><li>所有推荐是规划模型；实际对局需根据掉落、队友阵容和操作调整。</li></ul>
+  </section>
+  <div class="footer"><a href="../index.html">← 返回首页</a> · <a href="../heroes.html">全英雄攻略</a> · <a href="../data.html">数据目录</a></div>
+</main>
+</body>
+</html>

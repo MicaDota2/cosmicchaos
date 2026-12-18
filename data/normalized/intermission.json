@@ -1,0 +1,1216 @@
+{
+  "roundSchedule": [
+    {
+      "round": 1,
+      "name": "关卡 1-1",
+      "act": 1,
+      "kind": "combat",
+      "goldPool": 800,
+      "xpPool": 760,
+      "firstPlaceGold": 0,
+      "shopMaxCost": 1000,
+      "maxAffixLevel": 1,
+      "shrine": true,
+      "scrollVendor": true,
+      "bossElite": false,
+      "crateChickenGold": 500,
+      "fixedNpcs": [
+        "机关钢背兽"
+      ],
+      "scheduledNpcs": [
+        "蛋叔",
+        "拉比克"
+      ],
+      "optionalObjective": false,
+      "encounters": [
+        {
+          "key": "combat_1_melee_clowns",
+          "name": "欢乐大棒槌"
+        },
+        {
+          "key": "combat_1_bubble_frogs",
+          "name": "泡泡正在酝酿"
+        },
+        {
+          "key": "combat_1_cosmic_horrors",
+          "name": "来自大帐篷之外"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "name": "关卡 1-2",
+      "act": 1,
+      "kind": "combat",
+      "goldPool": 1100,
+      "xpPool": 1000,
+      "firstPlaceGold": 0,
+      "shopMaxCost": 2000,
+      "maxAffixLevel": 4,
+      "shrine": true,
+      "scrollVendor": true,
+      "bossElite": false,
+      "crateChickenGold": 750,
+      "fixedNpcs": [
+        "机关钢背兽"
+      ],
+      "scheduledNpcs": [
+        "阿斯摩蒂尔"
+      ],
+      "optionalObjective": true,
+      "encounters": [
+        {
+          "key": "combat_2_ranged_clowns",
+          "name": "吐槽大会"
+        },
+        {
+          "key": "combat_2_stun_frogs",
+          "name": "坐地呱呱"
+        },
+        {
+          "key": "combat_2_cosmic_siphon",
+          "name": "迷失的灵魂"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "name": "关卡 1-3",
+      "act": 1,
+      "kind": "combat",
+      "goldPool": 1500,
+      "xpPool": 1600,
+      "firstPlaceGold": 0,
+      "shopMaxCost": 3000,
+      "maxAffixLevel": 4,
+      "shrine": true,
+      "scrollVendor": true,
+      "bossElite": false,
+      "crateChickenGold": 1050,
+      "fixedNpcs": [
+        "机关钢背兽"
+      ],
+      "scheduledNpcs": [
+        "阿斯摩蒂尔"
+      ],
+      "optionalObjective": true,
+      "encounters": [
+        {
+          "key": "combat_3_giant_clowns",
+          "name": "集体歇斯底里"
+        },
+        {
+          "key": "combat_3_frog_shaman",
+          "name": "怪蛙乱神"
+        },
+        {
+          "key": "combat_3_cosmic_impale",
+          "name": "拼命表演"
+        },
+        {
+          "key": "combat_3_cosmic_tentacle_valley",
+          "name": "宇宙花园"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "name": "第 1 关：终章",
+      "act": 1,
+      "kind": "boss",
+      "goldPool": 2000,
+      "xpPool": 2100,
+      "firstPlaceGold": 0,
+      "shopMaxCost": 3000,
+      "maxAffixLevel": 4,
+      "shrine": true,
+      "scrollVendor": false,
+      "bossElite": true,
+      "crateChickenGold": 1300,
+      "fixedNpcs": [
+        "炸毛怪"
+      ],
+      "scheduledNpcs": [
+        "阿斯摩蒂尔"
+      ],
+      "optionalObjective": false,
+      "encounters": [
+        {
+          "key": "combat_4_pugna_automaton",
+          "name": "拯救你的灵魂"
+        },
+        {
+          "key": "combat_4_tidehunter_automaton",
+          "name": "巨锚管理"
+        },
+        {
+          "key": "combat_4_life_stealer_automaton",
+          "name": "恶魔附身"
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "name": "杂耍表演 1",
+      "act": 1,
+      "kind": "bonus",
+      "goldPool": 0,
+      "xpPool": 0,
+      "firstPlaceGold": 200,
+      "shopMaxCost": 4000,
+      "maxAffixLevel": 4,
+      "shrine": false,
+      "scrollVendor": true,
+      "bossElite": false,
+      "crateChickenGold": 0,
+      "fixedNpcs": [
+        "机关钢背兽"
+      ],
+      "scheduledNpcs": [
+        "阿斯摩蒂尔",
+        "老滑头"
+      ],
+      "optionalObjective": false,
+      "encounters": [
+        {
+          "key": "bonus_unicycle_race",
+          "name": "独轮车大赛"
+        },
+        {
+          "key": "bonus_tight_rope",
+          "name": "平衡表演"
+        },
+        {
+          "key": "bonus_rolling_globe",
+          "name": "环球旅行"
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "name": "关卡 2-1",
+      "act": 2,
+      "kind": "combat",
+      "goldPool": 2000,
+      "xpPool": 2200,
+      "firstPlaceGold": 0,
+      "shopMaxCost": 6000,
+      "maxAffixLevel": 4,
+      "shrine": true,
+      "scrollVendor": true,
+      "bossElite": false,
+      "crateChickenGold": 1850,
+      "fixedNpcs": [
+        "机关钢背兽"
+      ],
+      "scheduledNpcs": [
+        "蛋叔",
+        "阿斯摩蒂尔",
+        "老滑头"
+      ],
+      "optionalObjective": true,
+      "encounters": [
+        {
+          "key": "combat_6_acrobat",
+          "name": "双重猴戏"
+        },
+        {
+          "key": "combat_6_submerge",
+          "name": "惊吓突袭"
+        },
+        {
+          "key": "combat_6_splitting_horrors",
+          "name": "疯狂倍增"
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "name": "关卡 2-2",
+      "act": 2,
+      "kind": "combat",
+      "goldPool": 2250,
+      "xpPool": 2600,
+      "firstPlaceGold": 0,
+      "shopMaxCost": 10000,
+      "maxAffixLevel": 4,
+      "shrine": true,
+      "scrollVendor": true,
+      "bossElite": false,
+      "crateChickenGold": 2100,
+      "fixedNpcs": [
+        "机关钢背兽"
+      ],
+      "scheduledNpcs": [
+        "阿斯摩蒂尔",
+        "复印哥",
+        "老滑头"
+      ],
+      "optionalObjective": true,
+      "encounters": [
+        {
+          "key": "combat_7_pie_catapults",
+          "name": "派对至死"
+        },
+        {
+          "key": "combat_7_broodmother",
+          "name": "蛛丝与毁灭"
+        },
+        {
+          "key": "combat_7_cosmic_ogre_seals",
+          "name": "扑腾客栈"
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "name": "关卡 2-3",
+      "act": 2,
+      "kind": "combat",
+      "goldPool": 2500,
+      "xpPool": 3000,
+      "firstPlaceGold": 0,
+      "shopMaxCost": 10000,
+      "maxAffixLevel": 4,
+      "shrine": true,
+      "scrollVendor": true,
+      "bossElite": false,
+      "crateChickenGold": 2400,
+      "fixedNpcs": [
+        "机关钢背兽"
+      ],
+      "scheduledNpcs": [
+        "阿斯摩蒂尔",
+        "老铁",
+        "复印哥",
+        "老滑头"
+      ],
+      "optionalObjective": true,
+      "encounters": [
+        {
+          "key": "combat_8_jester_archers",
+          "name": "人身弓击"
+        },
+        {
+          "key": "combat_8_frog_mystics",
+          "name": "黑蛙仪式"
+        },
+        {
+          "key": "combat_8_cosmic_tusks",
+          "name": "滚动骨头"
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "name": "第 2 关：终章",
+      "act": 2,
+      "kind": "boss",
+      "goldPool": 3000,
+      "xpPool": 3400,
+      "firstPlaceGold": 0,
+      "shopMaxCost": 10000,
+      "maxAffixLevel": 4,
+      "shrine": true,
+      "scrollVendor": false,
+      "bossElite": true,
+      "crateChickenGold": 2650,
+      "fixedNpcs": [
+        "炸毛怪"
+      ],
+      "scheduledNpcs": [
+        "破烂王",
+        "阿斯摩蒂尔",
+        "老铁",
+        "复印哥",
+        "老滑头"
+      ],
+      "optionalObjective": false,
+      "encounters": [
+        {
+          "key": "combat_9_lich_automaton",
+          "name": "与死亡共舞"
+        },
+        {
+          "key": "combat_9_sven_automaton",
+          "name": "发条砍刀"
+        },
+        {
+          "key": "combat_9_morphling_automaton",
+          "name": "液态金属"
+        }
+      ]
+    },
+    {
+      "round": 10,
+      "name": "杂耍表演 2",
+      "act": 2,
+      "kind": "bonus",
+      "goldPool": 0,
+      "xpPool": 0,
+      "firstPlaceGold": 400,
+      "shopMaxCost": 10000,
+      "maxAffixLevel": 4,
+      "shrine": false,
+      "scrollVendor": true,
+      "bossElite": false,
+      "crateChickenGold": 0,
+      "fixedNpcs": [
+        "机关钢背兽"
+      ],
+      "scheduledNpcs": [
+        "破烂王",
+        "老铁",
+        "复印哥",
+        "老滑头"
+      ],
+      "optionalObjective": false,
+      "encounters": [
+        {
+          "key": "bonus_player_battle",
+          "name": "马戏团大乱斗"
+        },
+        {
+          "key": "bonus_hero_cannonball",
+          "name": "英雄炮弹"
+        },
+        {
+          "key": "bonus_mystery_box",
+          "name": "神秘洗牌"
+        }
+      ]
+    },
+    {
+      "round": 11,
+      "name": "关卡 3-1",
+      "act": 3,
+      "kind": "combat",
+      "goldPool": 3000,
+      "xpPool": 5600,
+      "firstPlaceGold": 0,
+      "shopMaxCost": 10000,
+      "maxAffixLevel": 4,
+      "shrine": true,
+      "scrollVendor": true,
+      "bossElite": false,
+      "crateChickenGold": 3200,
+      "fixedNpcs": [
+        "机关钢背兽"
+      ],
+      "scheduledNpcs": [
+        "破烂王",
+        "老铁",
+        "复印哥"
+      ],
+      "optionalObjective": true,
+      "encounters": [
+        {
+          "key": "combat_11_undying",
+          "name": "墓中有人"
+        },
+        {
+          "key": "combat_11_primal_beast",
+          "name": "傲慢与掠食"
+        },
+        {
+          "key": "combat_11_giga_frog",
+          "name": "蛙池乱斗"
+        }
+      ]
+    },
+    {
+      "round": 12,
+      "name": "关卡 3-2",
+      "act": 3,
+      "kind": "combat",
+      "goldPool": 3500,
+      "xpPool": 6500,
+      "firstPlaceGold": 0,
+      "shopMaxCost": 10000,
+      "maxAffixLevel": 4,
+      "shrine": true,
+      "scrollVendor": true,
+      "bossElite": false,
+      "crateChickenGold": 3450,
+      "fixedNpcs": [
+        "机关钢背兽"
+      ],
+      "scheduledNpcs": [
+        "超绝蛙",
+        "破烂王",
+        "老铁",
+        "复印哥"
+      ],
+      "optionalObjective": true,
+      "encounters": [
+        {
+          "key": "combat_12_clown_confluence",
+          "name": "小丑暴乱"
+        },
+        {
+          "key": "combat_12_cosmic_voids",
+          "name": "杀戮时刻"
+        },
+        {
+          "key": "combat_12_gaolers",
+          "name": "监牢蛙鸣"
+        }
+      ]
+    },
+    {
+      "round": 13,
+      "name": "关卡 3-3",
+      "act": 3,
+      "kind": "combat",
+      "goldPool": 4000,
+      "xpPool": 7500,
+      "firstPlaceGold": 0,
+      "shopMaxCost": 10000,
+      "maxAffixLevel": 4,
+      "shrine": true,
+      "scrollVendor": true,
+      "bossElite": false,
+      "crateChickenGold": 3750,
+      "fixedNpcs": [
+        "机关钢背兽"
+      ],
+      "scheduledNpcs": [
+        "超绝蛙",
+        "破烂王",
+        "老铁",
+        "复印哥"
+      ],
+      "optionalObjective": true,
+      "encounters": [
+        {
+          "key": "combat_13_holdout_stadium",
+          "name": "奇境大屠杀"
+        }
+      ]
+    },
+    {
+      "round": 14,
+      "name": "盛大终场",
+      "act": 3,
+      "kind": "finale",
+      "goldPool": 0,
+      "xpPool": 0,
+      "firstPlaceGold": 0,
+      "shopMaxCost": 10000,
+      "maxAffixLevel": 4,
+      "shrine": false,
+      "scrollVendor": false,
+      "bossElite": false,
+      "crateChickenGold": 4000,
+      "fixedNpcs": [],
+      "scheduledNpcs": [],
+      "optionalObjective": false,
+      "encounters": [
+        {
+          "key": "combat_15_cogliacci",
+          "name": "木偶王"
+        }
+      ]
+    },
+    {
+      "round": 15,
+      "name": "安可",
+      "act": 3,
+      "kind": "finale",
+      "goldPool": 0,
+      "xpPool": 0,
+      "firstPlaceGold": 0,
+      "shopMaxCost": 0,
+      "maxAffixLevel": 4,
+      "shrine": false,
+      "scrollVendor": false,
+      "bossElite": false,
+      "crateChickenGold": 0,
+      "fixedNpcs": [],
+      "scheduledNpcs": [],
+      "optionalObjective": false,
+      "encounters": [
+        {
+          "key": "combat_16_cogliacci_transformed",
+          "name": "返场环节"
+        }
+      ]
+    },
+    {
+      "round": 16,
+      "name": "第 16 关",
+      "act": 3,
+      "kind": "finale",
+      "goldPool": 0,
+      "xpPool": 0,
+      "firstPlaceGold": 0,
+      "shopMaxCost": 0,
+      "maxAffixLevel": 4,
+      "shrine": false,
+      "scrollVendor": false,
+      "bossElite": false,
+      "crateChickenGold": 0,
+      "fixedNpcs": [],
+      "scheduledNpcs": [],
+      "optionalObjective": false,
+      "encounters": [
+        {
+          "key": "combat_15_aghanim",
+          "name": "法师之巅"
+        }
+      ]
+    }
+  ],
+  "rewardRules": {
+    "cogsBonusPctPerDifficulty": 10,
+    "combatGoldSplit": {
+      "endOfRound": 50,
+      "kills": 25,
+      "stars": 25
+    },
+    "combatXpSplit": {
+      "kills": 100,
+      "killTargetPct": 80
+    },
+    "starThresholds": [
+      30,
+      60,
+      90
+    ],
+    "noDeathsBonusPct": 10,
+    "rollOver": {
+      "enabled": true,
+      "reductionPerAscension": 5,
+      "minPct": 75
+    },
+    "shrine": {
+      "duration": "5.0",
+      "maxHpPct": "20",
+      "maxMpPct": "20",
+      "insanityReductionPct": "3",
+      "regenMult": "4",
+      "absentRounds": [
+        5,
+        10,
+        14,
+        15,
+        16
+      ]
+    },
+    "eliteChest": {
+      "gold": 175,
+      "goldPerRound": 10,
+      "variantGold": 80,
+      "tomePrimary": 5,
+      "tomeUniversal": 2,
+      "lives": 1,
+      "weights": [
+        {
+          "label": "纯金钱箱",
+          "weight": 55,
+          "detail": "175 + 10×关数 金钱"
+        },
+        {
+          "label": "属性书",
+          "weight": 15,
+          "detail": "+5 主属性 / +2 全才全属性"
+        },
+        {
+          "label": "金钱 + 随机强化",
+          "weight": 15,
+          "detail": "80 金钱 + 每人 1 枚随机强化"
+        },
+        {
+          "label": "金钱 + 额外生命",
+          "weight": 15,
+          "detail": "80 金钱 + 1 条额外生命"
+        }
+      ]
+    },
+    "affixShop": {
+      "costs": [
+        250,
+        500,
+        800,
+        1200
+      ],
+      "scrollWeights": [
+        60,
+        25,
+        12.5,
+        2.5
+      ],
+      "scrollPriceMult": 2,
+      "tomeStartCost": 500,
+      "tomeEscalatingCost": 500,
+      "lifePrice": 500,
+      "lifeIncreasePerAsc": 100,
+      "lifeMaxPrice": 800,
+      "rerollBaseCosts": [
+        {
+          "rounds": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "cost": 50
+        },
+        {
+          "rounds": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "cost": 125
+        },
+        {
+          "rounds": [
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "cost": 200
+        }
+      ],
+      "rerollStep": 15,
+      "rerollQuad": 5
+    },
+    "lto": {
+      "discountPct": 20,
+      "poolSize": 27,
+      "lateRoundStart": 4,
+      "lateMinCost": 1200,
+      "weights": [
+        {
+          "label": "限定池装备",
+          "weight": 63
+        },
+        {
+          "label": "纪念品",
+          "weight": 13
+        },
+        {
+          "label": "阿哈利姆魔晶",
+          "weight": 15
+        },
+        {
+          "label": "强化升级工具",
+          "weight": 5
+        },
+        {
+          "label": "强化净化工具",
+          "weight": 5
+        }
+      ]
+    },
+    "crateBonusChicken": {
+      "duration": 20,
+      "note": "普通关击碎木箱可能出现逃跑的咯咯鸡（持续 20 秒、移速 500），击杀赏金由 1-1 的 500 金递增至 3-3 的 3,750 金（第 14 关另配置 4,000 金）。"
+    }
+  },
+  "optionalObjectives": {
+    "spawnDelay": 15,
+    "roundWindows": [
+      [
+        2,
+        3
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        11,
+        12,
+        13
+      ]
+    ],
+    "goldFormula": "基础值 250 金，每次完成递增 +250 金",
+    "types": [
+      {
+        "key": "npc_dota_dark_carnival_optional_objective_capture_point_logic",
+        "name": "防守",
+        "icon": "evn:obj_capture",
+        "desc": "站在受困 VIP 附近区域内防守并占领，撑过倒计时即可救出。",
+        "allowLinear": true
+      },
+      {
+        "key": "npc_dota_dark_carnival_optional_objective_escort_logic",
+        "name": "护送",
+        "icon": "evn:obj_escort",
+        "desc": "右键点击 VIP 开启护送，沿途掩护其依次抵达并敲碎每一块水晶。",
+        "allowLinear": false
+      },
+      {
+        "key": "npc_dota_dark_carnival_optional_objective_rescue_logic",
+        "name": "救援",
+        "icon": "evn:obj_rescue",
+        "desc": "直接集火打破封锁 VIP 的水晶牢笼将其救出。",
+        "allowLinear": true
+      },
+      {
+        "key": "npc_dota_dark_carnival_optional_objective_retrieval_logic",
+        "name": "找回失物",
+        "icon": "evn:obj_retrieval",
+        "desc": "右键拾取散落场上的两颗水晶并运回交还给 VIP。",
+        "allowLinear": false
+      },
+      {
+        "key": "npc_dota_dark_carnival_optional_objective_channel_logic",
+        "name": "持续施法",
+        "icon": "evn:obj_channel",
+        "desc": "右键点击场上的两个前哨并完成持续施法，解除封印解放 VIP。",
+        "allowLinear": true
+      },
+      {
+        "key": "npc_dota_dark_carnival_optional_objective_press_logic",
+        "name": "按键",
+        "icon": "evn:obj_press",
+        "desc": "队友协作同时站上所有地面压力按钮即可解救 VIP。",
+        "allowLinear": false
+      }
+    ]
+  },
+  "airlockNpcs": [
+    {
+      "key": "npc_dota_dark_carnival_funhouse_event_npc_funhouse_shopkeeper",
+      "name": "机关钢背兽",
+      "role": "关底商店与限时特惠",
+      "icon": "evn:shopkeeper",
+      "category": "fixed",
+      "categoryLabel": "常驻商店",
+      "spawnChance": 100,
+      "rounds": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13
+      ],
+      "roundsText": "所有普通关与奖励关后",
+      "minAscension": 0,
+      "returnVisit": false,
+      "note": "每次提供 3 件常规商品（含 1 件 8 折折扣）+ 1 件限时特惠（8 折）+ 1 枚附魔卷轴，支持金币刷新（每关首次刷新的基础价格：第 1–4 关 50 金、第 5–9 关 125 金、第 10–14 关 200 金；同一关内继续刷新会递增）。",
+      "options": [
+        {
+          "title": "常规装备与合成配件",
+          "desc": "按当前英雄专属物品池与当前关卡价格上限（1,000 → 10,000 金）刷新，自动提高可合成配方与未购升级权重。"
+        },
+        {
+          "title": "限时特惠槽位",
+          "desc": "享 20% 折扣；权重分配为 限定池装备 63 / 纪念品 13 / 阿哈利姆魔晶 15 / 强化升级工具 5 / 强化净化工具 5。"
+        },
+        {
+          "title": "附魔卷轴与额外生命",
+          "desc": "附魔卷轴随机决定品级。额外生命 500 金起，每提高一级难度增加 100 金，最高 800 金。"
+        }
+      ],
+      "py": "jggbs gdsdyxsth cgzbyhcpj xsthcw fmjzyewsm jiguangangbeishou guandishangdianyuxianshitehui changguizhuangbeiyuhechengpeijian xianshitehuicaowei fumojuanzhouyuewaishengming"
+    },
+    {
+      "key": "npc_dota_dark_carnival_funhouse_event_npc_crumpy_souvenir",
+      "name": "炸毛怪",
+      "role": "选择你的奖励！",
+      "icon": "evn:crumpy",
+      "category": "fixed",
+      "categoryLabel": "开局与终章固定",
+      "spawnChance": 100,
+      "rounds": [
+        0,
+        4,
+        9
+      ],
+      "roundsText": "初始房间、第 1 关终章后、第 2 关终章后",
+      "minAscension": 0,
+      "returnVisit": false,
+      "note": "初始房间赠送免费开局纪念品；击败第 1 幕与第 2 幕终章首领后再次现身，提供纪念品替换与高稀有度纪念品强化。",
+      "options": [
+        {
+          "title": "随机获得一个纪念品",
+          "desc": "从当前英雄主池或弹性纪念品池中随机获取一件纪念品。"
+        },
+        {
+          "title": "置换已有纪念品",
+          "desc": "用当前已持有的某件纪念品交换另一件指定纪念品。"
+        },
+        {
+          "title": "稀有纪念品强化",
+          "desc": "你的一件纪念品的一个随机稀有强化"
+        },
+        {
+          "title": "传奇纪念品强化",
+          "desc": "随机获得一件纪念品的传奇强化"
+        }
+      ],
+      "py": "zmg xzndjl sjhdygjnp zhyyjnp xyjnpqh cqjnpqh zhamaoguai xuanzenidejiangli suijihuodeyigejinianpin zhihuanyiyoujinianpin xiyoujinianpinqianghua chuanqijinianpinqianghua"
+    },
+    {
+      "key": "npc_dota_dark_carnival_funhouse_event_npc_augment_tuner",
+      "name": "老铁",
+      "role": "强化构筑师",
+      "icon": "evn:tuner",
+      "category": "group_pool",
+      "categoryLabel": "4选2 随机池",
+      "spawnChance": 100,
+      "rounds": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "roundsText": "第 8～13 关后",
+      "minAscension": 0,
+      "returnVisit": false,
+      "returnDelay": 0,
+      "note": "属于每局「4 选 2」随机池 NPC。",
+      "options": [
+        {
+          "title": "调整强化",
+          "desc": "把一件物品上的所有强化转化为影响一个随机技能或一件纪念品。稀有度保持不变。"
+        }
+      ],
+      "py": "lt qhgzs tzqh laotie qianghuagouzhushi tiaozhengqianghua"
+    },
+    {
+      "key": "npc_dota_dark_carnival_funhouse_event_npc_augment_smith",
+      "name": "老滑头",
+      "role": "走私贩",
+      "icon": "evn:smith",
+      "category": "group_pool",
+      "categoryLabel": "4选2 随机池",
+      "spawnChance": 100,
+      "rounds": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "roundsText": "第 5～10 关后",
+      "minAscension": 0,
+      "returnVisit": true,
+      "returnDelay": 2,
+      "note": "属于每局「4 选 2」随机池 NPC。",
+      "options": [
+        {
+          "title": "填满强化镶孔",
+          "desc": "把你的物品留给我。2关后我会回来，并且每个空的强化镶孔都会填满。"
+        },
+        {
+          "title": "2 关后回归取件",
+          "desc": "寄放装备在 2 关期间暂离背包；2 关后老滑头重返后台归还装备并填满全部空镶孔。"
+        }
+      ],
+      "py": "lht zsf tmqhxk ghhgqj laohuatou zousifan tianmanqianghuaxiangkong guanhouhuiguiqujian"
+    },
+    {
+      "key": "npc_dota_dark_carnival_funhouse_event_npc_ditto",
+      "name": "复印哥",
+      "role": "强化复制工具",
+      "icon": "evn:ditto",
+      "category": "group_pool",
+      "categoryLabel": "4选2 随机池",
+      "spawnChance": 100,
+      "rounds": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "roundsText": "第 7～13 关后",
+      "minAscension": 0,
+      "returnVisit": false,
+      "returnDelay": 0,
+      "note": "属于每局「4 选 2」随机池 NPC。",
+      "options": [
+        {
+          "title": "复制强化",
+          "desc": "复制物品上的一个随机强化。"
+        }
+      ],
+      "py": "fyg qhfzgj fzqh fuyinge qianghuafuzhigongju fuzhiqianghua"
+    },
+    {
+      "key": "npc_dota_dark_carnival_funhouse_event_npc_life_broker",
+      "name": "阿斯摩蒂尔",
+      "role": "浮士德跳蚤市场",
+      "icon": "evn:life_broker",
+      "category": "group_pool",
+      "categoryLabel": "4选2 随机池",
+      "spawnChance": 100,
+      "rounds": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "roundsText": "第 2～9 关后",
+      "minAscension": 0,
+      "returnVisit": false,
+      "returnDelay": 0,
+      "note": "属于每局「4 选 2」随机池 NPC。",
+      "options": [
+        {
+          "title": "生命换金钱",
+          "desc": "消耗 1 个生命栏位换取高额金钱。"
+        },
+        {
+          "title": "诅咒特价强化",
+          "desc": "商店花费 -10%，但最大魔法值 -15%。"
+        },
+        {
+          "title": "坚毅之件",
+          "desc": "失去 1 个最大生命上限，获得专属防装「坚毅之件」：+1800 最大生命、+40% 魔法抗性、+30% 状态抗性、+10 全属性。"
+        }
+      ],
+      "py": "asmde fsdtzsc smhjq zztjqh jyzj asimodier fushidetiaozaoshichang shengminghuanjinqian zuzhoutejiaqianghua jianyizhijian"
+    },
+    {
+      "key": "npc_dota_dark_carnival_funhouse_event_npc_scrappy",
+      "name": "破烂王",
+      "role": "有东西要丢进废料堆吗？",
+      "icon": "evn:scrappy",
+      "category": "scheduled",
+      "categoryLabel": "固定排期",
+      "spawnChance": 100,
+      "rounds": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "roundsText": "第 9～13 关后",
+      "minAscension": 0,
+      "returnVisit": false,
+      "returnDelay": 0,
+      "note": "每局 100% 在第 9～13 关后排期出现。",
+      "options": [
+        {
+          "title": "报废物品",
+          "desc": "提取物品上所有的强化，但是该物品会在此过程中被摧毁。"
+        }
+      ],
+      "py": "plw ydxydjfldm bfwp polanwang youdongxiyaodiujinfeiliaoduima baofeiwupin"
+    },
+    {
+      "key": "npc_dota_dark_carnival_funhouse_event_npc_doozy",
+      "name": "超绝蛙",
+      "role": "舔到什么，就拿什么！",
+      "icon": "evn:doozy",
+      "category": "scheduled",
+      "categoryLabel": "固定排期",
+      "spawnChance": 100,
+      "rounds": [
+        12,
+        13
+      ],
+      "roundsText": "第 12 关后、第 13 关后",
+      "minAscension": 0,
+      "returnVisit": false,
+      "returnDelay": 0,
+      "note": "每局 100% 在第 12～13 关后排期出现。",
+      "options": [
+        {
+          "title": "+1 物品充能强化",
+          "desc": "获得「物品额外充能」镶嵌词条，为主动装备增加额外使用次数。"
+        },
+        {
+          "title": "强化增幅",
+          "desc": "获得「强化增幅」镶嵌词条，按比例放大同一物品上所有其他强化的数值威力。"
+        }
+      ],
+      "py": "cjw tdsm jnsm wpcnqh qhzf chaojuewa tiandaoshenme jiunashenme wupinchongnengqianghua qianghuazengfu"
+    },
+    {
+      "key": "npc_dota_dark_carnival_funhouse_event_npc_egg_keeper",
+      "name": "蛋叔",
+      "role": "我有个任务要交给你",
+      "icon": "evn:egg_keeper",
+      "category": "scheduled",
+      "categoryLabel": "条件排期",
+      "spawnChance": 50,
+      "rounds": [
+        1,
+        6
+      ],
+      "roundsText": "第 1 关后、第 6 关后",
+      "minAscension": 1,
+      "returnVisit": true,
+      "returnDelay": 0,
+      "note": "首次可出现窗口为第 1 或第 6 关后（50% 几率，难度 2 及以上）。",
+      "options": [
+        {
+          "title": "拿走蛋",
+          "desc": "占 1 格物品栏并使受到的所有治疗效果降低 25%；持有者阵亡则蛋立刻破碎。活着击败下个首领后交还，全队每人获得赏金。"
+        },
+        {
+          "title": "翻倍或零蛋",
+          "desc": "第 1 关后接蛋并带过第 1 幕终章时，可选择继续押注带过第 2 幕终章首领：成功后全队获得翻倍赏金并解锁成就，中途阵亡碎蛋则无奖励。"
+        }
+      ],
+      "py": "ds wygrwyjgn nzd fbhld danshu woyougerenwuyaojiaogeini nazoudan fanbeihuolingdan"
+    }
+  ],
+  "vipNpcs": [
+    {
+      "key": "npc_dota_dark_carnival_funhouse_event_npc_scroll_dealer",
+      "name": "波戈",
+      "tagline": "谢谢你救了我！ 这些东西里总有一件适合你：",
+      "icon": "evn:vip_scroll",
+      "options": [
+        {
+          "title": "随机强化",
+          "desc": "获得一个随机稀有度的随机强化。"
+        },
+        {
+          "title": "强化升级工具",
+          "desc": "获得一个可以将强化提升1级稀有度的工具。"
+        }
+      ],
+      "py": "bg xxnjlw zxdxlzyyjshn sjqh qhsjgj boge xiexienijiulewo zhexiedongxilizongyouyijianshiheni suijiqianghua qianghuashengjigongju"
+    },
+    {
+      "key": "npc_dota_dark_carnival_funhouse_event_npc_tubby",
+      "name": "肥仔",
+      "tagline": "谢谢你救了我！ 这是一个超大的奖励：",
+      "icon": "evn:vip_tubby",
+      "options": [
+        {
+          "title": "长大强化",
+          "desc": "获得25%最大生命值但损失15移动速度",
+          "eventRef": "长大"
+        },
+        {
+          "title": "缩小强化",
+          "desc": "获得65移动速度但损失10%最大生命值",
+          "eventRef": "缩小"
+        },
+        {
+          "title": "拿走金钱",
+          "desc": "按本局可选目标进度领取金钱（配置基础值 250 金、每次完成增量 +250 金）。"
+        }
+      ],
+      "py": "fz xxnjlw zsygcddjl zdqh sxqh nzjq feizai xiexienijiulewo zheshiyigechaodadejiangli zhangdaqianghua suoxiaoqianghua nazoujinqian"
+    },
+    {
+      "key": "npc_dota_dark_carnival_funhouse_event_npc_ogre_magi",
+      "name": "福尔图娜",
+      "tagline": "谢谢你救了我！ 试试运气吗？",
+      "icon": "evn:vip_ogre",
+      "options": [
+        {
+          "title": "稳妥选项",
+          "desc": "获得300金钱。"
+        },
+        {
+          "title": "搏一搏宝箱",
+          "desc": "随机获得100到1000金钱。"
+        }
+      ],
+      "py": "fetn xxnjlw ssyqm wtxx bybbx fuertuna xiexienijiulewo shishiyunqima wentuoxuanxiang boyibobaoxiang"
+    },
+    {
+      "key": "npc_dota_dark_carnival_funhouse_event_npc_tonko",
+      "name": "憨包",
+      "tagline": "感谢你救了我！ 想要奖励吗？",
+      "icon": "evn:vip_tonko",
+      "options": [
+        {
+          "title": "冷却时间减少强化",
+          "desc": "获得9%冷却时间减少，但失去30作用范围"
+        },
+        {
+          "title": "作用范围强化",
+          "desc": "获得65作用范围，但失去8%冷却时间减少"
+        },
+        {
+          "title": "拿走金钱",
+          "desc": "按本局可选目标进度领取金钱（配置基础值 250 金、每次完成增量 +250 金）。"
+        }
+      ],
+      "py": "hb gxnjlw xyjlm lqsjjsqh zyfwqh nzjq hanbao ganxienijiulewo xiangyaojianglima lengqueshijianjianshaoqianghua zuoyongfanweiqianghua nazoujinqian"
+    },
+    {
+      "key": "npc_dota_dark_carnival_funhouse_event_npc_bashy",
+      "name": "斯小达",
+      "tagline": "谢谢你救了我！ 这是一个超棒的奖励：",
+      "icon": "evn:vip_bashy",
+      "options": [
+        {
+          "title": "玻璃大炮强化",
+          "desc": "造成的伤害提升10%，但是受到的伤害增加10%"
+        },
+        {
+          "title": "拿走金钱",
+          "desc": "按本局可选目标进度领取金钱（配置基础值 250 金、每次完成增量 +250 金）。"
+        }
+      ],
+      "py": "sxd xxnjlw zsygcbdjl bldpqh nzjq sixiaoda xiexienijiulewo zheshiyigechaobangdejiangli bolidapaoqianghua nazoujinqian"
+    },
+    {
+      "key": "npc_dota_dark_carnival_funhouse_event_npc_splashy",
+      "name": "斯小拉",
+      "tagline": "谢谢你救了我！ 这是一个丰厚的奖励：",
+      "icon": "evn:vip_splashy",
+      "options": [
+        {
+          "title": "深潜强化",
+          "desc": "随机获得30点某项属性，并失去20点的另一项属性"
+        },
+        {
+          "title": "浅溅强化",
+          "desc": "随机获得10点某项属性，并失去5点的另一项属性"
+        },
+        {
+          "title": "拿走金钱",
+          "desc": "按本局可选目标进度领取金钱（配置基础值 250 金、每次完成增量 +250 金）。"
+        }
+      ],
+      "py": "sxl xxnjlw zsygfhdjl sqqh qjqh nzjq sixiaola xiexienijiulewo zheshiyigefenghoudejiangli shenqianqianghua qianjianqianghua nazoujinqian"
+    },
+    {
+      "key": "npc_dota_dark_carnival_funhouse_event_npc_zappy",
+      "name": "闪闪",
+      "tagline": "谢谢你救了我！ 这是一个闪亮的奖励：",
+      "icon": "evn:vip_zappy",
+      "options": [
+        {
+          "title": "技能增强强化",
+          "desc": "获得8%技能增强"
+        },
+        {
+          "title": "魔法抗性强化",
+          "desc": "获得15%魔法抗性"
+        },
+        {
+          "title": "拿走金钱",
+          "desc": "按本局可选目标进度领取金钱（配置基础值 250 金、每次完成增量 +250 金）。"
+        }
+      ],
+      "py": "ss xxnjlw zsygsldjl jnzqqh mfkxqh nzjq shanshan xiexienijiulewo zheshiyigeshanliangdejiangli jinengzengqiangqianghua mofakangxingqianghua nazoujinqian"
+    }
+  ]
+}

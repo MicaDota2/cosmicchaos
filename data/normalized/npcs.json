@@ -1,0 +1,450 @@
+[
+  {
+    "key": "npc_dota_dark_carnival_funhouse_event_npc_funhouse_shopkeeper",
+    "name": "机关钢背兽",
+    "role": "关底商店与限时特惠",
+    "icon": "evn:shopkeeper",
+    "category": "fixed",
+    "categoryLabel": "常驻商店",
+    "spawnChance": 100,
+    "rounds": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+    ],
+    "roundsText": "所有普通关与奖励关后",
+    "minAscension": 0,
+    "returnVisit": false,
+    "note": "每次提供 3 件常规商品（含 1 件 8 折折扣）+ 1 件限时特惠（8 折）+ 1 枚附魔卷轴，支持金币刷新（每关首次刷新的基础价格：第 1–4 关 50 金、第 5–9 关 125 金、第 10–14 关 200 金；同一关内继续刷新会递增）。",
+    "options": [
+      {
+        "title": "常规装备与合成配件",
+        "desc": "按当前英雄专属物品池与当前关卡价格上限（1,000 → 10,000 金）刷新，自动提高可合成配方与未购升级权重。"
+      },
+      {
+        "title": "限时特惠槽位",
+        "desc": "享 20% 折扣；权重分配为 限定池装备 63 / 纪念品 13 / 阿哈利姆魔晶 15 / 强化升级工具 5 / 强化净化工具 5。"
+      },
+      {
+        "title": "附魔卷轴与额外生命",
+        "desc": "附魔卷轴随机决定品级。额外生命 500 金起，每提高一级难度增加 100 金，最高 800 金。"
+      }
+    ],
+    "py": "jggbs gdsdyxsth cgzbyhcpj xsthcw fmjzyewsm jiguangangbeishou guandishangdianyuxianshitehui changguizhuangbeiyuhechengpeijian xianshitehuicaowei fumojuanzhouyuewaishengming",
+    "group": "airlock"
+  },
+  {
+    "key": "npc_dota_dark_carnival_funhouse_event_npc_crumpy_souvenir",
+    "name": "炸毛怪",
+    "role": "选择你的奖励！",
+    "icon": "evn:crumpy",
+    "category": "fixed",
+    "categoryLabel": "开局与终章固定",
+    "spawnChance": 100,
+    "rounds": [
+      0,
+      4,
+      9
+    ],
+    "roundsText": "初始房间、第 1 关终章后、第 2 关终章后",
+    "minAscension": 0,
+    "returnVisit": false,
+    "note": "初始房间赠送免费开局纪念品；击败第 1 幕与第 2 幕终章首领后再次现身，提供纪念品替换与高稀有度纪念品强化。",
+    "options": [
+      {
+        "title": "随机获得一个纪念品",
+        "desc": "从当前英雄主池或弹性纪念品池中随机获取一件纪念品。"
+      },
+      {
+        "title": "置换已有纪念品",
+        "desc": "用当前已持有的某件纪念品交换另一件指定纪念品。"
+      },
+      {
+        "title": "稀有纪念品强化",
+        "desc": "你的一件纪念品的一个随机稀有强化"
+      },
+      {
+        "title": "传奇纪念品强化",
+        "desc": "随机获得一件纪念品的传奇强化"
+      }
+    ],
+    "py": "zmg xzndjl sjhdygjnp zhyyjnp xyjnpqh cqjnpqh zhamaoguai xuanzenidejiangli suijihuodeyigejinianpin zhihuanyiyoujinianpin xiyoujinianpinqianghua chuanqijinianpinqianghua",
+    "group": "airlock"
+  },
+  {
+    "key": "npc_dota_dark_carnival_funhouse_event_npc_augment_tuner",
+    "name": "老铁",
+    "role": "强化构筑师",
+    "icon": "evn:tuner",
+    "category": "group_pool",
+    "categoryLabel": "4选2 随机池",
+    "spawnChance": 100,
+    "rounds": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "roundsText": "第 8～13 关后",
+    "minAscension": 0,
+    "returnVisit": false,
+    "returnDelay": 0,
+    "note": "属于每局「4 选 2」随机池 NPC。",
+    "options": [
+      {
+        "title": "调整强化",
+        "desc": "把一件物品上的所有强化转化为影响一个随机技能或一件纪念品。稀有度保持不变。"
+      }
+    ],
+    "py": "lt qhgzs tzqh laotie qianghuagouzhushi tiaozhengqianghua",
+    "group": "airlock"
+  },
+  {
+    "key": "npc_dota_dark_carnival_funhouse_event_npc_augment_smith",
+    "name": "老滑头",
+    "role": "走私贩",
+    "icon": "evn:smith",
+    "category": "group_pool",
+    "categoryLabel": "4选2 随机池",
+    "spawnChance": 100,
+    "rounds": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "roundsText": "第 5～10 关后",
+    "minAscension": 0,
+    "returnVisit": true,
+    "returnDelay": 2,
+    "note": "属于每局「4 选 2」随机池 NPC。",
+    "options": [
+      {
+        "title": "填满强化镶孔",
+        "desc": "把你的物品留给我。2关后我会回来，并且每个空的强化镶孔都会填满。"
+      },
+      {
+        "title": "2 关后回归取件",
+        "desc": "寄放装备在 2 关期间暂离背包；2 关后老滑头重返后台归还装备并填满全部空镶孔。"
+      }
+    ],
+    "py": "lht zsf tmqhxk ghhgqj laohuatou zousifan tianmanqianghuaxiangkong guanhouhuiguiqujian",
+    "group": "airlock"
+  },
+  {
+    "key": "npc_dota_dark_carnival_funhouse_event_npc_ditto",
+    "name": "复印哥",
+    "role": "强化复制工具",
+    "icon": "evn:ditto",
+    "category": "group_pool",
+    "categoryLabel": "4选2 随机池",
+    "spawnChance": 100,
+    "rounds": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "roundsText": "第 7～13 关后",
+    "minAscension": 0,
+    "returnVisit": false,
+    "returnDelay": 0,
+    "note": "属于每局「4 选 2」随机池 NPC。",
+    "options": [
+      {
+        "title": "复制强化",
+        "desc": "复制物品上的一个随机强化。"
+      }
+    ],
+    "py": "fyg qhfzgj fzqh fuyinge qianghuafuzhigongju fuzhiqianghua",
+    "group": "airlock"
+  },
+  {
+    "key": "npc_dota_dark_carnival_funhouse_event_npc_life_broker",
+    "name": "阿斯摩蒂尔",
+    "role": "浮士德跳蚤市场",
+    "icon": "evn:life_broker",
+    "category": "group_pool",
+    "categoryLabel": "4选2 随机池",
+    "spawnChance": 100,
+    "rounds": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "roundsText": "第 2～9 关后",
+    "minAscension": 0,
+    "returnVisit": false,
+    "returnDelay": 0,
+    "note": "属于每局「4 选 2」随机池 NPC。",
+    "options": [
+      {
+        "title": "生命换金钱",
+        "desc": "消耗 1 个生命栏位换取高额金钱。"
+      },
+      {
+        "title": "诅咒特价强化",
+        "desc": "商店花费 -10%，但最大魔法值 -15%。"
+      },
+      {
+        "title": "坚毅之件",
+        "desc": "失去 1 个最大生命上限，获得专属防装「坚毅之件」：+1800 最大生命、+40% 魔法抗性、+30% 状态抗性、+10 全属性。"
+      }
+    ],
+    "py": "asmde fsdtzsc smhjq zztjqh jyzj asimodier fushidetiaozaoshichang shengminghuanjinqian zuzhoutejiaqianghua jianyizhijian",
+    "group": "airlock"
+  },
+  {
+    "key": "npc_dota_dark_carnival_funhouse_event_npc_scrappy",
+    "name": "破烂王",
+    "role": "有东西要丢进废料堆吗？",
+    "icon": "evn:scrappy",
+    "category": "scheduled",
+    "categoryLabel": "固定排期",
+    "spawnChance": 100,
+    "rounds": [
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "roundsText": "第 9～13 关后",
+    "minAscension": 0,
+    "returnVisit": false,
+    "returnDelay": 0,
+    "note": "每局 100% 在第 9～13 关后排期出现。",
+    "options": [
+      {
+        "title": "报废物品",
+        "desc": "提取物品上所有的强化，但是该物品会在此过程中被摧毁。"
+      }
+    ],
+    "py": "plw ydxydjfldm bfwp polanwang youdongxiyaodiujinfeiliaoduima baofeiwupin",
+    "group": "airlock"
+  },
+  {
+    "key": "npc_dota_dark_carnival_funhouse_event_npc_doozy",
+    "name": "超绝蛙",
+    "role": "舔到什么，就拿什么！",
+    "icon": "evn:doozy",
+    "category": "scheduled",
+    "categoryLabel": "固定排期",
+    "spawnChance": 100,
+    "rounds": [
+      12,
+      13
+    ],
+    "roundsText": "第 12 关后、第 13 关后",
+    "minAscension": 0,
+    "returnVisit": false,
+    "returnDelay": 0,
+    "note": "每局 100% 在第 12～13 关后排期出现。",
+    "options": [
+      {
+        "title": "+1 物品充能强化",
+        "desc": "获得「物品额外充能」镶嵌词条，为主动装备增加额外使用次数。"
+      },
+      {
+        "title": "强化增幅",
+        "desc": "获得「强化增幅」镶嵌词条，按比例放大同一物品上所有其他强化的数值威力。"
+      }
+    ],
+    "py": "cjw tdsm jnsm wpcnqh qhzf chaojuewa tiandaoshenme jiunashenme wupinchongnengqianghua qianghuazengfu",
+    "group": "airlock"
+  },
+  {
+    "key": "npc_dota_dark_carnival_funhouse_event_npc_egg_keeper",
+    "name": "蛋叔",
+    "role": "我有个任务要交给你",
+    "icon": "evn:egg_keeper",
+    "category": "scheduled",
+    "categoryLabel": "条件排期",
+    "spawnChance": 50,
+    "rounds": [
+      1,
+      6
+    ],
+    "roundsText": "第 1 关后、第 6 关后",
+    "minAscension": 1,
+    "returnVisit": true,
+    "returnDelay": 0,
+    "note": "首次可出现窗口为第 1 或第 6 关后（50% 几率，难度 2 及以上）。",
+    "options": [
+      {
+        "title": "拿走蛋",
+        "desc": "占 1 格物品栏并使受到的所有治疗效果降低 25%；持有者阵亡则蛋立刻破碎。活着击败下个首领后交还，全队每人获得赏金。"
+      },
+      {
+        "title": "翻倍或零蛋",
+        "desc": "第 1 关后接蛋并带过第 1 幕终章时，可选择继续押注带过第 2 幕终章首领：成功后全队获得翻倍赏金并解锁成就，中途阵亡碎蛋则无奖励。"
+      }
+    ],
+    "py": "ds wygrwyjgn nzd fbhld danshu woyougerenwuyaojiaogeini nazoudan fanbeihuolingdan",
+    "group": "airlock"
+  },
+  {
+    "key": "npc_dota_dark_carnival_funhouse_event_npc_scroll_dealer",
+    "name": "波戈",
+    "tagline": "谢谢你救了我！ 这些东西里总有一件适合你：",
+    "icon": "evn:vip_scroll",
+    "options": [
+      {
+        "title": "随机强化",
+        "desc": "获得一个随机稀有度的随机强化。"
+      },
+      {
+        "title": "强化升级工具",
+        "desc": "获得一个可以将强化提升1级稀有度的工具。"
+      }
+    ],
+    "py": "bg xxnjlw zxdxlzyyjshn sjqh qhsjgj boge xiexienijiulewo zhexiedongxilizongyouyijianshiheni suijiqianghua qianghuashengjigongju",
+    "group": "vip"
+  },
+  {
+    "key": "npc_dota_dark_carnival_funhouse_event_npc_tubby",
+    "name": "肥仔",
+    "tagline": "谢谢你救了我！ 这是一个超大的奖励：",
+    "icon": "evn:vip_tubby",
+    "options": [
+      {
+        "title": "长大强化",
+        "desc": "获得25%最大生命值但损失15移动速度",
+        "eventRef": "长大"
+      },
+      {
+        "title": "缩小强化",
+        "desc": "获得65移动速度但损失10%最大生命值",
+        "eventRef": "缩小"
+      },
+      {
+        "title": "拿走金钱",
+        "desc": "按本局可选目标进度领取金钱（配置基础值 250 金、每次完成增量 +250 金）。"
+      }
+    ],
+    "py": "fz xxnjlw zsygcddjl zdqh sxqh nzjq feizai xiexienijiulewo zheshiyigechaodadejiangli zhangdaqianghua suoxiaoqianghua nazoujinqian",
+    "group": "vip"
+  },
+  {
+    "key": "npc_dota_dark_carnival_funhouse_event_npc_ogre_magi",
+    "name": "福尔图娜",
+    "tagline": "谢谢你救了我！ 试试运气吗？",
+    "icon": "evn:vip_ogre",
+    "options": [
+      {
+        "title": "稳妥选项",
+        "desc": "获得300金钱。"
+      },
+      {
+        "title": "搏一搏宝箱",
+        "desc": "随机获得100到1000金钱。"
+      }
+    ],
+    "py": "fetn xxnjlw ssyqm wtxx bybbx fuertuna xiexienijiulewo shishiyunqima wentuoxuanxiang boyibobaoxiang",
+    "group": "vip"
+  },
+  {
+    "key": "npc_dota_dark_carnival_funhouse_event_npc_tonko",
+    "name": "憨包",
+    "tagline": "感谢你救了我！ 想要奖励吗？",
+    "icon": "evn:vip_tonko",
+    "options": [
+      {
+        "title": "冷却时间减少强化",
+        "desc": "获得9%冷却时间减少，但失去30作用范围"
+      },
+      {
+        "title": "作用范围强化",
+        "desc": "获得65作用范围，但失去8%冷却时间减少"
+      },
+      {
+        "title": "拿走金钱",
+        "desc": "按本局可选目标进度领取金钱（配置基础值 250 金、每次完成增量 +250 金）。"
+      }
+    ],
+    "py": "hb gxnjlw xyjlm lqsjjsqh zyfwqh nzjq hanbao ganxienijiulewo xiangyaojianglima lengqueshijianjianshaoqianghua zuoyongfanweiqianghua nazoujinqian",
+    "group": "vip"
+  },
+  {
+    "key": "npc_dota_dark_carnival_funhouse_event_npc_bashy",
+    "name": "斯小达",
+    "tagline": "谢谢你救了我！ 这是一个超棒的奖励：",
+    "icon": "evn:vip_bashy",
+    "options": [
+      {
+        "title": "玻璃大炮强化",
+        "desc": "造成的伤害提升10%，但是受到的伤害增加10%"
+      },
+      {
+        "title": "拿走金钱",
+        "desc": "按本局可选目标进度领取金钱（配置基础值 250 金、每次完成增量 +250 金）。"
+      }
+    ],
+    "py": "sxd xxnjlw zsygcbdjl bldpqh nzjq sixiaoda xiexienijiulewo zheshiyigechaobangdejiangli bolidapaoqianghua nazoujinqian",
+    "group": "vip"
+  },
+  {
+    "key": "npc_dota_dark_carnival_funhouse_event_npc_splashy",
+    "name": "斯小拉",
+    "tagline": "谢谢你救了我！ 这是一个丰厚的奖励：",
+    "icon": "evn:vip_splashy",
+    "options": [
+      {
+        "title": "深潜强化",
+        "desc": "随机获得30点某项属性，并失去20点的另一项属性"
+      },
+      {
+        "title": "浅溅强化",
+        "desc": "随机获得10点某项属性，并失去5点的另一项属性"
+      },
+      {
+        "title": "拿走金钱",
+        "desc": "按本局可选目标进度领取金钱（配置基础值 250 金、每次完成增量 +250 金）。"
+      }
+    ],
+    "py": "sxl xxnjlw zsygfhdjl sqqh qjqh nzjq sixiaola xiexienijiulewo zheshiyigefenghoudejiangli shenqianqianghua qianjianqianghua nazoujinqian",
+    "group": "vip"
+  },
+  {
+    "key": "npc_dota_dark_carnival_funhouse_event_npc_zappy",
+    "name": "闪闪",
+    "tagline": "谢谢你救了我！ 这是一个闪亮的奖励：",
+    "icon": "evn:vip_zappy",
+    "options": [
+      {
+        "title": "技能增强强化",
+        "desc": "获得8%技能增强"
+      },
+      {
+        "title": "魔法抗性强化",
+        "desc": "获得15%魔法抗性"
+      },
+      {
+        "title": "拿走金钱",
+        "desc": "按本局可选目标进度领取金钱（配置基础值 250 金、每次完成增量 +250 金）。"
+      }
+    ],
+    "py": "ss xxnjlw zsygsldjl jnzqqh mfkxqh nzjq shanshan xiexienijiulewo zheshiyigeshanliangdejiangli jinengzengqiangqianghua mofakangxingqianghua nazoujinqian",
+    "group": "vip"
+  }
+]

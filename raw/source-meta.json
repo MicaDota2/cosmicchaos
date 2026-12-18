@@ -1,0 +1,31 @@
+{
+  "sourceUrl": "https://dota2.tydesc.com/#view=hero&hero=光之守卫",
+  "site": "https://dota2.tydesc.com/",
+  "fetchedAt": "2026-12-18T17:52:16.427Z",
+  "httpStatus": 200,
+  "pageTitle": "迷乱奇境强化图鉴",
+  "dataRevision": "2f655f39ba2e6c89b8854495",
+  "clientBuildId": "27487976",
+  "sourcePageBytes": 2947117,
+  "sourcePageSha256": "26ed30450e46b83c7e11fb204e98f71d3f51e2c32d68d0f1da8b2a7550f5098d",
+  "notes": "原始页面为单文件内嵌 codex-data JSON；此目录保留原样以便复核。",
+  "feedbackSources": [
+    {
+      "label": "NGA论坛全英雄N5攻略（用户提供）",
+      "localPath": "raw/nga-guide.txt",
+      "bytes": 5903,
+      "sha256": "bf6ad6a3a14f0e36b593cfa71c4a86ac09f251b4c6dfc6ece63238bf8c81f2fa",
+      "addedAt": "2026-12-18T18:04:15.620Z",
+      "note": "玩家经验帖，非官方数据；用于校正N5环境下的出装与生存思路。"
+    },
+    {
+      "label": "NGA全英雄N5攻略2（用户提供）",
+      "localPath": "raw/nga-guide2.txt",
+      "bytes": 14565,
+      "sha256": "f0d064fca95ad45e67f9885c8f82e771e8ada67affadad55b1de55d3b12528c0",
+      "addedAt": "2026-12-18T18:19:46.052Z",
+      "note": "按31英雄给出评级、定位、纪念品和流派经验；用于全英雄攻略的第二来源。"
+    }
+  ],
+  "deploymentNote": "GitHub Pages 部署：本地路径字段已移除，仅保留站内相对路径。"
+}

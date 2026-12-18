@@ -1,0 +1,127 @@
+{
+  "sourceBuild": "27487976",
+  "dataRevision": "2f655f39ba2e6c89b8854495",
+  "counts": {
+    "heroes": 31,
+    "equipment": 209,
+    "souvenirs": 184,
+    "souvenirAffixes": 238,
+    "heroSkillAffixes": 556,
+    "socketAffixes": 5,
+    "itemsTotal": 1153,
+    "stages": 36,
+    "bosses": 9,
+    "bonusRounds": 7,
+    "rounds": 16,
+    "npcs": 16,
+    "hiddenMechanicsSections": 13
+  },
+  "files": [
+    "_manifest.json",
+    "blessings-tree.json",
+    "bonus-rounds.json",
+    "bosses.json",
+    "enemy-units.json",
+    "equipment-index.json",
+    "game-updates.json",
+    "hero-pools.json",
+    "hero-skill-affixes.json",
+    "heroes-index.json",
+    "hidden-mechanics.json",
+    "intermission.json",
+    "items-by-category.json",
+    "kotl-n5-solo-plan.json",
+    "maps.json",
+    "mechanics.json",
+    "npcs.json",
+    "round-schedule.json",
+    "socket-affixes.json",
+    "souvenir-affixes.json",
+    "souvenirs.json",
+    "stages.json"
+  ],
+  "tables": [
+    "attack-damage-dps-quality.csv",
+    "attack-damage-items.csv",
+    "bosses.csv",
+    "equipment.csv",
+    "hero-guides-summary.csv",
+    "hero-pools.csv",
+    "hero-skill-affixes.csv",
+    "kotl-n5-affix-priority.csv",
+    "kotl-n5-buy-plan.csv",
+    "kotl-n5-final-build.csv",
+    "kotl-n5-no-ristul-build.csv",
+    "kotl-n5-ristul-swap.csv",
+    "kotl-n5-souvenir-ranking.csv",
+    "npcs.csv",
+    "round-schedule.csv",
+    "souvenir-affixes.csv",
+    "souvenirs.csv",
+    "stages.csv"
+  ],
+  "sitePages": [
+    "index.html",
+    "heroes.html",
+    "heroes/*.html (31)",
+    "data.html"
+  ],
+  "guidePlans": [
+    "kotl-n5-solo-plan.json"
+  ],
+  "generatedAt": "2026-12-18T18:43:42.428Z",
+  "communitySources": [
+    "raw/nga-guide.txt",
+    "guides/nga-guide-review.md"
+  ],
+  "kotlBudget": {
+    "method": "floor100 then *0.85 then floor50",
+    "plannedTotal": 32500,
+    "fixedCoreCost": 25025,
+    "remainingForUpgrades": 7475
+  },
+  "ristulFlex": {
+    "T5": "秘术师铠甲",
+    "teamHasRistulTotal": 29475,
+    "teamNoRistulTotal": 25025,
+    "fallbackT5": "黑皇杖（预算紧/没出时）"
+  },
+  "guides": {
+    "total": 31,
+    "individualJson": "data/normalized/hero-guides/*.json",
+    "indexHtml": "heroes.html",
+    "summaryCsv": "data/tables/hero-guides-summary.csv",
+    "legalPassed": 31,
+    "referenceModels": 10,
+    "validationJson": "data/normalized/hero-guides/_validation.json",
+    "validationReport": "guides/validation-report.md",
+    "details": "每页含独立分析、全部可用纪念品评分排序、逐关采购模拟、技能/纪念品强化优先级、N5红线",
+    "purchaseSimulationPassed": 31
+  },
+  "pages": [
+    "index.html",
+    "heroes.html",
+    "heroes/*.html (31)",
+    "data.html"
+  ],
+  "attackDps": {
+    "homepageSection": "index.html#attack-dps",
+    "script": "assets/attack-dps.js",
+    "data": "data/normalized/attack-damage-augment-table.json",
+    "table": "data/tables/attack-damage-items.csv",
+    "snapshot": "data/tables/attack-damage-dps-quality.csv",
+    "defaultAssumption": "普通25%基础属性、无强化增幅、近战、其他攻击力200、统一攻速1.00次/秒、0甲0魔抗"
+  },
+  "deployment": {
+    "target": "GitHub Pages",
+    "siteRoot": "midway-codex",
+    "suggestedRepo": "MicaDota2/cosmicchaos",
+    "projectPagesUrl": "https://micadota2.github.io/cosmicchaos/",
+    "exactIntegrationUrl": "https://www.omgdota.com/cosmicchaos/",
+    "exactIntegrationMethod": "将 midway-codex 复制为 homepage 仓库下的 cosmicchaos/ 子目录，并更新 homepage 的 _includes/header.html 与 footer.html",
+    "integrationDir": "homepage-integration/",
+    "nojekyll": true,
+    "rootRedirectForWorkspaceDeploy": true,
+    "relativeLinksOnly": true
+  }
+}

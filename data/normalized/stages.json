@@ -1,0 +1,3762 @@
+[
+  {
+    "key": "combat_1_cosmic_horrors",
+    "name": "来自大帐篷之外",
+    "round": 1,
+    "roundName": "关卡 1-1",
+    "act": 1,
+    "faction": "宇宙",
+    "duration": 70,
+    "requiredAscension": 1,
+    "goldPool": 800,
+    "xpPool": 760,
+    "eliteHealthFloor": 0,
+    "crateChickenGold": 500,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_twisted_plateau",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_well_station",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_love_tunnel",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_cosmic_arena",
+        "mode": "arena"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 12,
+        "init": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 48
+          },
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_jelly",
+            "count": 4
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 75
+          },
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_jelly",
+            "count": 7
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 20
+          },
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_jelly",
+            "count": 5
+          }
+        ]
+      },
+      "arena": {
+        "waves": 13,
+        "init": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 29
+          },
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_jelly",
+            "count": 3
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 111
+          },
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_jelly",
+            "count": 9
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 20
+          },
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_jelly",
+            "count": 5
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_dark_carnival_cosmic_jelly",
+      "npc_dota_dark_carnival_cosmic_horror"
+    ],
+    "py": "lzdzpzw gq yz tktzj yzkb nqgy yjjz mqsd yzjjc laizidazhangpengzhiwai guanqia yuzhou tuankuaitouzhiji yuzhoukongbu niuqugaoyuan yijiejingzhan miqingsuidao yuzhoujingjichang"
+  },
+  {
+    "key": "combat_1_melee_clowns",
+    "name": "欢乐大棒槌",
+    "round": 1,
+    "roundName": "关卡 1-1",
+    "act": 1,
+    "faction": "小丑",
+    "duration": 70,
+    "requiredAscension": 0,
+    "goldPool": 800,
+    "xpPool": 760,
+    "eliteHealthFloor": 0,
+    "crateChickenGold": 500,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_arena",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_love_tunnel",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_corridor",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_forest",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_carnival_town",
+        "mode": "linear"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 12,
+        "init": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 89
+          },
+          {
+            "unit": "npc_dota_clown_melee_creep_medium",
+            "count": 6
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 156
+          },
+          {
+            "unit": "npc_dota_clown_melee_creep_medium",
+            "count": 47
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 40
+          },
+          {
+            "unit": "npc_dota_clown_melee_creep_medium",
+            "count": 8
+          }
+        ]
+      },
+      "arena": {
+        "waves": 13,
+        "init": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 57
+          },
+          {
+            "unit": "npc_dota_clown_melee_creep_medium",
+            "count": 3
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 223
+          },
+          {
+            "unit": "npc_dota_clown_melee_creep_medium",
+            "count": 50
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 40
+          },
+          {
+            "unit": "npc_dota_clown_melee_creep_medium",
+            "count": 8
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_clown_melee_creep_medium",
+      "npc_dota_clown_melee_creep"
+    ],
+    "py": "hldbc gq xc qphdw yhdzs zwtjjc mqsd cltd ayld jnhxz huanledabangchui guanqia xiaochou qiaopihuadawang yingheduanzishou zhuwutaijingjichang miqingsuidao changlangtongdao anyinglindi jianianhuaxiaozhen"
+  },
+  {
+    "key": "combat_1_bubble_frogs",
+    "name": "泡泡正在酝酿",
+    "round": 1,
+    "roundName": "关卡 1-1",
+    "act": 1,
+    "faction": "青蛙",
+    "duration": 70,
+    "requiredAscension": 0,
+    "goldPool": 800,
+    "xpPool": 760,
+    "eliteHealthFloor": 0,
+    "crateChickenGold": 500,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_wetlands",
+        "mode": "arena"
+      },
+      {
+        "key": "arenas_waterfalls",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_bog",
+        "mode": "arena"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 12,
+        "init": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 60
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 5
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 124
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 11
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 6
+          }
+        ]
+      },
+      "arena": {
+        "waves": 13,
+        "init": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 42
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 168
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 15
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 6
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_dark_carnival_bubble_frog",
+      "npc_dota_frog_melee_creep"
+    ],
+    "py": "ppzzyn gq qw lqfs zzbb srwz fpxd nzct paopaozhengzaiyunniang guanqia qingwa liangqifashi zhongzhuangbubing shirunwaze feipuxiadao nizhaochitang"
+  },
+  {
+    "key": "combat_2_cosmic_siphon",
+    "name": "迷失的灵魂",
+    "round": 2,
+    "roundName": "关卡 1-2",
+    "act": 1,
+    "faction": "宇宙",
+    "duration": 75,
+    "requiredAscension": 1,
+    "goldPool": 1100,
+    "xpPool": 1000,
+    "eliteHealthFloor": 2450,
+    "crateChickenGold": 750,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_carnival_town",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_cosmic_arena",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_seal_river",
+        "mode": "arena"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 13,
+        "init": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 45
+          },
+          {
+            "unit": "npc_dota_dark_carnival_death_prophet",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 89
+          },
+          {
+            "unit": "npc_dota_dark_carnival_death_prophet",
+            "count": 4
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 20
+          },
+          {
+            "unit": "npc_dota_dark_carnival_death_prophet",
+            "count": 2
+          }
+        ]
+      },
+      "arena": {
+        "waves": 13,
+        "init": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_dark_carnival_death_prophet",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 123
+          },
+          {
+            "unit": "npc_dota_dark_carnival_death_prophet",
+            "count": 4
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 20
+          },
+          {
+            "unit": "npc_dota_dark_carnival_death_prophet",
+            "count": 2
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_dark_carnival_death_prophet",
+      "npc_dota_dark_carnival_cosmic_horror"
+    ],
+    "py": "msdlh gq yz lhyl yzkb jnhxz yzjjc bfhbh mishidelinghun guanqia yuzhou linghunyouling yuzhoukongbu jianianhuaxiaozhen yuzhoujingjichang bingfenghaibaohe"
+  },
+  {
+    "key": "combat_2_ranged_clowns",
+    "name": "吐槽大会",
+    "round": 2,
+    "roundName": "关卡 1-2",
+    "act": 1,
+    "faction": "小丑",
+    "duration": 75,
+    "requiredAscension": 0,
+    "goldPool": 1100,
+    "xpPool": 1000,
+    "eliteHealthFloor": 2450,
+    "crateChickenGold": 750,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_badlands",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_cliffs",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_carnival_town",
+        "mode": "linear"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 13,
+        "init": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 91
+          },
+          {
+            "unit": "npc_dota_ranged_clown",
+            "count": 3
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 178
+          },
+          {
+            "unit": "npc_dota_ranged_clown",
+            "count": 8
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 40
+          },
+          {
+            "unit": "npc_dota_ranged_clown",
+            "count": 5
+          }
+        ]
+      },
+      "arena": {
+        "waves": 13,
+        "init": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 60
+          },
+          {
+            "unit": "npc_dota_ranged_clown",
+            "count": 2
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 247
+          },
+          {
+            "unit": "npc_dota_ranged_clown",
+            "count": 12
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 40
+          },
+          {
+            "unit": "npc_dota_ranged_clown",
+            "count": 5
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_ranged_clown",
+      "npc_dota_clown_melee_creep"
+    ],
+    "py": "tcdh gq xc zbgr yhdzs hyywc jbjc jnhxz tucaodahui guanqia xiaochou zhongbaogongren yingheduanzishou huangyuanyanwuchang juebijuchang jianianhuaxiaozhen"
+  },
+  {
+    "key": "combat_2_stun_frogs",
+    "name": "坐地呱呱",
+    "round": 2,
+    "roundName": "关卡 1-2",
+    "act": 1,
+    "faction": "青蛙",
+    "duration": 75,
+    "requiredAscension": 0,
+    "goldPool": 1100,
+    "xpPool": 1000,
+    "eliteHealthFloor": 2450,
+    "crateChickenGold": 750,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_swamp",
+        "mode": "arena"
+      },
+      {
+        "key": "arenas_waterfalls",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_mire",
+        "mode": "arena"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 13,
+        "init": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 73
+          },
+          {
+            "unit": "npc_dota_dark_carnival_stun_frog",
+            "count": 4
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 129
+          },
+          {
+            "unit": "npc_dota_dark_carnival_stun_frog",
+            "count": 9
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_dark_carnival_stun_frog",
+            "count": 4
+          }
+        ]
+      },
+      "arena": {
+        "waves": 13,
+        "init": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 42
+          },
+          {
+            "unit": "npc_dota_dark_carnival_stun_frog",
+            "count": 2
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 188
+          },
+          {
+            "unit": "npc_dota_dark_carnival_stun_frog",
+            "count": 12
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_dark_carnival_stun_frog",
+            "count": 4
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_dark_carnival_stun_frog",
+      "npc_dota_frog_melee_creep"
+    ],
+    "py": "zdgg gq qw zb zzbb ywzd fpxd sxnt zuodigugu guanqia qingwa zhangbian zhongzhuangbubing youwazedi feipuxiadao shenxiannitan"
+  },
+  {
+    "key": "combat_3_cosmic_tentacle_valley",
+    "name": "宇宙花园",
+    "round": 3,
+    "roundName": "关卡 1-3",
+    "act": 1,
+    "faction": "宇宙",
+    "duration": 80,
+    "requiredAscension": 1,
+    "goldPool": 1500,
+    "xpPool": 1600,
+    "eliteHealthFloor": 3900,
+    "crateChickenGold": 1050,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_tentacle_valley",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_outworld_grove",
+        "mode": "arena"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 14,
+        "init": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 48
+          },
+          {
+            "unit": "npc_dota_dark_carnival_tendril_of_beyond",
+            "count": 10
+          },
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_jelly",
+            "count": 2
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 96
+          },
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_jelly",
+            "count": 8
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 20
+          },
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_jelly",
+            "count": 1
+          }
+        ]
+      },
+      "arena": {
+        "waves": 12,
+        "init": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_dark_carnival_tendril_of_beyond",
+            "count": 6
+          },
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_jelly",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 136
+          },
+          {
+            "unit": "npc_dota_dark_carnival_tendril_of_beyond",
+            "count": 6
+          },
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_jelly",
+            "count": 3
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 20
+          },
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_jelly",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_dark_carnival_tendril_of_beyond",
+      "npc_dota_dark_carnival_cosmic_jelly",
+      "npc_dota_dark_carnival_cosmic_horror"
+    ],
+    "mechanics": "线性峡谷布局：沿途固定分布 10 根彼岸触须与宇宙水母，水母阵亡后留下腐蚀酸池。",
+    "py": "yzhy gq yz bacx tktzj yzkb cxxg yjly yuzhouhuayuan guanqia yuzhou bianchuxu tuankuaitouzhiji yuzhoukongbu chuxuxiagu yijielinyuan"
+  },
+  {
+    "key": "combat_3_cosmic_impale",
+    "name": "拼命表演",
+    "round": 3,
+    "roundName": "关卡 1-3",
+    "act": 1,
+    "faction": "宇宙",
+    "duration": 80,
+    "requiredAscension": 1,
+    "goldPool": 1500,
+    "xpPool": 1600,
+    "eliteHealthFloor": 3900,
+    "crateChickenGold": 1050,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_twisted_plateau",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_cosmic_arena",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_ball_park",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_badlands",
+        "mode": "arena"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 14,
+        "init": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 50
+          },
+          {
+            "unit": "npc_dota_dark_carnival_nyx_assassin",
+            "count": 3
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 96
+          },
+          {
+            "unit": "npc_dota_dark_carnival_nyx_assassin",
+            "count": 3
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 20
+          },
+          {
+            "unit": "npc_dota_dark_carnival_nyx_assassin",
+            "count": 1
+          }
+        ]
+      },
+      "arena": {
+        "waves": 12,
+        "init": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_dark_carnival_nyx_assassin",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 136
+          },
+          {
+            "unit": "npc_dota_dark_carnival_nyx_assassin",
+            "count": 3
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 20
+          },
+          {
+            "unit": "npc_dota_dark_carnival_nyx_assassin",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_dark_carnival_nyx_assassin",
+      "npc_dota_dark_carnival_cosmic_horror"
+    ],
+    "py": "pmby gq yz ccsjc yzkb nqgy yzjjc xjylc hyywc pinmingbiaoyan guanqia yuzhou chuancishengjiachong yuzhoukongbu niuqugaoyuan yuzhoujingjichang xingjieyoulechang huangyuanyanwuchang"
+  },
+  {
+    "key": "combat_3_giant_clowns",
+    "name": "集体歇斯底里",
+    "round": 3,
+    "roundName": "关卡 1-3",
+    "act": 1,
+    "faction": "小丑",
+    "duration": 80,
+    "requiredAscension": 0,
+    "goldPool": 1500,
+    "xpPool": 1600,
+    "eliteHealthFloor": 3900,
+    "crateChickenGold": 1050,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_oasis",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_gloom",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_ball_park",
+        "mode": "linear"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 14,
+        "init": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 89
+          },
+          {
+            "unit": "npc_dota_giant_melee_clown",
+            "count": 3
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 205
+          },
+          {
+            "unit": "npc_dota_giant_melee_clown",
+            "count": 8
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 40
+          },
+          {
+            "unit": "npc_dota_giant_melee_clown",
+            "count": 1
+          }
+        ]
+      },
+      "arena": {
+        "waves": 12,
+        "init": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 60
+          },
+          {
+            "unit": "npc_dota_giant_melee_clown",
+            "count": 2
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 275
+          },
+          {
+            "unit": "npc_dota_giant_melee_clown",
+            "count": 11
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 40
+          },
+          {
+            "unit": "npc_dota_giant_melee_clown",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_giant_melee_clown",
+      "npc_dota_clown_melee_creep"
+    ],
+    "py": "jtxsdl gq xc hjxc yhdzs cylz yalj xjylc jitixiesidili guanqia xiaochou huajixiaochou yingheduanzishou canyuelvzhou youanlinjian xingjieyoulechang"
+  },
+  {
+    "key": "combat_3_frog_shaman",
+    "name": "怪蛙乱神",
+    "round": 3,
+    "roundName": "关卡 1-3",
+    "act": 1,
+    "faction": "青蛙",
+    "duration": 80,
+    "requiredAscension": 0,
+    "goldPool": 1500,
+    "xpPool": 1600,
+    "eliteHealthFloor": 3900,
+    "crateChickenGold": 1050,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_wetlands",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_mire",
+        "mode": "arena"
+      }
+    ],
+    "modes": {
+      "arena": {
+        "waves": 12,
+        "init": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 45
+          },
+          {
+            "unit": "npc_dota_dark_carnival_frog_shaman",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 206
+          },
+          {
+            "unit": "npc_dota_dark_carnival_frog_shaman",
+            "count": 6
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_dark_carnival_frog_shaman",
+            "count": 2
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_dark_carnival_frog_shaman",
+      "npc_dota_frog_melee_creep"
+    ],
+    "py": "gwls gq qw bxkd zzbb srwz sxnt guaiwaluanshen guanqia qingwa bianxingkedou zhongzhuangbubing shirunwaze shenxiannitan"
+  },
+  {
+    "key": "combat_6_splitting_horrors",
+    "name": "疯狂倍增",
+    "round": 6,
+    "roundName": "关卡 2-1",
+    "act": 2,
+    "faction": "宇宙",
+    "duration": 85,
+    "requiredAscension": 0,
+    "goldPool": 2000,
+    "xpPool": 2200,
+    "eliteHealthFloor": 6925,
+    "crateChickenGold": 1850,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_outworld_grove",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_well_station",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_ball_park",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_love_tunnel",
+        "mode": "linear"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 15,
+        "init": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 63
+          },
+          {
+            "unit": "npc_dota_dark_carnival_splitting_horror_medium",
+            "count": 6
+          },
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_jelly",
+            "count": 4
+          },
+          {
+            "unit": "npc_dota_dark_carnival_splitting_horror_large",
+            "count": 2
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 99
+          },
+          {
+            "unit": "npc_dota_dark_carnival_splitting_horror_medium",
+            "count": 8
+          },
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_jelly",
+            "count": 4
+          },
+          {
+            "unit": "npc_dota_dark_carnival_splitting_horror_large",
+            "count": 2
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 20
+          },
+          {
+            "unit": "npc_dota_dark_carnival_splitting_horror_large",
+            "count": 3
+          }
+        ]
+      },
+      "arena": {
+        "waves": 7,
+        "init": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 33
+          },
+          {
+            "unit": "npc_dota_dark_carnival_splitting_horror_large",
+            "count": 2
+          },
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_jelly",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 156
+          },
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_jelly",
+            "count": 16
+          },
+          {
+            "unit": "npc_dota_dark_carnival_splitting_horror_large",
+            "count": 7
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 20
+          },
+          {
+            "unit": "npc_dota_dark_carnival_splitting_horror_large",
+            "count": 3
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_dark_carnival_splitting_horror_large",
+      "npc_dota_dark_carnival_cosmic_jelly",
+      "npc_dota_dark_carnival_splitting_horror_medium",
+      "npc_dota_dark_carnival_cosmic_horror"
+    ],
+    "mechanics": "高阶宇宙恐怖阵亡分裂为 3 只中阶体，中阶体阵亡再各分裂为 4 只小怪。",
+    "py": "fkbz gq yz yzdkb tktzj pzdkb yzkb yjly yjjz xjylc mqsd fengkuangbeizeng guanqia yuzhou yongzhongdekongbu tuankuaitouzhiji pengzhangdekongbu yuzhoukongbu yijielinyuan yijiejingzhan xingjieyoulechang miqingsuidao"
+  },
+  {
+    "key": "combat_6_acrobat",
+    "name": "双重猴戏",
+    "round": 6,
+    "roundName": "关卡 2-1",
+    "act": 2,
+    "faction": "小丑",
+    "duration": 85,
+    "requiredAscension": 0,
+    "goldPool": 2000,
+    "xpPool": 2200,
+    "eliteHealthFloor": 6925,
+    "crateChickenGold": 1850,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_meadow",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_well_station",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_autumn_trail",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_gloom",
+        "mode": "arena"
+      }
+    ],
+    "modes": {
+      "arena": {
+        "waves": 16,
+        "init": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 66
+          },
+          {
+            "unit": "npc_dota_dark_carnival_whoopie_clown",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 313
+          },
+          {
+            "unit": "npc_dota_clown_melee_creep_medium",
+            "count": 54
+          },
+          {
+            "unit": "npc_dota_dark_carnival_whoopie_clown",
+            "count": 10
+          },
+          {
+            "unit": "npc_dota_dark_carnival_monkey_king",
+            "count": 4
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 40
+          },
+          {
+            "unit": "npc_dota_dark_carnival_whoopie_clown",
+            "count": 2
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_dark_carnival_monkey_king",
+      "npc_dota_dark_carnival_whoopie_clown",
+      "npc_dota_clown_melee_creep_medium",
+      "npc_dota_clown_melee_creep"
+    ],
+    "py": "schx gq xc xch qdxc qphdw yhdzs ymcd yjjz xqgd yalj shuangchonghouxi guanqia xiaochou xiaochouhou qidaixiaochou qiaopihuadawang yingheduanzishou yemucaodian yijiejingzhan xingqiugudao youanlinjian"
+  },
+  {
+    "key": "combat_6_submerge",
+    "name": "惊吓突袭",
+    "round": 6,
+    "roundName": "关卡 2-1",
+    "act": 2,
+    "faction": "青蛙",
+    "duration": 85,
+    "requiredAscension": 0,
+    "goldPool": 2000,
+    "xpPool": 2200,
+    "eliteHealthFloor": 6925,
+    "crateChickenGold": 1850,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_bog",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_swamp",
+        "mode": "arena"
+      }
+    ],
+    "modes": {
+      "arena": {
+        "waves": 16,
+        "init": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 45
+          },
+          {
+            "unit": "npc_dota_dark_carnival_submerge_frog",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 239
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 25
+          },
+          {
+            "unit": "npc_dota_dark_carnival_submerge_frog",
+            "count": 5
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_dark_carnival_submerge_frog",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_dark_carnival_submerge_frog",
+      "npc_dota_dark_carnival_bubble_frog",
+      "npc_dota_frog_melee_creep"
+    ],
+    "py": "jxtx gq qw nqw lqfs zzbb nzct ywzd jingxiatuxi guanqia qingwa niqianwa liangqifashi zhongzhuangbubing nizhaochitang youwazedi"
+  },
+  {
+    "key": "combat_7_cosmic_ogre_seals",
+    "name": "扑腾客栈",
+    "round": 7,
+    "roundName": "关卡 2-2",
+    "act": 2,
+    "faction": "宇宙",
+    "duration": 90,
+    "requiredAscension": 0,
+    "goldPool": 2250,
+    "xpPool": 2600,
+    "eliteHealthFloor": 9175,
+    "crateChickenGold": 2100,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_seal_river",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_well_station",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_ball_park",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_outworld_grove",
+        "mode": "arena"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 16,
+        "init": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 57
+          },
+          {
+            "unit": "npc_dota_dark_carnival_undead_ogre_seal",
+            "count": 3
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 121
+          },
+          {
+            "unit": "npc_dota_dark_carnival_undead_ogre_seal",
+            "count": 5
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 20
+          },
+          {
+            "unit": "npc_dota_dark_carnival_undead_ogre_seal",
+            "count": 1
+          }
+        ]
+      },
+      "arena": {
+        "waves": 14,
+        "init": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_dark_carnival_undead_ogre_seal",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 175
+          },
+          {
+            "unit": "npc_dota_dark_carnival_undead_ogre_seal",
+            "count": 4
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 20
+          },
+          {
+            "unit": "npc_dota_dark_carnival_undead_ogre_seal",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_dark_carnival_undead_ogre_seal",
+      "npc_dota_dark_carnival_cosmic_horror"
+    ],
+    "py": "ptkz gq yz flg yzkb bfhbh yjjz xjylc yjly putengkezhan guanqia yuzhou fulanguai yuzhoukongbu bingfenghaibaohe yijiejingzhan xingjieyoulechang yijielinyuan"
+  },
+  {
+    "key": "combat_7_pie_catapults",
+    "name": "派对至死",
+    "round": 7,
+    "roundName": "关卡 2-2",
+    "act": 2,
+    "faction": "小丑",
+    "duration": 90,
+    "requiredAscension": 0,
+    "goldPool": 2250,
+    "xpPool": 2600,
+    "eliteHealthFloor": 9175,
+    "crateChickenGold": 2100,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_long2",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_well_station",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_autumn_trail",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_ball_park",
+        "mode": "linear"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 16,
+        "init": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 85
+          },
+          {
+            "unit": "npc_dota_clown_melee_creep_medium",
+            "count": 15
+          },
+          {
+            "unit": "npc_dota_pie_catapult",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 303
+          },
+          {
+            "unit": "npc_dota_clown_melee_creep_medium",
+            "count": 119
+          },
+          {
+            "unit": "npc_dota_pie_catapult",
+            "count": 6
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 40
+          },
+          {
+            "unit": "npc_dota_clown_melee_creep_medium",
+            "count": 16
+          }
+        ]
+      },
+      "arena": {
+        "waves": 14,
+        "init": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 60
+          },
+          {
+            "unit": "npc_dota_clown_melee_creep_medium",
+            "count": 15
+          },
+          {
+            "unit": "npc_dota_pie_catapult",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 383
+          },
+          {
+            "unit": "npc_dota_clown_melee_creep_medium",
+            "count": 135
+          },
+          {
+            "unit": "npc_dota_pie_catapult",
+            "count": 6
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 40
+          },
+          {
+            "unit": "npc_dota_clown_melee_creep_medium",
+            "count": 16
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_pie_catapult",
+      "npc_dota_clown_melee_creep_medium",
+      "npc_dota_clown_melee_creep"
+    ],
+    "py": "pdzs gq xc ttj qphdw yhdzs sgcj yjjz xqgd xjylc paiduizhisi guanqia xiaochou toutaji qiaopihuadawang yingheduanzishou shuangguichangjie yijiejingzhan xingqiugudao xingjieyoulechang"
+  },
+  {
+    "key": "combat_7_broodmother",
+    "name": "蛛丝与毁灭",
+    "round": 7,
+    "roundName": "关卡 2-2",
+    "act": 2,
+    "faction": "青蛙",
+    "duration": 90,
+    "requiredAscension": 0,
+    "goldPool": 2250,
+    "xpPool": 2600,
+    "eliteHealthFloor": 9175,
+    "crateChickenGold": 2100,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_mire",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_spider_river",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_lilypads",
+        "mode": "linear"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 16,
+        "init": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 64
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 10
+          },
+          {
+            "unit": "npc_dota_dark_carnival_broodmother",
+            "count": 2
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 200
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 14
+          },
+          {
+            "unit": "npc_dota_dark_carnival_broodmother",
+            "count": 3
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 10
+          }
+        ]
+      },
+      "arena": {
+        "waves": 9,
+        "init": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 50
+          },
+          {
+            "unit": "npc_dota_dark_carnival_broodmother",
+            "count": 2
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 257
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 24
+          },
+          {
+            "unit": "npc_dota_dark_carnival_broodmother",
+            "count": 3
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 10
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_dark_carnival_broodmother",
+      "npc_dota_dark_carnival_bubble_frog",
+      "npc_dota_frog_melee_creep"
+    ],
+    "mechanics": "女族长铺设蛛网并持续产卵孵化小蜘蛛；被蛛丝拖拽时，累计承受 65% 最大生命伤害或受控制会中断。",
+    "py": "zsyhm gq qw zsz lqfs zzbb sxnt zwhd slsd zhusiyuhuimie guanqia qingwa zhisizhe liangqifashi zhongzhuangbubing shenxiannitan zhuwanghedao shuilianshuidao"
+  },
+  {
+    "key": "combat_8_cosmic_tusks",
+    "name": "滚动骨头",
+    "round": 8,
+    "roundName": "关卡 2-3",
+    "act": 2,
+    "faction": "宇宙",
+    "duration": 95,
+    "requiredAscension": 0,
+    "goldPool": 2500,
+    "xpPool": 3000,
+    "eliteHealthFloor": 10725,
+    "crateChickenGold": 2400,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_outworld_grove",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_autumn_trail",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_ball_park",
+        "mode": "linear"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 17,
+        "init": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 63
+          },
+          {
+            "unit": "npc_dota_dark_carnival_undead_tusk",
+            "count": 3
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 126
+          },
+          {
+            "unit": "npc_dota_dark_carnival_undead_tusk",
+            "count": 3
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 20
+          },
+          {
+            "unit": "npc_dota_dark_carnival_undead_tusk",
+            "count": 1
+          }
+        ]
+      },
+      "arena": {
+        "waves": 15,
+        "init": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 33
+          },
+          {
+            "unit": "npc_dota_dark_carnival_undead_tusk",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 187
+          },
+          {
+            "unit": "npc_dota_dark_carnival_undead_tusk",
+            "count": 4
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 20
+          },
+          {
+            "unit": "npc_dota_dark_carnival_undead_tusk",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_dark_carnival_undead_tusk",
+      "npc_dota_dark_carnival_cosmic_horror"
+    ],
+    "py": "gdgt gq yz fgyh yzkb yjly xqgd xjylc gundonggutou guanqia yuzhou fangunyouhun yuzhoukongbu yijielinyuan xingqiugudao xingjieyoulechang"
+  },
+  {
+    "key": "combat_8_jester_archers",
+    "name": "人身弓击",
+    "round": 8,
+    "roundName": "关卡 2-3",
+    "act": 2,
+    "faction": "小丑",
+    "duration": 95,
+    "requiredAscension": 0,
+    "goldPool": 2500,
+    "xpPool": 3000,
+    "eliteHealthFloor": 10725,
+    "crateChickenGold": 2400,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_oasis",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_cliffs",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_hollow",
+        "mode": "arena"
+      }
+    ],
+    "modes": {
+      "arena": {
+        "waves": 14,
+        "init": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 68
+          },
+          {
+            "unit": "npc_dota_jester_archer",
+            "count": 2
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 372
+          },
+          {
+            "unit": "npc_dota_jester_archer",
+            "count": 13
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 40
+          },
+          {
+            "unit": "npc_dota_jester_archer",
+            "count": 2
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_jester_archer",
+      "npc_dota_clown_melee_creep"
+    ],
+    "py": "rsgj gq xc gjr yhdzs cylz jbjc kxwd renshengongji guanqia xiaochou gongjiren yingheduanzishou canyuelvzhou juebijuchang kongxinwadi"
+  },
+  {
+    "key": "combat_8_frog_mystics",
+    "name": "黑蛙仪式",
+    "round": 8,
+    "roundName": "关卡 2-3",
+    "act": 2,
+    "faction": "青蛙",
+    "duration": 95,
+    "requiredAscension": 0,
+    "goldPool": 2500,
+    "xpPool": 3000,
+    "eliteHealthFloor": 10725,
+    "crateChickenGold": 2400,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_wetlands",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_swamp",
+        "mode": "arena"
+      }
+    ],
+    "modes": {
+      "arena": {
+        "waves": 11,
+        "init": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 50
+          },
+          {
+            "unit": "npc_dota_dark_carnival_frog_mystic",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 279
+          },
+          {
+            "unit": "npc_dota_frog_melee_creep_medium",
+            "count": 33
+          },
+          {
+            "unit": "npc_dota_dark_carnival_frog_mystic",
+            "count": 6
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_frog_melee_creep_medium",
+            "count": 3
+          },
+          {
+            "unit": "npc_dota_dark_carnival_frog_mystic",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_dark_carnival_frog_mystic",
+      "npc_dota_frog_melee_creep_medium",
+      "npc_dota_frog_melee_creep"
+    ],
+    "py": "hwys gq qw wlss zxw zzbb srwz ywzd heiwayishi guanqia qingwa walingshushi zhangxuwa zhongzhuangbubing shirunwaze youwazedi"
+  },
+  {
+    "key": "combat_11_undying",
+    "name": "墓中有人",
+    "round": 11,
+    "roundName": "关卡 3-1",
+    "act": 3,
+    "faction": "宇宙",
+    "duration": 100,
+    "requiredAscension": 0,
+    "goldPool": 3000,
+    "xpPool": 5600,
+    "eliteHealthFloor": 21450,
+    "crateChickenGold": 3200,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_cosmic_arena",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_well_station",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_oasis",
+        "mode": "arena"
+      }
+    ],
+    "modes": {
+      "arena": {
+        "waves": 19,
+        "init": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 35
+          },
+          {
+            "unit": "npc_dota_dark_carnival_undying_clown",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 210
+          },
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_jelly",
+            "count": 4
+          },
+          {
+            "unit": "npc_dota_dark_carnival_undying_clown",
+            "count": 4
+          },
+          {
+            "unit": "npc_dota_dark_carnival_death_prophet",
+            "count": 2
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 20
+          },
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_jelly",
+            "count": 6
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_dark_carnival_undying_clown",
+      "npc_dota_dark_carnival_death_prophet",
+      "npc_dota_dark_carnival_cosmic_jelly",
+      "npc_dota_dark_carnival_cosmic_horror"
+    ],
+    "mechanics": "腐烂小丑周期立起墓碑（需 12 次攻击摧毁），场内同时刷新远程小丑与窃魂者。",
+    "py": "mzyr gq yz flxc lhyl tktzj yzkb yzjjc yjjz cylz muzhongyouren guanqia yuzhou fulanxiaochou linghunyouling tuankuaitouzhiji yuzhoukongbu yuzhoujingjichang yijiejingzhan canyuelvzhou"
+  },
+  {
+    "key": "combat_11_primal_beast",
+    "name": "傲慢与掠食",
+    "round": 11,
+    "roundName": "关卡 3-1",
+    "act": 3,
+    "faction": "小丑",
+    "duration": 100,
+    "requiredAscension": 0,
+    "goldPool": 3000,
+    "xpPool": 5600,
+    "eliteHealthFloor": 21450,
+    "crateChickenGold": 3200,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_plains",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_center_plateau",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_well_station",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_autumn_trail",
+        "mode": "arena"
+      }
+    ],
+    "modes": {
+      "arena": {
+        "waves": 24,
+        "init": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 66
+          },
+          {
+            "unit": "npc_dota_creature_primal_beast",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 425
+          },
+          {
+            "unit": "npc_dota_ranged_clown_flamethrower",
+            "count": 14
+          },
+          {
+            "unit": "npc_dota_creature_primal_beast",
+            "count": 2
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 40
+          },
+          {
+            "unit": "npc_dota_clown_melee_creep_medium",
+            "count": 20
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_creature_primal_beast",
+      "npc_dota_ranged_clown_flamethrower",
+      "npc_dota_clown_melee_creep"
+    ],
+    "mechanics": "马戏团狮子具备高生命与免控特性，拥有蓄力双连冲撞与 4 秒持续捶打控制。",
+    "py": "amyls gq xc yzdms tcds yhdzs jtpy zygt yjjz xqgd aomanyulveshi guanqia xiaochou yazhoudamaoshou tucaodashi yingheduanzishou jiaotupingyuan zhongyanggaotai yijiejingzhan xingqiugudao"
+  },
+  {
+    "key": "combat_11_giga_frog",
+    "name": "蛙池乱斗",
+    "round": 11,
+    "roundName": "关卡 3-1",
+    "act": 3,
+    "faction": "青蛙",
+    "duration": 100,
+    "requiredAscension": 0,
+    "goldPool": 3000,
+    "xpPool": 5600,
+    "eliteHealthFloor": 21450,
+    "crateChickenGold": 3200,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_lilypads",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_bog",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_spider_river",
+        "mode": "linear"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 18,
+        "init": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 83
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 3
+          },
+          {
+            "unit": "npc_dota_dark_carnival_frog_shaman",
+            "count": 2
+          },
+          {
+            "unit": "npc_dota_giga_melee_frog",
+            "count": 1
+          },
+          {
+            "unit": "npc_dota_dark_carnival_stun_frog",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 245
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 9
+          },
+          {
+            "unit": "npc_dota_dark_carnival_stun_frog",
+            "count": 4
+          },
+          {
+            "unit": "npc_dota_dark_carnival_frog_shaman",
+            "count": 2
+          },
+          {
+            "unit": "npc_dota_dark_carnival_submerge_frog",
+            "count": 2
+          },
+          {
+            "unit": "npc_dota_giga_melee_frog",
+            "count": 2
+          },
+          {
+            "unit": "npc_dota_dark_carnival_frog_mystic",
+            "count": 1
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 6
+          },
+          {
+            "unit": "npc_dota_dark_carnival_frog_shaman",
+            "count": 2
+          }
+        ]
+      },
+      "arena": {
+        "waves": 18,
+        "init": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 54
+          },
+          {
+            "unit": "npc_dota_giga_melee_frog",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 318
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 13
+          },
+          {
+            "unit": "npc_dota_dark_carnival_stun_frog",
+            "count": 6
+          },
+          {
+            "unit": "npc_dota_dark_carnival_frog_shaman",
+            "count": 5
+          },
+          {
+            "unit": "npc_dota_giga_melee_frog",
+            "count": 3
+          },
+          {
+            "unit": "npc_dota_dark_carnival_frog_mystic",
+            "count": 1
+          },
+          {
+            "unit": "npc_dota_dark_carnival_submerge_frog",
+            "count": 1
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 6
+          },
+          {
+            "unit": "npc_dota_dark_carnival_frog_shaman",
+            "count": 2
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_giga_melee_frog",
+      "npc_dota_dark_carnival_frog_mystic",
+      "npc_dota_dark_carnival_submerge_frog",
+      "npc_dota_dark_carnival_frog_shaman",
+      "npc_dota_dark_carnival_stun_frog",
+      "npc_dota_dark_carnival_bubble_frog",
+      "npc_dota_frog_melee_creep"
+    ],
+    "py": "wcld gq qw jxnw wlss nqw bxkd zb lqfs zzbb slsd nzct zwhd wachiluandou guanqia qingwa juxingniuwa walingshushi niqianwa bianxingkedou zhangbian liangqifashi zhongzhuangbubing shuilianshuidao nizhaochitang zhuwanghedao"
+  },
+  {
+    "key": "combat_12_cosmic_voids",
+    "name": "杀戮时刻",
+    "round": 12,
+    "roundName": "关卡 3-2",
+    "act": 3,
+    "faction": "宇宙",
+    "duration": 105,
+    "requiredAscension": 0,
+    "goldPool": 3500,
+    "xpPool": 6500,
+    "eliteHealthFloor": 30750,
+    "crateChickenGold": 3450,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_well_station",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_autumn_trail",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_tentacle_valley",
+        "mode": "linear"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 19,
+        "init": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 61
+          },
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_jelly",
+            "count": 3
+          },
+          {
+            "unit": "npc_dota_dark_carnival_faceless_void",
+            "count": 2
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 170
+          },
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_jelly",
+            "count": 12
+          },
+          {
+            "unit": "npc_dota_dark_carnival_faceless_void",
+            "count": 4
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 20
+          },
+          {
+            "unit": "npc_dota_dark_carnival_faceless_void",
+            "count": 1
+          }
+        ]
+      },
+      "arena": {
+        "waves": 14,
+        "init": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 36
+          },
+          {
+            "unit": "npc_dota_dark_carnival_faceless_void",
+            "count": 2
+          },
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_jelly",
+            "count": 2
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 226
+          },
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_jelly",
+            "count": 15
+          },
+          {
+            "unit": "npc_dota_dark_carnival_faceless_void",
+            "count": 4
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_dark_carnival_cosmic_horror",
+            "count": 20
+          },
+          {
+            "unit": "npc_dota_dark_carnival_faceless_void",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_dark_carnival_faceless_void",
+      "npc_dota_dark_carnival_cosmic_jelly",
+      "npc_dota_dark_carnival_cosmic_horror"
+    ],
+    "mechanics": "多名时光守望者会投掷逆转时空结界，结界内大幅降低移动速度、攻击速度与施法速度。",
+    "py": "slsk gq yz tksg tktzj yzkb yjjz xqgd cxxg shalushike guanqia yuzhou taikongshiguang tuankuaitouzhiji yuzhoukongbu yijiejingzhan xingqiugudao chuxuxiagu"
+  },
+  {
+    "key": "combat_12_clown_confluence",
+    "name": "小丑暴乱",
+    "round": 12,
+    "roundName": "关卡 3-2",
+    "act": 3,
+    "faction": "小丑",
+    "duration": 105,
+    "requiredAscension": 0,
+    "goldPool": 3500,
+    "xpPool": 6500,
+    "eliteHealthFloor": 30750,
+    "crateChickenGold": 3450,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_forest",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_plains",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_hollow",
+        "mode": "arena"
+      }
+    ],
+    "modes": {
+      "arena": {
+        "waves": 18,
+        "init": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 72
+          },
+          {
+            "unit": "npc_dota_giga_melee_clown",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 452
+          },
+          {
+            "unit": "npc_dota_ranged_clown",
+            "count": 14
+          },
+          {
+            "unit": "npc_dota_giant_melee_clown",
+            "count": 6
+          },
+          {
+            "unit": "npc_dota_dark_carnival_whoopie_clown",
+            "count": 6
+          },
+          {
+            "unit": "npc_dota_ranged_clown_flamethrower",
+            "count": 2
+          },
+          {
+            "unit": "npc_dota_giga_melee_clown",
+            "count": 2
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_clown_melee_creep",
+            "count": 40
+          },
+          {
+            "unit": "npc_dota_ranged_clown",
+            "count": 3
+          },
+          {
+            "unit": "npc_dota_giant_melee_clown",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_giga_melee_clown",
+      "npc_dota_ranged_clown_flamethrower",
+      "npc_dota_giant_melee_clown",
+      "npc_dota_dark_carnival_whoopie_clown",
+      "npc_dota_ranged_clown",
+      "npc_dota_clown_melee_creep"
+    ],
+    "py": "xcbl gq xc bxxc tcds hjxc qdxc zbgr yhdzs ayld jtpy kxwd xiaochoubaoluan guanqia xiaochou baoxiaoxiaochou tucaodashi huajixiaochou qidaixiaochou zhongbaogongren yingheduanzishou anyinglindi jiaotupingyuan kongxinwadi"
+  },
+  {
+    "key": "combat_12_gaolers",
+    "name": "监牢蛙鸣",
+    "round": 12,
+    "roundName": "关卡 3-2",
+    "act": 3,
+    "faction": "青蛙",
+    "duration": 105,
+    "requiredAscension": 0,
+    "goldPool": 3500,
+    "xpPool": 6500,
+    "eliteHealthFloor": 30750,
+    "crateChickenGold": 3450,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_lilypads",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_bog",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_spider_river",
+        "mode": "linear"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 19,
+        "init": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 83
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 3
+          },
+          {
+            "unit": "npc_dota_dark_carnival_naga_siren",
+            "count": 2
+          },
+          {
+            "unit": "npc_dota_dark_carnival_frog_shaman",
+            "count": 2
+          },
+          {
+            "unit": "npc_dota_dark_carnival_gaoler",
+            "count": 1
+          },
+          {
+            "unit": "npc_dota_dark_carnival_stun_frog",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 266
+          },
+          {
+            "unit": "npc_dota_dark_carnival_naga_siren",
+            "count": 12
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 9
+          },
+          {
+            "unit": "npc_dota_dark_carnival_stun_frog",
+            "count": 4
+          },
+          {
+            "unit": "npc_dota_dark_carnival_gaoler",
+            "count": 3
+          },
+          {
+            "unit": "npc_dota_dark_carnival_frog_shaman",
+            "count": 2
+          },
+          {
+            "unit": "npc_dota_dark_carnival_submerge_frog",
+            "count": 2
+          },
+          {
+            "unit": "npc_dota_dark_carnival_frog_mystic",
+            "count": 1
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 6
+          },
+          {
+            "unit": "npc_dota_dark_carnival_frog_shaman",
+            "count": 2
+          }
+        ]
+      },
+      "arena": {
+        "waves": 18,
+        "init": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 54
+          },
+          {
+            "unit": "npc_dota_dark_carnival_naga_siren",
+            "count": 2
+          },
+          {
+            "unit": "npc_dota_dark_carnival_gaoler",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 338
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 13
+          },
+          {
+            "unit": "npc_dota_dark_carnival_naga_siren",
+            "count": 12
+          },
+          {
+            "unit": "npc_dota_dark_carnival_stun_frog",
+            "count": 6
+          },
+          {
+            "unit": "npc_dota_dark_carnival_frog_shaman",
+            "count": 5
+          },
+          {
+            "unit": "npc_dota_dark_carnival_gaoler",
+            "count": 3
+          },
+          {
+            "unit": "npc_dota_dark_carnival_frog_mystic",
+            "count": 1
+          },
+          {
+            "unit": "npc_dota_dark_carnival_submerge_frog",
+            "count": 1
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 6
+          },
+          {
+            "unit": "npc_dota_dark_carnival_frog_shaman",
+            "count": 2
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_dark_carnival_gaoler",
+      "npc_dota_dark_carnival_frog_mystic",
+      "npc_dota_dark_carnival_naga_siren",
+      "npc_dota_dark_carnival_submerge_frog",
+      "npc_dota_dark_carnival_frog_shaman",
+      "npc_dota_dark_carnival_stun_frog",
+      "npc_dota_dark_carnival_bubble_frog",
+      "npc_dota_frog_melee_creep"
+    ],
+    "py": "jlwm gq qw yz wlss hy nqw bxkd zb lqfs zzbb slsd nzct zwhd jianlaowaming guanqia qingwa yuzu walingshushi haiyao niqianwa bianxingkedou zhangbian liangqifashi zhongzhuangbubing shuilianshuidao nizhaochitang zhuwanghedao"
+  },
+  {
+    "key": "combat_13_holdout_stadium",
+    "name": "奇境大屠杀",
+    "round": 13,
+    "roundName": "关卡 3-3",
+    "act": 3,
+    "faction": "坚守",
+    "duration": 120,
+    "requiredAscension": 0,
+    "goldPool": 4000,
+    "xpPool": 7500,
+    "eliteHealthFloor": 0,
+    "crateChickenGold": 3750,
+    "archived": false,
+    "maps": [
+      {
+        "key": "arena_holdout_bridges",
+        "mode": "arena"
+      }
+    ],
+    "modes": {
+      "arena": {
+        "waves": 0,
+        "init": [],
+        "wave": [],
+        "flood": []
+      }
+    },
+    "featuredUnits": [],
+    "holdout": {
+      "aliveTarget": 80,
+      "heavySpawnTimes": [
+        60,
+        90
+      ],
+      "airlockFloodTrash": 40,
+      "airlockFloodGroups": 8,
+      "airlockFloodCaptainsPerGroup": 1
+    },
+    "mechanics": "第 3 幕坚守战（120 秒）：同屏维持约 80 名杂兵，60 秒与 90 秒刷新两轮重型敌人波次；倒计时结束后后台开启，涌入 40 名杂兵与 8 名队长。",
+    "py": "qjdts gq js jssqjjc qijingdatusha guanqia jianshou jianshoushuangqiaojingjichang"
+  },
+  {
+    "key": "combat_3_nyx_bugs",
+    "name": "拼命表演",
+    "round": 0,
+    "roundName": "未入轮换",
+    "act": 0,
+    "faction": "特殊",
+    "duration": 80,
+    "requiredAscension": 0,
+    "goldPool": 0,
+    "xpPool": 0,
+    "eliteHealthFloor": 0,
+    "crateChickenGold": 0,
+    "archived": true,
+    "maps": [
+      {
+        "key": "arena_twisted_plateau",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_cosmic_arena",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_ball_park",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_badlands",
+        "mode": "arena"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 14,
+        "init": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 96
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 32
+          },
+          {
+            "unit": "npc_dota_dark_carnival_nyx_assassin",
+            "count": 3
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 201
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 67
+          },
+          {
+            "unit": "npc_dota_dark_carnival_nyx_assassin",
+            "count": 3
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 45
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 15
+          },
+          {
+            "unit": "npc_dota_dark_carnival_nyx_assassin",
+            "count": 1
+          }
+        ]
+      },
+      "arena": {
+        "waves": 12,
+        "init": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 60
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 20
+          },
+          {
+            "unit": "npc_dota_dark_carnival_nyx_assassin",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 264
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 88
+          },
+          {
+            "unit": "npc_dota_dark_carnival_nyx_assassin",
+            "count": 3
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 45
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 15
+          },
+          {
+            "unit": "npc_dota_dark_carnival_nyx_assassin",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_dark_carnival_nyx_assassin",
+      "npc_dota_bug_melee_creep",
+      "npc_dota_bug_swarm_creep"
+    ],
+    "py": "pmby wrlh ts ccsjc jqpxz jxc nqgy yzjjc xjylc hyywc pinmingbiaoyan weirulunhuan teshu chuancishengjiachong jiaqiaopaxingzhe jixingchong niuqugaoyuan yuzhoujingjichang xingjieyoulechang huangyuanyanwuchang"
+  },
+  {
+    "key": "combat_12_sandstinger",
+    "name": "毒刺行动",
+    "round": 0,
+    "roundName": "未入轮换",
+    "act": 0,
+    "faction": "特殊",
+    "duration": 105,
+    "requiredAscension": 0,
+    "goldPool": 0,
+    "xpPool": 0,
+    "eliteHealthFloor": 0,
+    "crateChickenGold": 0,
+    "archived": true,
+    "maps": [
+      {
+        "key": "arena_well_station",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_autumn_trail",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_tentacle_valley",
+        "mode": "linear"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 19,
+        "init": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 108
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 36
+          },
+          {
+            "unit": "npc_dota_slime_launcher",
+            "count": 3
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep_giant",
+            "count": 2
+          },
+          {
+            "unit": "npc_dota_sandstinger",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 147
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 49
+          },
+          {
+            "unit": "npc_dota_slime_launcher",
+            "count": 8
+          },
+          {
+            "unit": "npc_dota_exploding_swarm_beetle",
+            "count": 6
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep_giant",
+            "count": 6
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 10
+          },
+          {
+            "unit": "npc_dota_slime_launcher",
+            "count": 5
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep_giant",
+            "count": 2
+          },
+          {
+            "unit": "npc_dota_exploding_swarm_beetle",
+            "count": 2
+          }
+        ]
+      },
+      "arena": {
+        "waves": 14,
+        "init": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 72
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 24
+          },
+          {
+            "unit": "npc_dota_slime_launcher",
+            "count": 2
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep_giant",
+            "count": 2
+          },
+          {
+            "unit": "npc_dota_sandstinger",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 273
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 91
+          },
+          {
+            "unit": "npc_dota_slime_launcher",
+            "count": 11
+          },
+          {
+            "unit": "npc_dota_exploding_swarm_beetle",
+            "count": 8
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep_giant",
+            "count": 8
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 10
+          },
+          {
+            "unit": "npc_dota_slime_launcher",
+            "count": 5
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep_giant",
+            "count": 2
+          },
+          {
+            "unit": "npc_dota_exploding_swarm_beetle",
+            "count": 2
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_sandstinger",
+      "npc_dota_bug_melee_creep_giant",
+      "npc_dota_slime_launcher",
+      "npc_dota_bug_melee_creep",
+      "npc_dota_bug_swarm_creep",
+      "npc_dota_exploding_swarm_beetle"
+    ],
+    "py": "dcxd wrlh ts scx jxpxz lnfsq jqpxz jxc bzjc yjjz xqgd cxxg ducixingdong weirulunhuan teshu shacixie juxingpaxingzhe lannifasheqi jiaqiaopaxingzhe jixingchong baozhajiachong yijiejingzhan xingqiugudao chuxuxiagu"
+  },
+  {
+    "key": "combat_1_slime_launchers",
+    "name": "烂泥发射器",
+    "round": 0,
+    "roundName": "未入轮换",
+    "act": 0,
+    "faction": "特殊",
+    "duration": 70,
+    "requiredAscension": 0,
+    "goldPool": 0,
+    "xpPool": 0,
+    "eliteHealthFloor": 0,
+    "crateChickenGold": 0,
+    "archived": true,
+    "maps": [
+      {
+        "key": "arena_twisted_plateau",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_well_station",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_love_tunnel",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_cosmic_arena",
+        "mode": "arena"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 12,
+        "init": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 90
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_slime_launcher",
+            "count": 3
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 117
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 39
+          },
+          {
+            "unit": "npc_dota_slime_launcher",
+            "count": 8
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 10
+          },
+          {
+            "unit": "npc_dota_slime_launcher",
+            "count": 5
+          }
+        ]
+      },
+      "arena": {
+        "waves": 8,
+        "init": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 57
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 19
+          },
+          {
+            "unit": "npc_dota_slime_launcher",
+            "count": 2
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 222
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 74
+          },
+          {
+            "unit": "npc_dota_slime_launcher",
+            "count": 11
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 10
+          },
+          {
+            "unit": "npc_dota_slime_launcher",
+            "count": 5
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_slime_launcher",
+      "npc_dota_bug_melee_creep",
+      "npc_dota_bug_swarm_creep"
+    ],
+    "py": "lnfsq wrlh ts jqpxz jxc nqgy yjjz mqsd yzjjc lannifasheqi weirulunhuan teshu jiaqiaopaxingzhe jixingchong niuqugaoyuan yijiejingzhan miqingsuidao yuzhoujingjichang"
+  },
+  {
+    "key": "combat_2_exploding_bugs",
+    "name": "爬行空间",
+    "round": 0,
+    "roundName": "未入轮换",
+    "act": 0,
+    "faction": "特殊",
+    "duration": 75,
+    "requiredAscension": 0,
+    "goldPool": 0,
+    "xpPool": 0,
+    "eliteHealthFloor": 0,
+    "crateChickenGold": 0,
+    "archived": true,
+    "maps": [
+      {
+        "key": "arena_carnival_town",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_cosmic_arena",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_seal_river",
+        "mode": "arena"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 13,
+        "init": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 69
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 23
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep_giant",
+            "count": 4
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 93
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 31
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep_giant",
+            "count": 6
+          },
+          {
+            "unit": "npc_dota_exploding_swarm_beetle",
+            "count": 5
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 10
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep_giant",
+            "count": 3
+          },
+          {
+            "unit": "npc_dota_exploding_swarm_beetle",
+            "count": 2
+          }
+        ]
+      },
+      "arena": {
+        "waves": 9,
+        "init": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 36
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 12
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep_giant",
+            "count": 2
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 138
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 46
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep_giant",
+            "count": 8
+          },
+          {
+            "unit": "npc_dota_exploding_swarm_beetle",
+            "count": 6
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 10
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep_giant",
+            "count": 3
+          },
+          {
+            "unit": "npc_dota_exploding_swarm_beetle",
+            "count": 2
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_bug_melee_creep_giant",
+      "npc_dota_bug_melee_creep",
+      "npc_dota_bug_swarm_creep",
+      "npc_dota_exploding_swarm_beetle"
+    ],
+    "py": "pxkj wrlh ts jxpxz jqpxz jxc bzjc jnhxz yzjjc bfhbh paxingkongjian weirulunhuan teshu juxingpaxingzhe jiaqiaopaxingzhe jixingchong baozhajiachong jianianhuaxiaozhen yuzhoujingjichang bingfenghaibaohe"
+  },
+  {
+    "key": "combat_11_bug",
+    "name": "直面虫群 11",
+    "round": 0,
+    "roundName": "未入轮换",
+    "act": 0,
+    "faction": "特殊",
+    "duration": 100,
+    "requiredAscension": 0,
+    "goldPool": 0,
+    "xpPool": 0,
+    "eliteHealthFloor": 0,
+    "crateChickenGold": 0,
+    "archived": true,
+    "maps": [
+      {
+        "key": "arena_cosmic_arena",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_well_station",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_oasis",
+        "mode": "arena"
+      }
+    ],
+    "modes": {
+      "arena": {
+        "waves": 13,
+        "init": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 99
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 33
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 393
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 131
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 10
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_bug_melee_creep",
+      "npc_dota_bug_swarm_creep"
+    ],
+    "py": "zmcq wrlh ts jqpxz jxc yzjjc yjjz cylz zhimianchongqun weirulunhuan teshu jiaqiaopaxingzhe jixingchong yuzhoujingjichang yijiejingzhan canyuelvzhou"
+  },
+  {
+    "key": "combat_6_bug",
+    "name": "直面虫群 6",
+    "round": 0,
+    "roundName": "未入轮换",
+    "act": 0,
+    "faction": "特殊",
+    "duration": 85,
+    "requiredAscension": 0,
+    "goldPool": 0,
+    "xpPool": 0,
+    "eliteHealthFloor": 0,
+    "crateChickenGold": 0,
+    "archived": true,
+    "maps": [
+      {
+        "key": "arena_outworld_grove",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_well_station",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_ball_park",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_love_tunnel",
+        "mode": "linear"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 15,
+        "init": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 120
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 40
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 159
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 53
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 10
+          }
+        ]
+      },
+      "arena": {
+        "waves": 10,
+        "init": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 75
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 25
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 303
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 101
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 10
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_bug_melee_creep",
+      "npc_dota_bug_swarm_creep"
+    ],
+    "py": "zmcq wrlh ts jqpxz jxc yjly yjjz xjylc mqsd zhimianchongqun weirulunhuan teshu jiaqiaopaxingzhe jixingchong yijielinyuan yijiejingzhan xingjieyoulechang miqingsuidao"
+  },
+  {
+    "key": "combat_7_bug",
+    "name": "直面虫群 7",
+    "round": 0,
+    "roundName": "未入轮换",
+    "act": 0,
+    "faction": "特殊",
+    "duration": 90,
+    "requiredAscension": 0,
+    "goldPool": 0,
+    "xpPool": 0,
+    "eliteHealthFloor": 0,
+    "crateChickenGold": 0,
+    "archived": true,
+    "maps": [
+      {
+        "key": "arena_seal_river",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_well_station",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_ball_park",
+        "mode": "linear"
+      },
+      {
+        "key": "arena_outworld_grove",
+        "mode": "arena"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 16,
+        "init": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 129
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 43
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 171
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 57
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 10
+          }
+        ]
+      },
+      "arena": {
+        "waves": 11,
+        "init": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 81
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 27
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 327
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 109
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 10
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_bug_melee_creep",
+      "npc_dota_bug_swarm_creep"
+    ],
+    "py": "zmcq wrlh ts jqpxz jxc bfhbh yjjz xjylc yjly zhimianchongqun weirulunhuan teshu jiaqiaopaxingzhe jixingchong bingfenghaibaohe yijiejingzhan xingjieyoulechang yijielinyuan"
+  },
+  {
+    "key": "combat_8_bug",
+    "name": "直面虫群 8",
+    "round": 0,
+    "roundName": "未入轮换",
+    "act": 0,
+    "faction": "特殊",
+    "duration": 95,
+    "requiredAscension": 0,
+    "goldPool": 0,
+    "xpPool": 0,
+    "eliteHealthFloor": 0,
+    "crateChickenGold": 0,
+    "archived": true,
+    "maps": [
+      {
+        "key": "arena_outworld_grove",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_autumn_trail",
+        "mode": "arena"
+      },
+      {
+        "key": "arena_ball_park",
+        "mode": "linear"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 17,
+        "init": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 138
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 46
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 186
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 62
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 10
+          }
+        ]
+      },
+      "arena": {
+        "waves": 12,
+        "init": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 87
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 29
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 354
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 118
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_bug_swarm_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_bug_melee_creep",
+            "count": 10
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_bug_melee_creep",
+      "npc_dota_bug_swarm_creep"
+    ],
+    "py": "zmcq wrlh ts jqpxz jxc yjly xqgd xjylc zhimianchongqun weirulunhuan teshu jiaqiaopaxingzhe jixingchong yijielinyuan xingqiugudao xingjieyoulechang"
+  },
+  {
+    "key": "combat_11_snail_trebuchets",
+    "name": "动弹不得",
+    "round": 0,
+    "roundName": "未入轮换（存档）",
+    "act": 3,
+    "faction": "青蛙",
+    "duration": 100,
+    "requiredAscension": 0,
+    "goldPool": 0,
+    "xpPool": 0,
+    "eliteHealthFloor": 0,
+    "crateChickenGold": 0,
+    "archived": true,
+    "maps": [
+      {
+        "key": "arena_spider_river",
+        "mode": "linear"
+      }
+    ],
+    "modes": {
+      "linear": {
+        "waves": 8,
+        "init": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 64
+          },
+          {
+            "unit": "npc_dota_snail_trebuchet",
+            "count": 3
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 104
+          },
+          {
+            "unit": "npc_dota_frog_melee_creep_medium",
+            "count": 37
+          },
+          {
+            "unit": "npc_dota_dark_carnival_frog_shaman",
+            "count": 10
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 6
+          },
+          {
+            "unit": "npc_dota_snail_trebuchet",
+            "count": 3
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 10
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_snail_trebuchet",
+      "npc_dota_dark_carnival_frog_shaman",
+      "npc_dota_dark_carnival_bubble_frog",
+      "npc_dota_frog_melee_creep_medium",
+      "npc_dota_frog_melee_creep"
+    ],
+    "py": "dtbd wrlh cd qw btcdg bxkd lqfs zxw zzbb zwhd dongtanbude weirulunhuan cundang qingwa bitichongdangong bianxingkedou liangqifashi zhangxuwa zhongzhuangbubing zhuwanghedao"
+  },
+  {
+    "key": "combat_12_smash_bashy",
+    "name": "斯小拉和斯小达",
+    "round": 0,
+    "roundName": "未入轮换（存档）",
+    "act": 3,
+    "faction": "青蛙",
+    "duration": 105,
+    "requiredAscension": 0,
+    "goldPool": 0,
+    "xpPool": 0,
+    "eliteHealthFloor": 0,
+    "crateChickenGold": 0,
+    "archived": true,
+    "maps": [
+      {
+        "key": "arena_wetlands",
+        "mode": "arena"
+      }
+    ],
+    "modes": {
+      "arena": {
+        "waves": 11,
+        "init": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 57
+          },
+          {
+            "unit": "npc_dota_dark_carnival_smashy",
+            "count": 1
+          }
+        ],
+        "wave": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 337
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bashy",
+            "count": 1
+          }
+        ],
+        "flood": [
+          {
+            "unit": "npc_dota_frog_melee_creep",
+            "count": 30
+          },
+          {
+            "unit": "npc_dota_dark_carnival_bubble_frog",
+            "count": 6
+          },
+          {
+            "unit": "npc_dota_dark_carnival_frog_shaman",
+            "count": 2
+          }
+        ]
+      }
+    },
+    "featuredUnits": [
+      "npc_dota_dark_carnival_smashy",
+      "npc_dota_dark_carnival_bashy",
+      "npc_dota_frog_melee_creep"
+    ],
+    "mechanics": "未入当前轮换的双首领遭遇：斯小拉与斯小达拥有「兄弟之怒」联动，击杀其中一人后另一人触发狂暴并大幅提升体型与移速。",
+    "py": "sxlhsxd wrlh cd qw sxl sxd zzbb srwz sixiaolahesixiaoda weirulunhuan cundang qingwa sixiaola sixiaoda zhongzhuangbubing shirunwaze"
+  }
+]

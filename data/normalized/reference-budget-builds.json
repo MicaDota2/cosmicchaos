@@ -1,0 +1,492 @@
+[
+  {
+    "hero": "矮人直升机",
+    "souvenirs": [
+      {
+        "id": "se-72",
+        "name": "僚机徽章"
+      },
+      {
+        "id": "se-25",
+        "name": "霜燃颅骨"
+      },
+      {
+        "id": "se-10",
+        "name": "蛇发女妖宝石"
+      }
+    ],
+    "items": [
+      {
+        "key": "item_dc_princes_knife",
+        "name": "亲王短刀",
+        "cost": 4700,
+        "sockets": 0
+      },
+      {
+        "key": "item_treads_of_ermacor",
+        "name": "艾莫克之鞋",
+        "cost": 5400,
+        "sockets": 0
+      },
+      {
+        "key": "item_hydras_breath",
+        "name": "怪蛇之息",
+        "cost": 5900,
+        "sockets": 0
+      },
+      {
+        "key": "item_octarine_core",
+        "name": "玲珑心",
+        "cost": 5100,
+        "sockets": 0
+      }
+    ],
+    "totalSockets": 24,
+    "totalGold": 37245,
+    "discSave": 2220,
+    "dpsBase": 37736,
+    "dpsIdeal": 42492,
+    "note": "亲王短刀镶超绝蛙强化增幅放大双远古霜燃伤害，4 孔顶满 30 发每秒弹幕上限。"
+  },
+  {
+    "hero": "莉娜",
+    "souvenirs": [
+      {
+        "id": "se-75",
+        "name": "隐燃之魂"
+      },
+      {
+        "id": "se-76",
+        "name": "碎裂之矢"
+      },
+      {
+        "id": "se-25",
+        "name": "霜燃颅骨"
+      }
+    ],
+    "items": [
+      {
+        "key": "item_octarine_core",
+        "name": "玲珑心",
+        "cost": 5100,
+        "sockets": 0
+      },
+      {
+        "key": "item_bloodstone",
+        "name": "血精石",
+        "cost": 4700,
+        "sockets": 0
+      },
+      {
+        "key": "item_devastator",
+        "name": "圣斧",
+        "cost": 5975,
+        "sockets": 0
+      },
+      {
+        "key": "item_hydras_breath",
+        "name": "怪蛇之息",
+        "cost": 5900,
+        "sockets": 0
+      }
+    ],
+    "totalSockets": 20,
+    "totalGold": 36705,
+    "discSave": 3050,
+    "dpsBase": 17932,
+    "dpsIdeal": 35660,
+    "note": "单件满强化质变：双远古基础属性配稀有基础与超绝蛙强化增幅达 406.25% 零冷却，配合血精石与圣斧减 30% 魔抗连发神灭斩（全程常规词条，不依赖神杖池）。"
+  },
+  {
+    "hero": "祈求者",
+    "souvenirs": [
+      {
+        "id": "se-159",
+        "name": "塔拉克的三重天球"
+      },
+      {
+        "id": "se-160",
+        "name": "邪阳之镜"
+      },
+      {
+        "id": "se-25",
+        "name": "霜燃颅骨"
+      }
+    ],
+    "items": [
+      {
+        "key": "item_octarine_core",
+        "name": "玲珑心",
+        "cost": 5100,
+        "sockets": 0
+      },
+      {
+        "key": "item_bloodstone",
+        "name": "血精石",
+        "cost": 4700,
+        "sockets": 0
+      },
+      {
+        "key": "item_treads_of_ermacor",
+        "name": "艾莫克之鞋",
+        "cost": 5400,
+        "sockets": 0
+      },
+      {
+        "key": "item_dc_timeless_relic",
+        "name": "永恒遗物",
+        "cost": 4650,
+        "sockets": 0
+      }
+    ],
+    "totalSockets": 20,
+    "totalGold": 34785,
+    "discSave": 3050,
+    "dpsBase": 10489,
+    "dpsIdeal": 22463,
+    "note": "单件满强化质变：玲珑心双远古配超绝蛙强化增幅达成零冷却无限陨石，全包仅 34,785 金且只穿一双鞋。"
+  },
+  {
+    "hero": "熊战士",
+    "souvenirs": [
+      {
+        "id": "se-153",
+        "name": "熊童军肩带"
+      },
+      {
+        "id": "se-38",
+        "name": "尤涅若的太刀"
+      },
+      {
+        "id": "se-127",
+        "name": "阿兹瑞斯的长矛"
+      }
+    ],
+    "items": [
+      {
+        "key": "item_dc_princes_knife",
+        "name": "亲王短刀",
+        "cost": 4700,
+        "sockets": 0
+      },
+      {
+        "key": "item_treads_of_ermacor",
+        "name": "艾莫克之鞋",
+        "cost": 5400,
+        "sockets": 0
+      },
+      {
+        "key": "item_watchers_gaze",
+        "name": "守卫之眼",
+        "cost": 5975,
+        "sockets": 0
+      },
+      {
+        "key": "item_ristuls_devotion",
+        "name": "瑞斯图尔的奉献",
+        "cost": 3800,
+        "sockets": 0
+      }
+    ],
+    "totalSockets": 25,
+    "totalGold": 37470,
+    "discSave": 2100,
+    "dpsBase": 13994,
+    "dpsIdeal": 15690,
+    "note": "亲王短刀增幅双远古太刀敏捷暴击，本版 9 层基础怒意配守卫之眼破甲。"
+  },
+  {
+    "hero": "琼英碧灵",
+    "souvenirs": [
+      {
+        "id": "se-88",
+        "name": "越界行者之衣"
+      },
+      {
+        "id": "se-25",
+        "name": "霜燃颅骨"
+      },
+      {
+        "id": "se-36",
+        "name": "奥林匹斯护手"
+      }
+    ],
+    "items": [
+      {
+        "key": "item_dc_princes_knife",
+        "name": "亲王短刀",
+        "cost": 4700,
+        "sockets": 0
+      },
+      {
+        "key": "item_bloodstone",
+        "name": "血精石",
+        "cost": 4700,
+        "sockets": 0
+      },
+      {
+        "key": "item_devastator",
+        "name": "圣斧",
+        "cost": 5975,
+        "sockets": 0
+      },
+      {
+        "key": "item_hydras_breath",
+        "name": "怪蛇之息",
+        "cost": 5900,
+        "sockets": 0
+      }
+    ],
+    "totalSockets": 24,
+    "totalGold": 36870,
+    "discSave": 2200,
+    "dpsBase": 12970,
+    "dpsIdeal": 14491,
+    "note": "亲王短刀、血精石、圣斧与怪蛇之息齐聚本英雄池，越界全魔法伤害绕过首领 65 护甲。"
+  },
+  {
+    "hero": "天穹守望者",
+    "souvenirs": [
+      {
+        "id": "se-143",
+        "name": "调谐核心"
+      },
+      {
+        "id": "se-142",
+        "name": "爆火幽魂"
+      },
+      {
+        "id": "se-25",
+        "name": "霜燃颅骨"
+      }
+    ],
+    "items": [
+      {
+        "key": "item_dc_princes_knife",
+        "name": "亲王短刀",
+        "cost": 4700,
+        "sockets": 0
+      },
+      {
+        "key": "item_treads_of_ermacor",
+        "name": "艾莫克之鞋",
+        "cost": 5400,
+        "sockets": 0
+      },
+      {
+        "key": "item_dc_khanda",
+        "name": "绝刃",
+        "cost": 4600,
+        "sockets": 0
+      },
+      {
+        "key": "item_hydras_breath",
+        "name": "怪蛇之息",
+        "cost": 5900,
+        "sockets": 0
+      }
+    ],
+    "totalSockets": 25,
+    "totalGold": 36480,
+    "discSave": 2200,
+    "dpsBase": 11361,
+    "dpsIdeal": 11776,
+    "note": "调谐核心本版延长 6 秒，仅需 1 孔即可本体与分身常驻，亲王短刀增幅双远古霜燃。"
+  },
+  {
+    "hero": "狙击手",
+    "souvenirs": [
+      {
+        "id": "se-22",
+        "name": "完人之锤"
+      },
+      {
+        "id": "se-25",
+        "name": "霜燃颅骨"
+      },
+      {
+        "id": "se-36",
+        "name": "奥林匹斯护手"
+      }
+    ],
+    "items": [
+      {
+        "key": "item_treads_of_ermacor",
+        "name": "艾莫克之鞋",
+        "cost": 5400,
+        "sockets": 0
+      },
+      {
+        "key": "item_dc_khanda",
+        "name": "绝刃",
+        "cost": 4600,
+        "sockets": 0
+      },
+      {
+        "key": "item_watchers_gaze",
+        "name": "守卫之眼",
+        "cost": 5975,
+        "sockets": 0
+      },
+      {
+        "key": "item_hydras_breath",
+        "name": "怪蛇之息",
+        "cost": 5900,
+        "sockets": 0
+      }
+    ],
+    "totalSockets": 21,
+    "totalGold": 35855,
+    "discSave": 2200,
+    "dpsBase": 7173,
+    "dpsIdeal": 7469,
+    "note": "完人之锤纯粹伤害稳定触发霜燃，艾莫克之鞋 7 孔增幅双远古霜燃，超远距离安全输出。"
+  },
+  {
+    "hero": "电炎绝手",
+    "souvenirs": [
+      {
+        "id": "se-25",
+        "name": "霜燃颅骨"
+      },
+      {
+        "id": "se-36",
+        "name": "奥林匹斯护手"
+      },
+      {
+        "id": "se-8",
+        "name": "侧翼机枪"
+      }
+    ],
+    "items": [
+      {
+        "key": "item_dc_trickster_cloak",
+        "name": "欺诈师斗篷",
+        "cost": 5925,
+        "sockets": 0
+      },
+      {
+        "key": "item_treads_of_ermacor",
+        "name": "艾莫克之鞋",
+        "cost": 5400,
+        "sockets": 0
+      },
+      {
+        "key": "item_bloodstone",
+        "name": "血精石",
+        "cost": 4700,
+        "sockets": 0
+      },
+      {
+        "key": "item_hydras_breath",
+        "name": "怪蛇之息",
+        "cost": 5900,
+        "sockets": 0
+      }
+    ],
+    "totalSockets": 25,
+    "totalGold": 36850,
+    "discSave": 2300,
+    "dpsBase": 6906,
+    "dpsIdeal": 7167,
+    "note": "霹雳铁手高频触发闪电与双远古霜燃，搭配欺诈师斗篷 7 孔双人护盾且不重复出鞋。"
+  },
+  {
+    "hero": "巨魔战将",
+    "souvenirs": [
+      {
+        "id": "se-22",
+        "name": "完人之锤"
+      },
+      {
+        "id": "se-38",
+        "name": "尤涅若的太刀"
+      },
+      {
+        "id": "se-33",
+        "name": "钴蓝雪球"
+      }
+    ],
+    "items": [
+      {
+        "key": "item_dc_princes_knife",
+        "name": "亲王短刀",
+        "cost": 4700,
+        "sockets": 0
+      },
+      {
+        "key": "item_treads_of_ermacor",
+        "name": "艾莫克之鞋",
+        "cost": 5400,
+        "sockets": 0
+      },
+      {
+        "key": "item_watchers_gaze",
+        "name": "守卫之眼",
+        "cost": 5975,
+        "sockets": 0
+      },
+      {
+        "key": "item_ristuls_devotion",
+        "name": "瑞斯图尔的奉献",
+        "cost": 3800,
+        "sockets": 0
+      }
+    ],
+    "totalSockets": 25,
+    "totalGold": 36710,
+    "discSave": 2100,
+    "dpsBase": 5605,
+    "dpsIdeal": 5924,
+    "note": "亲王短刀增幅双远古完人之锤纯粹伤害，战斗专注突破 700 攻速上限绕过高护甲。"
+  },
+  {
+    "hero": "凯",
+    "souvenirs": [
+      {
+        "id": "se-80",
+        "name": "共鸣打刀"
+      },
+      {
+        "id": "se-38",
+        "name": "尤涅若的太刀"
+      },
+      {
+        "id": "se-127",
+        "name": "阿兹瑞斯的长矛"
+      }
+    ],
+    "items": [
+      {
+        "key": "item_dc_princes_knife",
+        "name": "亲王短刀",
+        "cost": 4700,
+        "sockets": 0
+      },
+      {
+        "key": "item_treads_of_ermacor",
+        "name": "艾莫克之鞋",
+        "cost": 5400,
+        "sockets": 0
+      },
+      {
+        "key": "item_watchers_gaze",
+        "name": "守卫之眼",
+        "cost": 5975,
+        "sockets": 0
+      },
+      {
+        "key": "item_ristuls_devotion",
+        "name": "瑞斯图尔的奉献",
+        "cost": 3800,
+        "sockets": 0
+      }
+    ],
+    "totalSockets": 25,
+    "totalGold": 35570,
+    "discSave": 2100,
+    "dpsBase": 2639,
+    "dpsIdeal": 2771,
+    "note": "亲王短刀增幅双远古太刀敏捷暴击，配合幻象与影武长刀流血稳定输出。"
+  }
+]
